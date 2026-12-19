@@ -409,7 +409,7 @@ async function run3D(sections) {
     m.key = key;
     m.home = m.root.position.clone();
     mounted[key] = m;
-    scene.traverse((o) => { if (o.material) [].concat(o.material).forEach((mat) => { if (mat.isLineMaterial) mat.resolution.set(innerWidth, innerHeight); }); });
+    scene.traverse((o) => { if (o.material) [].concat(o.material).forEach((mat) => { if (mat.isLineMaterial) mat.resolution.set(W || innerWidth, H || innerHeight); }); });
     makePlateLabels(key);
     STEPS.forEach((s, si) => { if (s.plate === key) makeCallouts(si); });
     if (key === 'p0') applyState({});
@@ -520,20 +520,32 @@ async function run3D(sections) {
   }
 
   // ---------- layout: the part of the screen the scene owns ----------
+  // The screen is measured from the layout viewport (clientWidth) and the canvas, whose height is the
+  // large viewport (100lvh). Neither changes when a phone's address bar slides in or out or the reader
+  // pinch-zooms, so the scene holds still while scrolling, and nothing is placed past the screen edge.
   let W = 0, H = 0, box = null, secs = [];
+  let narrow = false, side = false;   // narrow: phone upright. side: a phone (or any short screen) on its side
+  const measure = () => [document.documentElement.clientWidth || innerWidth, renderer.domElement.clientHeight || innerHeight];
   function layout() {
-    W = innerWidth; H = innerHeight;
+    [W, H] = measure();
     renderer.setSize(W, H, false);
     camera.aspect = W / H;
-    const phone = W < 760;
+    side = !CAPTURE && W > H && H < 560;
+    narrow = W < 760 && !side;
+    document.body.classList.toggle('side', side);
     if (CAPTURE) box = { x: 0, y: 0, w: W, h: H };
-    else if (phone) box = { x: 0, y: 0, w: W, h: H * 0.56 };
+    else if (narrow) box = { x: 0, y: 0, w: W, h: H * 0.56 };
+    else if (side) { const cw = Math.min(400, W * 0.46) + 16; box = { x: cw, y: 0, w: W - cw, h: H }; }
     else { const cw = Math.min(440, W * 0.38) + 48; box = { x: cw, y: 0, w: W - cw, h: H }; }
     scene.traverse((o) => { if (o.material) [].concat(o.material).forEach((m) => { if (m.isLineMaterial) m.resolution.set(W, H); }); });
     // rest scroll position of each section: section centered, or its card bottom on screen
     secs = sections.map((s, i) => {
       const r = s.el.getBoundingClientRect();
       const top = r.top + scrollY;
+      // on a short screen a card taller than the screen rests with its top in view, below the buttons
+      const card = side ? s.el.querySelector('.card') : null;
+      const cr = card?.getBoundingClientRect();
+      if (cr && cr.height > H - 64) return { ...s, rest: i === 0 ? 0 : cr.top + scrollY - 52 };
       return { ...s, rest: i === 0 ? 0 : top + (r.height - H) / 2 };
     });
     request();
@@ -552,7 +564,7 @@ async function run3D(sections) {
       target.y += c.lift ?? 0;
     }
     // fit: frames were tuned at 0.8 aspect, full width. Scale to the scene box.
-    const k = Math.max(((W < 760 ? 0.92 : 0.84) * H) / box.w, (0.56 * H) / box.h);
+    const k = Math.max(((W < 760 && !side ? 0.92 : 0.84) * H) / box.w, (0.56 * H) / box.h);
     return { az: c.az, el: c.el, dist: c.dist * k, target, fov: c.fov ?? 24 };
   }
   const lerp = (a, b, t) => a + (b - a) * t;
@@ -638,7 +650,7 @@ async function run3D(sections) {
       }
     }
     // ---------- callouts ----------
-    const phone = W < 760;
+    const phone = narrow;
     // on a phone the cards run full width: a callout that a card would cover steps aside for it
     const cardRects = phone ? [...document.querySelectorAll('#story .card')].map((e) => e.getBoundingClientRect())
       .filter((r) => r.bottom > 0 && r.top < innerHeight).map((r) => ({ x: r.left, y: r.top, w: r.width, h: r.height })) : [];
@@ -653,7 +665,7 @@ async function run3D(sections) {
         c.el.style.opacity = c.line.style.opacity = c.ring.style.opacity = op;
         const a = proj(c.m.group.localToWorld(c.local.clone()));
         const bw = c.el.offsetWidth, bh = c.el.offsetHeight;
-        const gap = phone ? 26 : 42;
+        const gap = phone || side ? 26 : 42;
         const dir = { n: [0, -1], s: [0, 1], e: [1, 0], w: [-1, 0], ne: [1, -1], nw: [-1, -1], se: [1, 1], sw: [-1, 1] }[c.pos];
         let x = dir[0] > 0 ? a.x + gap : dir[0] < 0 ? a.x - gap - bw : a.x - bw / 2;
         let y = dir[1] > 0 ? a.y + gap : dir[1] < 0 ? a.y - gap - bh : a.y - bh / 2;
@@ -661,6 +673,17 @@ async function run3D(sections) {
         x = clamp(x, box.x + 10, box.x + box.w - bw - 10);
         y = clamp(y, box.y + top, box.y + box.h - bh - 8);
         for (const r of taken) if (overlaps({ x, y, w: bw, h: bh }, r, 6)) y = r.y + r.h + 8;
+        // pushed off the bottom (short screens): try above the others or across the point, else stand aside
+        const yMin = box.y + top, yMax = box.y + box.h - bh - 8;
+        if (y > yMax) {
+          const free = (px, py) => py >= yMin && py <= yMax && !taken.some((r) => overlaps({ x: px, y: py, w: bw, h: bh }, r, 6));
+          const xs = [x, clamp(dir[0] > 0 ? a.x - gap - bw : a.x + gap, box.x + 10, box.x + box.w - bw - 10)];
+          const ys = [clamp(a.y - bh / 2, yMin, yMax), yMin, yMax, ...taken.map((r) => r.y - bh - 8), ...taken.map((r) => r.y + r.h + 8)];
+          let spot = null;
+          for (const px of xs) { for (const py of ys) if (free(px, py)) { spot = [px, py]; break; } if (spot) break; }
+          if (!spot) { c.el.style.visibility = c.line.style.visibility = c.ring.style.visibility = 'hidden'; continue; }
+          [x, y] = spot;
+        }
         if (cardRects.some((r) => overlaps({ x, y, w: bw, h: bh }, r, 0))) {
           c.el.style.visibility = c.line.style.visibility = c.ring.style.visibility = 'hidden';
           continue;
@@ -693,7 +716,7 @@ async function run3D(sections) {
           ang = Math.atan2(q.y - p.y, q.x - p.x) * 180 / Math.PI;
           if (ang > 90) ang -= 180; if (ang < -90) ang += 180;
         }
-        const want = it.alt && W < 760 ? it.alt : it.html;
+        const want = it.alt && (W < 760 || side) ? it.alt : it.html;
         if (want && it.cur !== want) { it.el.innerHTML = want; it.cur = want; it.w = 0; }
         if (!it.w || it.W !== W) { it.w = it.el.offsetWidth; it.h = it.el.offsetHeight; it.W = W; }
         if (!it.w || !it.h) continue;   // hidden by the stylesheet at this width
@@ -768,7 +791,8 @@ async function run3D(sections) {
   }
 
   window.__stf = { frames: 0, render: () => { update(); request(); }, sections: () => secs.map((s) => ({ id: s.el.dataset.id ?? (s.outro ? 'outro' : 'intro'), rest: Math.round(s.rest) })), stats: () => renderer.info.render };
-  const onResize = () => { layout(); update(); };
+  // a resize that leaves the measured screen as it was (an address bar sliding) only moves the view
+  const onResize = () => { const [w, h] = measure(); if (w !== W || h !== H) layout(); update(); };
   addEventListener('scroll', update, { passive: true });
   addEventListener('resize', onResize);
   stop3D = () => {
