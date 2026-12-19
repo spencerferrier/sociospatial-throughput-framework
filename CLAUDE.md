@@ -53,7 +53,7 @@ renders/stills/<case>/  fallback stills per case (public repository: the same pa
 | Cooling | Mixed, to be verified |
 | Power | Grid plus on-site gas |
 | Lead case | Meta Prometheus, New Albany, Ohio |
-| Case id | `new-albany` (status `research` in `cases.json`) |
+| Case id | `new-albany` (status `open` in `cases.json`) |
 | Status | Operating and expanding, as of December 17, 2026 (epoch.ai data center directory, October 2, 2026) |
 | Why include it | The author's worked case already. Its tents and turbines look like nothing else. |
 

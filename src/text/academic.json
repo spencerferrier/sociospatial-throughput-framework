@@ -282,7 +282,7 @@
     "eyebrow": "Sociospatial Throughput Framework",
     "dek": "Each case follows one AI data center campus from its fence line out to the planet, in six scale models on one table. Cases are grouped by design type, which sorts campuses by three choices a scale model can show, building form, cooling and power.",
     "typesTitle": "Design types",
-    "typesNote": "Type A is the template, built from the Van Wert case. The descriptions of Types B to G are working descriptions, to be checked against each lead case's research.",
+    "typesNote": "Type A is the template, built from the Van Wert case. Type B is checked against the New Albany research. The descriptions of Types C to G are working descriptions, to be checked against each lead case's research.",
     "labels": {
       "form": "Form",
       "cooling": "Cooling",
@@ -304,7 +304,7 @@
       "B": {
         "name": "Patchwork cluster",
         "form": "Halls plus tents across a park",
-        "cooling": "Mixed, to be verified",
+        "cooling": "Liquid and air, by Meta's account",
         "power": "Grid plus on-site gas"
       },
       "C": {
