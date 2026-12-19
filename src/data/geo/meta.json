@@ -1,0 +1,15 @@
+{
+  "source": "U.S. Census Bureau, TIGER/Line Shapefiles 2025 (roads, linear and area water for Van Wert County; places, county subdivisions and unified school districts for Ohio; places and primary roads for Indiana and Ohio). Legal boundaries as of January 1, 2025.",
+  "cite": "Census TIGER/Line 2025",
+  "date": "2025-01-01",
+  "built": "2026-12-19",
+  "derived": {
+    "site_frame_area_ac": 1020,
+    "dist_fort_wayne_mi": 33.1,
+    "dist_lima_mi": 25.8,
+    "site_frame_centroid": [
+      -84.55736,
+      40.90408
+    ]
+  }
+}

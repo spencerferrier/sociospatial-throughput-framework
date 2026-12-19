@@ -1,0 +1,86 @@
+[
+ {
+  "name": "Van Wert",
+  "lonlat": [
+   -84.592,
+   40.8635
+  ]
+ },
+ {
+  "name": "Lima",
+  "lonlat": [
+   -84.1143,
+   40.7385
+  ]
+ },
+ {
+  "name": "Findlay",
+  "lonlat": [
+   -83.6438,
+   41.0462
+  ]
+ },
+ {
+  "name": "Defiance",
+  "lonlat": [
+   -84.3625,
+   41.2808
+  ]
+ },
+ {
+  "name": "Toledo",
+  "lonlat": [
+   -83.5157,
+   41.7009
+  ]
+ },
+ {
+  "name": "Columbus",
+  "lonlat": [
+   -82.9979,
+   40.0026
+  ]
+ },
+ {
+  "name": "Dayton",
+  "lonlat": [
+   -84.203,
+   39.791
+  ]
+ },
+ {
+  "name": "Cincinnati",
+  "lonlat": [
+   -84.4901,
+   39.1444
+  ]
+ },
+ {
+  "name": "Cleveland",
+  "lonlat": [
+   -81.686,
+   41.472
+  ]
+ },
+ {
+  "name": "New Albany",
+  "lonlat": [
+   -82.7852,
+   40.0845
+  ]
+ },
+ {
+  "name": "Fort Wayne",
+  "lonlat": [
+   -85.1477,
+   41.0803
+  ]
+ },
+ {
+  "name": "Indianapolis",
+  "lonlat": [
+   -86.1388,
+   39.801
+  ]
+ }
+]

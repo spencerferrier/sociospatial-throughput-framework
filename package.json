@@ -1,0 +1,30 @@
+{
+  "name": "sociospatial-throughput-framework",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Reading a Data Center Across Six Scales: scale models of AI data centers read through the Sociospatial Throughput Framework (academic version).",
+  "type": "module",
+  "scripts": {
+    "render": "node scripts/render-frame.mjs",
+    "build:geo": "node scripts/build-geo.mjs",
+    "build": "node scripts/build-single.mjs",
+    "export": "node scripts/export.mjs"
+  },
+  "dependencies": {
+    "@fontsource/archivo": "5.3.1",
+    "@fontsource/source-serif-4": "5.3.2",
+    "@fontsource/space-mono": "5.3.1",
+    "d3-geo": "3.1.2",
+    "three": "0.187.0",
+    "topojson-client": "3.1.0",
+    "us-atlas": "3.0.1",
+    "world-atlas": "2.0.2"
+  },
+  "devDependencies": {
+    "@geo-maps/earth-lakes-10km": "0.6.0",
+    "esbuild": "0.25.10",
+    "geotiff": "3.0.5",
+    "shapefile": "0.6.6"
+  },
+  "license": "MIT"
+}

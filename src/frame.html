@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>STF Interactive · frame</title>
+<link rel="stylesheet" href="./frame.css">
+<script type="importmap">
+{ "imports": {
+    "three": "../node_modules/three/build/three.module.js",
+    "three/addons/": "../node_modules/three/examples/jsm/",
+    "d3-geo": "../node_modules/d3-geo/dist/d3-geo.mjs",
+    "d3-array": "../node_modules/d3-array/dist/d3-array.mjs",
+    "topojson-client": "../node_modules/topojson-client/src/index.js"
+} }
+</script>
+</head>
+<body>
+  <canvas id="c"></canvas>
+  <svg id="leaders" viewBox="0 0 1080 1350"></svg>
+  <div id="overlay">
+    <header>
+      <div class="eyebrow" id="eyebrow"></div>
+      <h1 id="title"></h1>
+      <p class="deck" id="deck"></p>
+    </header>
+    <footer>
+      <div class="vars" id="vars"></div>
+      <div class="legend" id="legend"></div>
+      <p class="fine" id="schematic"></p>
+      <p class="fine" id="sources"></p>
+    </footer>
+  </div>
+  <script type="module">
+    const f = new URLSearchParams(location.search).get('f') ?? '0';
+    import(`./frames/frame-${f}.js`).catch((e) => { console.error(e); window.__error = String(e && e.stack || e); });
+  </script>
+</body>
+</html>

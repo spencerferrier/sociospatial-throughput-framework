@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sociospatial Throughput Framework · QTS Van Wert</title>
+<meta name="claude:search" content="A scroll-driven 3D explainer that follows the QTS Van Wert data center campus in Ohio through six scale models on one table, from the fence line out to the planet. Readers scroll through short step cards, tap any number for its source and date, and open a glossary of the Sociospatial Throughput Framework. Pale matte models with blue, orange and gold flow lines, like a newspaper scrollytelling piece.">
+<meta name="color-scheme" content="light">
+<link rel="stylesheet" href="./scroll.css">
+<script type="importmap">
+{ "imports": {
+    "three": "../node_modules/three/build/three.module.js",
+    "three/addons/": "../node_modules/three/examples/jsm/",
+    "d3-geo": "../node_modules/d3-geo/dist/d3-geo.mjs",
+    "d3-array": "../node_modules/d3-array/dist/d3-array.mjs",
+    "topojson-client": "../node_modules/topojson-client/src/index.js"
+} }
+</script>
+</head>
+<body>
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <svg id="leaders" aria-hidden="true"></svg>
+  <div id="labels" aria-hidden="true"></div>
+  <div id="loading" role="status"></div>
+  <button id="glossBtn" aria-controls="gloss" aria-expanded="false"></button>
+  <main id="story"></main>
+  <aside id="gloss" tabindex="-1" hidden></aside>
+  <div id="pop" tabindex="-1" role="dialog" hidden></div>
+  <script type="module">
+    import { main } from './scroll/engine.js';
+    main();
+  </script>
+</body>
+</html>

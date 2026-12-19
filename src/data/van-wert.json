@@ -1,0 +1,1252 @@
+{
+  "case": {
+    "id": "van-wert-qts",
+    "name": "QTS Van Wert",
+    "place": "Van Wert, Ohio",
+    "location": "Former Van Wert Mega Site, north of US 30 between Stripe Rd and Mendon Rd (8002 Mendon Rd)",
+    "operator": "QTS Realty Trust (Blackstone), via QTS Van Wert LLC",
+    "design_type": "A. Farmland campus",
+    "moment": "Build",
+    "as_of": "2026-12-14",
+    "profile": "data/van-wert-case-profile.md, draft v0.3 (master copy in the Claude Project)",
+    "status_values": [
+      "documented",
+      "claimed",
+      "projected",
+      "unknown"
+    ]
+  },
+  "facts": {
+    "site_area_annexed": {
+      "var": "L",
+      "label": "Annexation and zoning area",
+      "value": 901.698,
+      "unit": "ac",
+      "status": "documented",
+      "source": "City of Van Wert Planning Commission notice on annexation and zoning, covering 773.565 + 128.133 ac and parcels 17-034718.0000, 17-034718.0100, 33-047500.0000 and 12-034459.0000",
+      "date": "2026-03-26",
+      "refs": [
+        "vw-pc-notice"
+      ]
+    },
+    "site_area_conveyed": {
+      "var": "L",
+      "label": "Acreage conveyed to QTS",
+      "value": 900.59,
+      "unit": "ac",
+      "status": "documented",
+      "source": "Van Wert County Auditor sales report, transfers to QTS on Jun 16 and Jun 18, 2026",
+      "date": "2026-06-18",
+      "refs": [
+        "auditor"
+      ]
+    },
+    "megasite_since": {
+      "var": "S",
+      "label": "Promoted as the Van Wert megasite (Jobs Ready Site) since at least",
+      "value": "2012",
+      "unit": null,
+      "status": "documented",
+      "source": "VW Independent, January 24, 2012, reports a city council update on the 1,600-acre Jobs Ready Site (megasite) on the northeast side of Van Wert. On June 21, 2013 it reports site selectors touring the site with the Regional Growth Partnership, the northwest Ohio partner of JobsOhio. Earlier coverage was not checked",
+      "date": "2012-01-24",
+      "refs": [
+        "mosier-2012",
+        "mosier-2013"
+      ]
+    },
+    "annexation_date": {
+      "var": "P",
+      "label": "Annexation approved by City Council (three ordinances, unanimous, readings waived)",
+      "value": "May 2026",
+      "unit": null,
+      "status": "documented",
+      "source": "The VW Independent, May 12, 2026 (council action of May 11, 2026), as compiled in case profile v0.3",
+      "date": "2026-05-11",
+      "refs": [
+        "vwi-0512"
+      ]
+    },
+    "phase1_start": {
+      "var": "L",
+      "label": "Phase 1 work began",
+      "value": "October 2026",
+      "unit": null,
+      "status": "documented",
+      "source": "Case profile v0.3, boundary section, compiling QTS and The VW Independent",
+      "date": "2026-10",
+      "refs": [
+        "ferrier-2026"
+      ]
+    },
+    "excavation_area": {
+      "var": "L",
+      "label": "Excavation underway",
+      "value": 220,
+      "unit": "ac",
+      "status": "documented",
+      "source": "The VW Independent, as compiled in case profile v0.3 (P row). The article date is not recorded in the profile, so the date given is the profile's research date",
+      "date": "2026-12-14",
+      "refs": [
+        "ferrier-2026"
+      ]
+    },
+    "stormwater_disturbance_area": {
+      "var": "L",
+      "label": "Disturbance area in Ohio EPA construction stormwater NOI",
+      "value": 792,
+      "unit": "ac",
+      "status": "documented",
+      "source": "Ohio EPA construction stormwater NOI, permit OHC000006, facility 2GC08872*AG, filed by QTS Realty Trust Inc. (via datacenterdata.com)",
+      "date": "2026-07-21",
+      "refs": [
+        "ohio-epa-noi"
+      ]
+    },
+    "buildings_planned": {
+      "var": "M",
+      "label": "Buildings planned",
+      "value": 7,
+      "unit": "buildings",
+      "status": "claimed",
+      "source": "QTS campus web page and QTS press release",
+      "date": "2026-05-29",
+      "refs": [
+        "qts-page",
+        "qts-release"
+      ]
+    },
+    "build_out_years": {
+      "var": "M",
+      "label": "Phased build-out",
+      "value": "5 to 6",
+      "unit": "years",
+      "status": "claimed",
+      "source": "QTS campus web page and QTS press release",
+      "date": "2026-05-29",
+      "refs": [
+        "qts-page",
+        "qts-release"
+      ]
+    },
+    "first_building_target": {
+      "var": "M",
+      "label": "First building targeted",
+      "value": "early 2029",
+      "unit": null,
+      "status": "projected",
+      "source": "QTS, as compiled in case profile v0.3, boundary section",
+      "date": "2026-12-14",
+      "refs": [
+        "ferrier-2026"
+      ]
+    },
+    "building_footprints": {
+      "var": "M",
+      "label": "Building layout",
+      "value": "traced from the site plan",
+      "unit": null,
+      "status": "claimed",
+      "source": "Traced from a site plan rendering of Phase 1 and future development, supplied by the author on Dec 19, 2026, onto the measured roads (accurate to tens of meters). Publisher and date to confirm. Heights are not shown, so they stay schematic",
+      "date": "2026-12-19",
+      "refs": [
+        "site-plan"
+      ]
+    },
+    "load_initial_reported": {
+      "var": "E",
+      "label": "Initial load reported",
+      "value": 500,
+      "unit": "MW",
+      "status": "claimed",
+      "source": "The VW Independent, May 29, 2026. QTS itself declines to state MW",
+      "date": "2026-05-29",
+      "refs": [
+        "vwi-0529"
+      ]
+    },
+    "load_need_2028": {
+      "var": "E",
+      "label": "PJM need AEP-2025-OH019, South of Maddox Creek, Van Wert: load by Dec 31, 2028",
+      "value": 500,
+      "unit": "MW",
+      "status": "projected",
+      "source": "PJM TEAC, Dec 1, 2026, item 03, AEP supplemental projects, need AEP-2025-OH019",
+      "date": "2026-12-01",
+      "refs": [
+        "pjm-teac"
+      ]
+    },
+    "load_need_2031": {
+      "var": "E",
+      "label": "PJM need AEP-2025-OH019: further load by Q3 2031",
+      "value": 800,
+      "unit": "MW",
+      "status": "projected",
+      "source": "PJM TEAC, Dec 1, 2026, item 03, AEP supplemental projects, need AEP-2025-OH019",
+      "date": "2026-12-01",
+      "refs": [
+        "pjm-teac"
+      ]
+    },
+    "load_need_total": {
+      "var": "E",
+      "label": "PJM need AEP-2025-OH019: total",
+      "value": 1300,
+      "unit": "MW",
+      "status": "projected",
+      "source": "PJM TEAC, Dec 1, 2026, item 03, AEP supplemental projects, need AEP-2025-OH019",
+      "date": "2026-12-01",
+      "refs": [
+        "pjm-teac"
+      ]
+    },
+    "contracted_mw": {
+      "var": "E",
+      "label": "Contracted MW under the PUCO data-center tariff",
+      "value": null,
+      "unit": "MW",
+      "status": "unknown",
+      "source": "No electric service agreement found in case profile research",
+      "date": "2026-12-14",
+      "refs": []
+    },
+    "norse_substation_voltage": {
+      "var": "E",
+      "label": "New Norse substation, off Stripe Rd",
+      "value": 345,
+      "unit": "kV",
+      "status": "projected",
+      "source": "AEP Transmission, Maddox Creek–Norse project page, and PJM TEAC of Dec 1, 2026 (status scoping)",
+      "date": "2026-12-01",
+      "refs": [
+        "aep-norse",
+        "pjm-teac"
+      ]
+    },
+    "norse_substation_cost": {
+      "var": "E",
+      "label": "Norse 345 kV station, estimate in PJM package",
+      "value": 31600000,
+      "unit": "USD",
+      "status": "projected",
+      "source": "PJM TEAC, Dec 1, 2026, AEP supplemental projects (combined solution, status scoping)",
+      "date": "2026-12-01",
+      "refs": [
+        "pjm-teac"
+      ]
+    },
+    "line_length": {
+      "var": "E",
+      "label": "345 kV line, Maddox Creek to Norse",
+      "value": 2.5,
+      "unit": "mi",
+      "status": "projected",
+      "source": "AEP Transmission, Maddox Creek–Norse project page, and PJM TEAC of Dec 1, 2026",
+      "date": "2026-12-01",
+      "refs": [
+        "aep-norse",
+        "pjm-teac"
+      ]
+    },
+    "line_structure_height": {
+      "var": "E",
+      "label": "Monopole height (two circuits merging onto one set of monopoles)",
+      "value": 150,
+      "unit": "ft",
+      "approx": true,
+      "status": "projected",
+      "source": "AEP Transmission, Maddox Creek–Norse project page and virtual open house",
+      "date": "2026-12-14",
+      "refs": [
+        "aep-norse",
+        "aep-openhouse"
+      ]
+    },
+    "opsb_filing_target": {
+      "var": "E",
+      "label": "OPSB filing for Maddox Creek–Norse",
+      "value": "Summer 2027",
+      "unit": null,
+      "status": "projected",
+      "source": "AEP Maddox Creek–Norse virtual open house PDF (schedule)",
+      "date": "2026-12-14",
+      "refs": [
+        "aep-openhouse"
+      ]
+    },
+    "cooling_type": {
+      "var": "W",
+      "label": "Cooling regime",
+      "value": "closed loop, water and glycol",
+      "unit": null,
+      "status": "claimed",
+      "source": "QTS, q.com/data-centers/van-wert",
+      "date": "2026-05-29",
+      "refs": [
+        "qts-page"
+      ]
+    },
+    "initial_fill": {
+      "var": "W",
+      "label": "Initial fill, bought from the city",
+      "value": 660000,
+      "unit": "gal",
+      "approx": true,
+      "status": "claimed",
+      "source": "The VW Independent, Jun 11 and Jul 27, 2026",
+      "date": "2026-07-27",
+      "refs": [
+        "vwi-0611",
+        "vwi-0727"
+      ]
+    },
+    "operating_water_use": {
+      "var": "W",
+      "label": "Water consumption once operational",
+      "value": "none",
+      "unit": null,
+      "status": "claimed",
+      "source": "QTS, q.com/data-centers/van-wert",
+      "date": "2026-05-29",
+      "refs": [
+        "qts-page"
+      ]
+    },
+    "cooling_units": {
+      "var": "H",
+      "label": "Cooling plant: dry cooler count, design heat load",
+      "value": null,
+      "unit": null,
+      "status": "unknown",
+      "source": "Not found in case profile research",
+      "date": "2026-12-14",
+      "refs": []
+    },
+    "backup_generators": {
+      "var": "C",
+      "label": "Backup generators: count and fuel",
+      "value": null,
+      "unit": null,
+      "status": "unknown",
+      "source": "No Ohio EPA permit to install for backup generators found in case profile research",
+      "date": "2026-12-14",
+      "refs": []
+    },
+    "tenant": {
+      "var": "D",
+      "label": "Tenant",
+      "value": null,
+      "unit": null,
+      "status": "unknown",
+      "source": "Not disclosed by QTS",
+      "date": "2026-12-14",
+      "refs": []
+    },
+    "thor_purchase_acres": {
+      "var": "K",
+      "label": "Thor Van Wert LLC purchase, 8002 Mendon Rd",
+      "value": 221.15,
+      "unit": "ac",
+      "status": "documented",
+      "source": "Van Wert County Auditor sales report, Marsh Foundation Trustees to Thor Van Wert LLC",
+      "date": "2025-08-22",
+      "refs": [
+        "auditor"
+      ]
+    },
+    "thor_purchase_price": {
+      "var": "K",
+      "label": "Thor Van Wert LLC purchase price",
+      "value": 10394000,
+      "unit": "USD",
+      "status": "documented",
+      "source": "Van Wert County Auditor sales report, Marsh Foundation Trustees to Thor Van Wert LLC, 221.15 ac",
+      "date": "2025-08-22",
+      "refs": [
+        "auditor"
+      ]
+    },
+    "thor_resale_price": {
+      "var": "R",
+      "label": "Resale to QTS, same 221.15 ac",
+      "value": 110575000,
+      "unit": "USD",
+      "status": "documented",
+      "source": "Van Wert County Auditor sales report, Thor Van Wert Investment LLC etal to QTS, 221.15 ac",
+      "date": "2026-06-18",
+      "refs": [
+        "auditor"
+      ]
+    },
+    "thor_hold_days": {
+      "var": "R",
+      "label": "Days between purchase and resale",
+      "value": 300,
+      "unit": "days",
+      "status": "documented",
+      "source": "Computed from the two auditor sales report dates (2025-08-22 to 2026-06-18)",
+      "date": "2026-06-18",
+      "refs": [
+        "auditor"
+      ]
+    },
+    "parcel_boundaries": {
+      "var": "L",
+      "label": "Parcel boundaries of the site",
+      "value": null,
+      "unit": null,
+      "status": "unknown",
+      "source": "Parcel geometry not obtained. The county auditor GIS and the state parcel services were not reachable",
+      "date": "2026-12-14",
+      "refs": []
+    },
+    "site_frame_area": {
+      "var": "L",
+      "label": "Area inside the site's frame (US 30, Pleasant/Ridge township line, US 224, Mendon Rd)",
+      "value": 1020,
+      "unit": "ac",
+      "status": "documented",
+      "source": "Computed from Census TIGER/Line 2025 road centerlines by scripts/build-geo.mjs",
+      "date": "2025-01-01",
+      "refs": [
+        "census-tiger"
+      ]
+    },
+    "dist_fort_wayne": {
+      "var": "L",
+      "label": "Straight-line distance, site road frame to Fort Wayne city centroid",
+      "value": 33.1,
+      "unit": "mi",
+      "status": "documented",
+      "source": "Computed from Census TIGER/Line 2025 (site road frame and Fort Wayne city boundary) by scripts/build-geo.mjs",
+      "date": "2025-01-01",
+      "refs": [
+        "census-tiger"
+      ]
+    },
+    "dist_lima": {
+      "var": "L",
+      "label": "Straight-line distance, site road frame to Lima city centroid",
+      "value": 25.8,
+      "unit": "mi",
+      "status": "documented",
+      "source": "Computed from Census TIGER/Line 2025 (site road frame and Lima city boundary) by scripts/build-geo.mjs",
+      "date": "2025-01-01",
+      "refs": [
+        "census-tiger"
+      ]
+    },
+    "reservoir_capacity": {
+      "var": "W",
+      "label": "City reservoir capacity",
+      "value": 1.01,
+      "unit": "billion gal",
+      "status": "documented",
+      "source": "City of Van Wert water page (vanwert.org/?p=1641)",
+      "date": "2026-12-14",
+      "refs": [
+        "vw-water-page"
+      ]
+    },
+    "reservoir_usable_months": {
+      "var": "W",
+      "label": "Usable supply in reservoirs",
+      "value": "15 to 16",
+      "unit": "months",
+      "status": "documented",
+      "source": "City of Van Wert water page (vanwert.org/?p=1641)",
+      "date": "2026-12-14",
+      "refs": [
+        "vw-water-page"
+      ]
+    },
+    "city_source": {
+      "var": "W",
+      "label": "City raw water source",
+      "value": "Town Creek, pumped to upground reservoirs",
+      "unit": null,
+      "status": "documented",
+      "source": "City of Van Wert 2025 Consumer Confidence Report (PWSID OH8100611)",
+      "date": "2025",
+      "refs": [
+        "vw-ccr"
+      ]
+    },
+    "tthm_violation": {
+      "var": "W",
+      "label": "TTHM MCL violation, Q2 2026 running average (limit 0.080 mg/L)",
+      "value": 0.083,
+      "unit": "mg/L",
+      "status": "documented",
+      "source": "City of Van Wert Drinking Water Notice, Jun 24, 2026",
+      "date": "2026-06-24",
+      "decimals": 3,
+      "refs": [
+        "vw-water-notice"
+      ]
+    },
+    "council_vote": {
+      "var": "P",
+      "label": "Council vote on the three ordinances",
+      "value": "unanimous, readings waived, one abstention",
+      "unit": null,
+      "status": "documented",
+      "source": "The VW Independent, May 12, 2026 (council action of May 11, 2026)",
+      "date": "2026-05-11",
+      "refs": [
+        "vwi-0512"
+      ]
+    },
+    "petition_valid": {
+      "var": "P",
+      "label": "Valid signatures, citizen initiative to ban data centers in I-2",
+      "value": 255,
+      "unit": "signatures",
+      "status": "documented",
+      "source": "The VW Independent, Jul 27, 2026",
+      "date": "2026-07-27",
+      "refs": [
+        "vwi-0727"
+      ]
+    },
+    "petition_needed": {
+      "var": "P",
+      "label": "Signatures needed",
+      "value": 323,
+      "unit": null,
+      "status": "documented",
+      "source": "The VW Independent, Jul 27, 2026",
+      "date": "2026-07-27",
+      "refs": [
+        "vwi-0727"
+      ]
+    },
+    "revenue_projected": {
+      "var": "R",
+      "label": "Revenue projected over 20 years",
+      "value": 200000000,
+      "unit": "USD",
+      "status": "claimed",
+      "source": "QTS, as reported (case profile v0.3, R row)",
+      "date": "2026-05-29",
+      "refs": [
+        "ferrier-2026"
+      ]
+    },
+    "pilot_terms": {
+      "var": "R",
+      "label": "PILOT amount and city, county, Lincolnview and Vantage split",
+      "value": null,
+      "unit": null,
+      "status": "unknown",
+      "source": "Final CRA and PILOT terms not public as of the profile date",
+      "date": "2026-12-14",
+      "refs": []
+    },
+    "term_sheets_sent": {
+      "var": "R",
+      "label": "Term sheets and community benefits sent to the Lincolnview board",
+      "value": "Nov 23, 2026",
+      "unit": null,
+      "status": "documented",
+      "source": "The VW Independent, Nov 23, 2026",
+      "date": "2026-11-23",
+      "refs": [
+        "vwi-1123"
+      ]
+    },
+    "annex_684": {
+      "var": "P",
+      "label": "Adjoining annexation, Ridge Twp, east side of the site, rezoned I-2",
+      "value": 684,
+      "unit": "ac",
+      "status": "documented",
+      "source": "The VW Independent, Oct 26 and Nov 23, 2026",
+      "date": "2026-11-23",
+      "refs": [
+        "vwi-1026",
+        "vwi-1123"
+      ]
+    },
+    "annex_684_buyer": {
+      "var": "K",
+      "label": "Party to the letter of intent for the 684 ac",
+      "value": null,
+      "unit": null,
+      "status": "unknown",
+      "source": "Letter of intent signed, party under NDA (The VW Independent, Oct 26, 2026)",
+      "date": "2026-10-26",
+      "refs": [
+        "vwi-1026"
+      ]
+    },
+    "annex_156": {
+      "var": "P",
+      "label": "Separate annexation near Vision Industrial Park, Pleasant Twp, rezoned I-2",
+      "value": 156,
+      "unit": "ac",
+      "status": "documented",
+      "source": "The VW Independent, Nov 23, 2026",
+      "date": "2026-11-23",
+      "refs": [
+        "vwi-1123"
+      ]
+    },
+    "pjm_package_cost": {
+      "var": "Δ",
+      "label": "Combined AEP solution for four needs (Van Wert, Lima, Findlay, East Lima–Sorenson rebuild)",
+      "value": 607548000,
+      "unit": "USD",
+      "status": "projected",
+      "source": "PJM TEAC, Dec 1, 2026, AEP supplemental projects (status scoping)",
+      "date": "2026-12-01",
+      "refs": [
+        "pjm-teac"
+      ]
+    },
+    "pjm_in_service": {
+      "var": "Δ",
+      "label": "Package in-service date",
+      "value": "Sep 26, 2031",
+      "unit": null,
+      "status": "projected",
+      "source": "PJM TEAC, Dec 1, 2026",
+      "date": "2026-12-01",
+      "refs": [
+        "pjm-teac"
+      ]
+    },
+    "lima_need": {
+      "var": "E",
+      "label": "Lima need AEP-2025-OH016",
+      "value": "500 to 900",
+      "unit": "MW",
+      "status": "projected",
+      "source": "PJM TEAC, Dec 1, 2026",
+      "date": "2026-12-01",
+      "refs": [
+        "pjm-teac"
+      ]
+    },
+    "findlay_need": {
+      "var": "E",
+      "label": "Findlay need AEP-2025-OH018",
+      "value": 300,
+      "unit": "MW",
+      "status": "projected",
+      "source": "PJM TEAC, Dec 1, 2026",
+      "date": "2026-12-01",
+      "refs": [
+        "pjm-teac"
+      ]
+    },
+    "cost_allocation": {
+      "var": "Δ",
+      "label": "Who pays for the package: cost allocation",
+      "value": null,
+      "unit": null,
+      "status": "unknown",
+      "source": "No allocation filing found. Supplemental projects are ordinarily recovered through AEP zonal rates (case profile note), which is not confirmed for this package",
+      "date": "2026-12-14",
+      "refs": []
+    },
+    "qts_funds_energy": {
+      "var": "Δ",
+      "label": "QTS statement on energy infrastructure costs",
+      "value": "it funds 100% of energy infrastructure, at no cost to local bills",
+      "unit": null,
+      "status": "claimed",
+      "source": "QTS, q.com/data-centers/van-wert",
+      "date": "2026-05-29",
+      "refs": [
+        "qts-page"
+      ]
+    },
+    "basin": {
+      "var": "W",
+      "label": "Receiving basin",
+      "value": null,
+      "unit": null,
+      "status": "unknown",
+      "source": "To be confirmed. The case profile notes it is likely Little Auglaize to Auglaize to Maumee to Lake Erie",
+      "date": "2026-12-14",
+      "refs": []
+    },
+    "carbon": {
+      "var": "C",
+      "label": "Carbon of incremental load; backup generator emissions",
+      "value": null,
+      "unit": null,
+      "status": "unknown",
+      "source": "No Ohio EPA permit to install found, and PJM marginal emissions are not in the case file",
+      "date": "2026-12-14",
+      "refs": []
+    },
+    "puco_min_demand": {
+      "var": "Δ",
+      "label": "PUCO data-center tariff: minimum demand charge",
+      "value": 85,
+      "unit": "%",
+      "status": "documented",
+      "source": "PUCO Case No. 24-508-EL-ATA and July 2025 order",
+      "date": "2025-07",
+      "refs": [
+        "puco"
+      ]
+    },
+    "puco_terms": {
+      "var": "Δ",
+      "label": "Tariff terms",
+      "value": "12-year terms, 3-year exit fee",
+      "unit": null,
+      "status": "documented",
+      "source": "PUCO Case No. 24-508-EL-ATA and July 2025 order (as summarized in the STF infographic ledger)",
+      "date": "2025-07",
+      "refs": [
+        "puco"
+      ]
+    },
+    "dcste_pause": {
+      "var": "R",
+      "label": "Governor's pause on new data-center sales-tax exemption grants",
+      "value": "May 27, 2026",
+      "unit": null,
+      "status": "documented",
+      "source": "Governor DeWine release, May 27, 2026",
+      "date": "2026-05-27",
+      "refs": [
+        "governor"
+      ]
+    },
+    "dcste_approvals": {
+      "var": "R",
+      "label": "ORC 122.175 approvals on ODOD's public-records list; none for Van Wert",
+      "value": 21,
+      "unit": "approvals",
+      "status": "documented",
+      "source": "ODOD public-records list of ORC 122.175 approvals (released Nov 2026, via Compute Atlas)",
+      "date": "2026-11",
+      "refs": [
+        "odod"
+      ]
+    },
+    "qts_announce": {
+      "var": "P",
+      "label": "QTS Van Wert announcement",
+      "value": "May 29, 2026",
+      "unit": null,
+      "status": "documented",
+      "source": "QTS press release, May 29, 2026",
+      "date": "2026-05-29",
+      "refs": [
+        "qts-release"
+      ]
+    },
+    "hb646": {
+      "var": "R",
+      "label": "HB 646 (pending): new exemptions cut from 100% to 50%",
+      "value": "100% to 50%",
+      "unit": null,
+      "status": "projected",
+      "source": "The VW Independent, Dec 12, 2026",
+      "date": "2026-12-12",
+      "refs": [
+        "vwi-1212"
+      ]
+    },
+    "opsb_26_0276": {
+      "var": "E",
+      "label": "OPSB Case 26-0276, RP Mone–Maddox Creek rebuild: decision expected",
+      "value": "end of 2026",
+      "unit": null,
+      "status": "projected",
+      "source": "AEP Transmission, aeptransmission.com/ohio/Allen-Maddox",
+      "date": "2026-12-14",
+      "refs": [
+        "aep-allen"
+      ]
+    },
+    "pjm_fuel_mix": {
+      "var": "E",
+      "label": "Fuel mix serving the load",
+      "value": null,
+      "unit": null,
+      "status": "unknown",
+      "source": "PJM fuel mix not yet in the case file",
+      "date": "2026-12-14",
+      "refs": []
+    },
+    "chip_sourcing": {
+      "var": "M",
+      "label": "Chips and servers: type, count, origin",
+      "value": null,
+      "unit": null,
+      "status": "unknown",
+      "source": "Not disclosed by QTS or a tenant",
+      "date": "2026-12-14",
+      "refs": []
+    },
+    "tthm_limit": {
+      "var": "W",
+      "label": "TTHM maximum contaminant level",
+      "value": 0.08,
+      "unit": "mg/L",
+      "status": "documented",
+      "source": "City of Van Wert Drinking Water Notice, Jun 24, 2026",
+      "date": "2026-06-24",
+      "decimals": 3,
+      "refs": [
+        "vw-water-notice"
+      ]
+    },
+    "maddox_ties": {
+      "var": "E",
+      "label": "Maddox Creek 345 kV node: ties",
+      "value": "to Fort Wayne (Allen–Maddox Creek rebuild) and to East Lima",
+      "unit": null,
+      "status": "documented",
+      "source": "AEP Transmission, aeptransmission.com/Ohio/Allen-Maddox and /Ohio/MaddoxCreek-Norse",
+      "date": "2026-12-14",
+      "refs": [
+        "aep-allen",
+        "aep-norse"
+      ]
+    },
+    "tie_routes": {
+      "var": "E",
+      "label": "Routes of the 345 kV ties",
+      "value": null,
+      "unit": null,
+      "status": "unknown",
+      "source": "Line routes not mapped in this build",
+      "date": "2026-12-14",
+      "refs": []
+    },
+    "federal_rules": {
+      "var": "P",
+      "label": "Federal layer: FERC interconnection and PJM planning rules, chip trade policy",
+      "value": null,
+      "unit": null,
+      "status": "unknown",
+      "source": "Not yet in the case file",
+      "date": "2026-12-14",
+      "refs": []
+    },
+    "btm_gas": {
+      "var": "E",
+      "label": "Behind-the-meter gas generation at the site",
+      "value": null,
+      "unit": null,
+      "status": "unknown",
+      "source": "A case profile gap, with no filing found",
+      "date": "2026-12-14",
+      "refs": []
+    },
+    "scale_jump": {
+      "var": "P",
+      "label": "Opposition filings at PUCO, OPSB or in court after the failed petition",
+      "value": null,
+      "unit": null,
+      "status": "unknown",
+      "source": "None recorded in the case file as of 2026-12-14",
+      "date": "2026-12-14",
+      "refs": []
+    },
+    "owner": {
+      "var": "K",
+      "label": "Owner: QTS (Blackstone), through QTS Van Wert LLC and related entities",
+      "value": "QTS (Blackstone)",
+      "unit": null,
+      "status": "documented",
+      "source": "Van Wert County Auditor sales report (June 2026 transfers to QTS) and QTS press release of May 29, 2026",
+      "date": "2026-06-18",
+      "refs": [
+        "auditor",
+        "qts-release"
+      ]
+    },
+    "thor_multiple": {
+      "var": "R",
+      "label": "Resale price as a multiple of purchase price, same 221.15 ac",
+      "value": 10.6,
+      "unit": "x",
+      "decimals": 1,
+      "status": "documented",
+      "source": "Computed from the two auditor sales report prices ($110,575,000 / $10,394,000 = 10.64)",
+      "date": "2026-06-18",
+      "refs": [
+        "auditor"
+      ]
+    },
+    "thor_purchase_per_acre": {
+      "var": "K",
+      "label": "Thor Van Wert LLC purchase, price per acre",
+      "value": 47000,
+      "unit": "USD/ac",
+      "approx": true,
+      "status": "documented",
+      "source": "Computed from the auditor sales report ($10,394,000 / 221.15 ac = $47,000)",
+      "date": "2025-08-22",
+      "refs": [
+        "auditor"
+      ]
+    },
+    "thor_resale_per_acre": {
+      "var": "R",
+      "label": "Resale to QTS, price per acre",
+      "value": 500000,
+      "unit": "USD/ac",
+      "status": "documented",
+      "source": "Computed from the auditor sales report ($110,575,000 / 221.15 ac = $500,000)",
+      "date": "2026-06-18",
+      "refs": [
+        "auditor"
+      ]
+    },
+    "rack_count": {
+      "var": "M",
+      "label": "Halls, racks and servers: layout, count and type",
+      "value": null,
+      "unit": null,
+      "status": "unknown",
+      "source": "No site plan or equipment list published or obtained as of the profile date",
+      "date": "2026-12-14",
+      "refs": []
+    },
+    "annexed_from": {
+      "var": "P",
+      "label": "Townships the site was annexed from",
+      "value": "Ridge and Hoaglin Twps",
+      "unit": null,
+      "status": "documented",
+      "source": "Case profile v0.3, boundary section, compiling the City of Van Wert and The VW Independent",
+      "date": "2026-05-11",
+      "refs": [
+        "vwi-0512",
+        "ferrier-2026"
+      ]
+    },
+    "council_abstainer": {
+      "var": "P",
+      "label": "Council member who abstained",
+      "value": "a Marsh Foundation employee",
+      "unit": null,
+      "status": "documented",
+      "source": "The VW Independent, May 12, 2026 (council action of May 11, 2026), as compiled in case profile v0.3 (P row)",
+      "date": "2026-05-11",
+      "refs": [
+        "vwi-0512"
+      ]
+    },
+    "opposition_concerns": {
+      "var": "S",
+      "label": "Concerns raised by opponents",
+      "value": "water levels, noise and light",
+      "unit": null,
+      "status": "documented",
+      "source": "The VW Independent, as compiled in case profile v0.3 (P row). The article date is not recorded in the profile, so the date given is the profile's research date",
+      "date": "2026-12-14",
+      "refs": [
+        "ferrier-2026"
+      ]
+    },
+    "hearing_684": {
+      "var": "P",
+      "label": "Speakers on the 684 ac at the public hearing",
+      "value": "no speakers",
+      "unit": null,
+      "status": "documented",
+      "source": "The VW Independent, Oct 26, 2026 (public hearing of Oct 26, 2026)",
+      "date": "2026-10-26",
+      "refs": [
+        "vwi-1026"
+      ]
+    },
+    "annex_684_vote": {
+      "var": "P",
+      "label": "684 ac annexation, council action",
+      "value": "approved on third reading and rezoned I-2",
+      "unit": null,
+      "status": "documented",
+      "source": "The VW Independent, Nov 23, 2026",
+      "date": "2026-11-23",
+      "refs": [
+        "vwi-1123"
+      ]
+    },
+    "lincolnview_vote": {
+      "var": "P",
+      "label": "Lincolnview board vote on the term sheets",
+      "value": null,
+      "unit": null,
+      "status": "unknown",
+      "source": "No Lincolnview board action reported as of the profile date (case profile v0.3, R and P rows)",
+      "date": "2026-12-14",
+      "refs": [
+        "ferrier-2026"
+      ]
+    },
+    "cra_vote": {
+      "var": "P",
+      "label": "Council vote on the CRA",
+      "value": null,
+      "unit": null,
+      "status": "unknown",
+      "source": "No vote date set. The CRA goes to council after Lincolnview acts (The VW Independent, Nov 23, 2026)",
+      "date": "2026-11-23",
+      "refs": [
+        "vwi-1123"
+      ]
+    },
+    "vantage_gift": {
+      "var": "R",
+      "label": "QTS pledge to Vantage Career Center",
+      "value": 100000,
+      "unit": "USD",
+      "status": "claimed",
+      "source": "QTS commitment as reported, compiled in case profile v0.3 (R row). The article date is not recorded in the profile, so the date given is the profile's research date",
+      "date": "2026-12-14",
+      "refs": [
+        "ferrier-2026"
+      ]
+    },
+    "n2n_pledge": {
+      "var": "R",
+      "label": "QTS pledge to AEP Ohio Neighbor to Neighbor, over 3 years",
+      "value": 3000000,
+      "unit": "USD",
+      "status": "claimed",
+      "source": "QTS commitment as reported, compiled in case profile v0.3 (R row). The article date is not recorded in the profile, so the date given is the profile's research date",
+      "date": "2026-12-14",
+      "refs": [
+        "ferrier-2026"
+      ]
+    },
+    "benefits_governance": {
+      "var": "R",
+      "label": "Community benefits governance",
+      "value": "Van Wert County Foundation as fiscal agent, a city board and a five-member county board",
+      "unit": null,
+      "status": "documented",
+      "source": "The VW Independent, Oct 26, 2026",
+      "date": "2026-10-26",
+      "refs": [
+        "vwi-1026"
+      ]
+    },
+    "relief_plate1": {
+      "var": "n",
+      "label": "Relief across Plate 1 (250 m cells)",
+      "value": 25.5,
+      "unit": "m",
+      "decimals": 1,
+      "status": "documented",
+      "source": "Computed from the USGS 3DEP 1 arc-second DEM by scripts/build-terrain.mjs, from 223.9 to 249.4 m above sea level",
+      "date": "2026",
+      "refs": [
+        "usgs-3dep"
+      ]
+    },
+    "relief_plate2": {
+      "var": "n",
+      "label": "Relief across Plate 2 (1 km cells)",
+      "value": 130.5,
+      "unit": "m",
+      "decimals": 1,
+      "status": "documented",
+      "source": "Computed from the USGS 3DEP 1 arc-second DEM by scripts/build-terrain.mjs, from 197.8 to 328.3 m above sea level",
+      "date": "2026",
+      "refs": [
+        "usgs-3dep"
+      ]
+    },
+    "phase1_buildings": {
+      "var": "M",
+      "label": "Buildings in Phase 1",
+      "value": 2,
+      "unit": "buildings",
+      "status": "claimed",
+      "source": "Site plan rendering, Phase 1 outline. Publisher and date to confirm",
+      "date": "2026-12-19",
+      "refs": [
+        "site-plan"
+      ]
+    },
+    "onsite_substations": {
+      "var": "E",
+      "label": "Substations on site in the plan",
+      "value": 4,
+      "unit": "substations",
+      "status": "claimed",
+      "source": "Site plan rendering, four substations on site plus AEP infrastructure north of US 224. Capacity not shown. Publisher and date to confirm",
+      "date": "2026-12-19",
+      "refs": [
+        "site-plan"
+      ]
+    }
+  },
+  "references": {
+    "aep-allen": {
+      "cite": "AEP Transmission n.d.-a",
+      "sort": "aep transmission nd a",
+      "text": "AEP Transmission. n.d.-a. Allen–Maddox transmission line rebuild, project web page (Ohio Power Siting Board Case 26-0276). Accessed December 14, 2026. https://www.aeptransmission.com/ohio/Allen-Maddox."
+    },
+    "aep-norse": {
+      "cite": "AEP Transmission n.d.-b",
+      "sort": "aep transmission nd b",
+      "text": "AEP Transmission. n.d.-b. Maddox Creek–Norse 345 kV transmission project, project web page. Accessed December 14, 2026. https://www.aeptransmission.com/Ohio/MaddoxCreek-Norse."
+    },
+    "aep-openhouse": {
+      "cite": "AEP Transmission n.d.-c",
+      "sort": "aep transmission nd c",
+      "text": "AEP Transmission. n.d.-c. Maddox Creek–Norse virtual open house, project schedule (PDF). Accessed December 14, 2026. https://www.aeptransmission.com/Ohio/MaddoxCreek-Norse."
+    },
+    "vw-ccr": {
+      "cite": "City of Van Wert 2025",
+      "sort": "city of van wert 2025",
+      "text": "City of Van Wert. 2025. <i>2025 Consumer Confidence Report</i>. Public water system OH8100611. Van Wert, OH. https://vanwert.org."
+    },
+    "vw-pc-notice": {
+      "cite": "City of Van Wert 2026a",
+      "sort": "city of van wert 2026a",
+      "text": "City of Van Wert. 2026a. Planning Commission notice on annexation and zoning, area of 773.565 and 128.133 acres, parcels 17-034718.0000, 17-034718.0100, 33-047500.0000 and 12-034459.0000. March 26, 2026. https://vanwert.org."
+    },
+    "vw-water-notice": {
+      "cite": "City of Van Wert 2026b",
+      "sort": "city of van wert 2026b",
+      "text": "City of Van Wert. 2026b. Drinking water notice on total trihalomethanes. June 24, 2026. https://vanwert.org."
+    },
+    "vw-water-page": {
+      "cite": "City of Van Wert n.d.",
+      "sort": "city of van wert nd",
+      "text": "City of Van Wert. n.d. Water department web page. Accessed December 14, 2026. https://vanwert.org/?p=1641."
+    },
+    "ferrier-2026": {
+      "cite": "Ferrier 2026",
+      "sort": "ferrier spencer 2026",
+      "text": "Ferrier, Spencer. 2026. “STF Case Profile: QTS Van Wert (Mega Site), Van Wert, Ohio.” Draft v0.3, December 14, 2026. Unpublished manuscript."
+    },
+    "natural-earth": {
+      "cite": "Natural Earth n.d.",
+      "sort": "natural earth nd",
+      "text": "Natural Earth. n.d. <i>Natural Earth</i> vector map data, distributed as TopoJSON in world-atlas 2.0.2. https://www.naturalearthdata.com."
+    },
+    "odod": {
+      "cite": "ODOD 2026",
+      "sort": "odod 2026",
+      "text": "ODOD (Ohio Department of Development). 2026. List of approvals under Ohio Revised Code 122.175. Public records response, November 2026. Obtained via Compute Atlas, https://compute-atlas.com."
+    },
+    "governor": {
+      "cite": "Office of the Governor of Ohio 2026",
+      "sort": "office of the governor of ohio 2026",
+      "text": "Office of the Governor of Ohio. 2026. Press release on pausing new grants of the data center sales tax exemption. May 27, 2026."
+    },
+    "ohio-epa-noi": {
+      "cite": "Ohio EPA 2026",
+      "sort": "ohio epa 2026",
+      "text": "Ohio EPA (Ohio Environmental Protection Agency). 2026. Notice of intent for coverage under the construction stormwater general permit OHC000006, facility 2GC08872*AG, filed by QTS Realty Trust Inc. July 21, 2026. Accessed via https://datacenterdata.com."
+    },
+    "osm-lakes": {
+      "cite": "OpenStreetMap contributors 2018",
+      "sort": "openstreetmap contributors 2018",
+      "text": "OpenStreetMap contributors. 2018. Lake polygons at 10 km resolution, distributed in geo-maps (earth-lakes-10km) by Simone Primarosa. Open Database License (ODbL). https://github.com/simonepri/geo-maps."
+    },
+    "pjm-teac": {
+      "cite": "PJM Interconnection 2026",
+      "sort": "pjm interconnection 2026",
+      "text": "PJM Interconnection. 2026. AEP supplemental projects. Item 03, Transmission Expansion Advisory Committee meeting, December 1, 2026. https://www.pjm.com."
+    },
+    "puco": {
+      "cite": "PUCO 2025",
+      "sort": "puco 2025",
+      "text": "PUCO (Public Utilities Commission of Ohio). 2025. Order in Case No. 24-508-EL-ATA, data center tariff of Ohio Power Company (AEP Ohio). July 2025."
+    },
+    "qts-release": {
+      "cite": "QTS 2026",
+      "sort": "qts 2026",
+      "text": "QTS. 2026. Press release announcing the Van Wert campus. May 29, 2026."
+    },
+    "qts-page": {
+      "cite": "QTS n.d.",
+      "sort": "qts nd",
+      "text": "QTS. n.d. Van Wert data center campus web page. Accessed December 14, 2026. https://www.q.com/data-centers/van-wert."
+    },
+    "census-cb": {
+      "cite": "U.S. Census Bureau 2017",
+      "sort": "us census bureau 2017",
+      "text": "U.S. Census Bureau. 2017. <i>Cartographic Boundary Files</i>, states at 1:10,000,000. Distributed as TopoJSON in us-atlas 3.0.1. https://www.census.gov/geographies/mapping-files.html."
+    },
+    "census-tiger": {
+      "cite": "U.S. Census Bureau 2025",
+      "sort": "us census bureau 2025",
+      "text": "U.S. Census Bureau. 2025. <i>TIGER/Line Shapefiles, 2025</i>. Places, county subdivisions, school districts, roads and linear water for Ohio and Indiana. https://www2.census.gov/geo/tiger/TIGER2025/."
+    },
+    "usgs-3dep": {
+      "cite": "U.S. Geological Survey n.d.",
+      "sort": "us geological survey nd",
+      "text": "U.S. Geological Survey. n.d. <i>3D Elevation Program 1 Arc-Second Digital Elevation Models</i>. Tiles n41w084 to n42w086. Accessed December 19, 2026. https://www.usgs.gov/3d-elevation-program."
+    },
+    "site-plan": {
+      "cite": "<i>Van Wert Campus Site Plan</i> n.d.",
+      "sort": "van wert campus site plan nd",
+      "text": "<i>Van Wert Campus Site Plan</i>. n.d. Rendering of Phase 1 and future development on an aerial photograph. Supplied by the author, December 19, 2026. Publisher and date to confirm."
+    },
+    "auditor": {
+      "cite": "Van Wert County Auditor 2026",
+      "sort": "van wert county auditor 2026",
+      "text": "Van Wert County Auditor. 2026. Real estate sales report, transfers from May 2025 to December 14, 2026. Accessed December 14, 2026. https://auditor.vanwertcountyohio.gov/SalesReport/Tabular."
+    },
+    "vwi-0512": {
+      "cite": "<i>VW Independent</i>, May 12, 2026",
+      "sort": "vw independent 2026-05-12",
+      "text": "<i>VW Independent</i> (Van Wert, OH). May 12, 2026. Report on the city council vote on annexation and zoning of May 11, 2026. https://thevwindependent.com.",
+      "headline": "to add"
+    },
+    "vwi-0529": {
+      "cite": "<i>VW Independent</i>, May 29, 2026",
+      "sort": "vw independent 2026-05-29",
+      "text": "<i>VW Independent</i> (Van Wert, OH). May 29, 2026. Report on the QTS Van Wert announcement. https://thevwindependent.com.",
+      "headline": "to add"
+    },
+    "vwi-0611": {
+      "cite": "<i>VW Independent</i>, June 11, 2026",
+      "sort": "vw independent 2026-06-11",
+      "text": "<i>VW Independent</i> (Van Wert, OH). June 11, 2026. Report on the campus water supply. https://thevwindependent.com.",
+      "headline": "to add"
+    },
+    "vwi-0727": {
+      "cite": "<i>VW Independent</i>, July 27, 2026",
+      "sort": "vw independent 2026-07-27",
+      "text": "<i>VW Independent</i> (Van Wert, OH). July 27, 2026. Report on the initiative petition and the campus water supply. https://thevwindependent.com.",
+      "headline": "to add"
+    },
+    "vwi-1026": {
+      "cite": "<i>VW Independent</i>, October 26, 2026",
+      "sort": "vw independent 2026-10-26",
+      "text": "<i>VW Independent</i> (Van Wert, OH). October 26, 2026. Report on the city council meeting and public hearing of October 26, 2026. https://thevwindependent.com.",
+      "headline": "to add"
+    },
+    "vwi-1123": {
+      "cite": "<i>VW Independent</i>, November 23, 2026",
+      "sort": "vw independent 2026-11-23",
+      "text": "<i>VW Independent</i> (Van Wert, OH). November 23, 2026. Report on the annexations, rezoning and term sheets. https://thevwindependent.com.",
+      "headline": "to add"
+    },
+    "vwi-1212": {
+      "cite": "<i>VW Independent</i>, December 12, 2026",
+      "sort": "vw independent 2026-12-12",
+      "text": "<i>VW Independent</i> (Van Wert, OH). December 12, 2026. Report on Ohio House Bill 646. https://thevwindependent.com.",
+      "headline": "to add"
+    },
+    "mosier-2012": {
+      "cite": "Mosier 2012",
+      "sort": "mosier dave 2012",
+      "text": "Mosier, Dave. 2012. “VW City Council Hears Megasite Update.” <i>VW Independent</i> (Van Wert, OH), January 24, 2012. https://thevwindependent.com/news/2012/01/24/city-council-hears-update-on-jobs-ready-site-project/."
+    },
+    "mosier-2013": {
+      "cite": "Mosier 2013",
+      "sort": "mosier dave 2013",
+      "text": "Mosier, Dave. 2013. “Site Selectors Get Tour of Local Megasite.” <i>VW Independent</i> (Van Wert, OH), June 21, 2013. https://thevwindependent.com/news/2013/06/21/site-selectors-get-helicopter-tour-of-local-megasite/."
+    }
+  }
+}
