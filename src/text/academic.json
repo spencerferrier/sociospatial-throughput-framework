@@ -152,6 +152,7 @@
     "plate": "Plate",
     "noWebGL": "This browser cannot draw the 3D scale models, so each step shows a still image of the same view.",
     "reducedMotion": "Motion is reduced, so each step shows a still image of the same view.",
+    "glError": "The 3D scale models could not be drawn in this browser, so each step shows a still image of the same view.",
     "interpretation": "Interpretation",
     "sources": "Sources",
     "method": "Method",

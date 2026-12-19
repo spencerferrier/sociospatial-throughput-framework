@@ -12,7 +12,7 @@ const TOKEN_CLASS = { K: 'in', E: 'in', W: 'in', M: 'in', L: 'in', H: 'out', C: 
 const COLOR_VAR = { ink: 'var(--ink)', in: 'var(--in)', out: 'var(--out)', money: 'var(--money)' };
 const params = new URLSearchParams(location.search);
 const CAPTURE = params.has('capture');           // hides the cards, for still images
-const FORCE = params.get('fallback');            // 'nogl' or 'reduced', for testing the fallback
+const FORCE = params.get('fallback');            // 'nogl', 'reduced' or 'error', for testing the fallback
 
 const $ = (sel, el = document) => el.querySelector(sel);
 const h = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
@@ -21,6 +21,9 @@ const ease = (t) => t * t * (3 - 2 * t);
 
 let data, text, geoMeta, ui;
 let PLATES, BUILD_ORDER, STEPS;   // from the case's story.js, passed to main()
+let SECTIONS = null;               // the built cards, for the fallback
+let stop3D = null;                 // stops the 3D scene, set by run3D
+let fellBack = false;
 const usedAll = new Set();
 
 function tok(t) {
@@ -219,10 +222,17 @@ function setupInteraction() {
 }
 
 // ---------------------------------------------------------------- fallback: still images
+// mode: 'nogl' (no WebGL), 'reduced' (reduced motion) or 'error' (the 3D scene failed to start,
+// failed while drawing, or the browser took its graphics context away). Runs once.
 function fallback(sections, mode) {
+  if (fellBack || !sections) return;
+  fellBack = true;
+  // keep the reader at the same step: the first card whose bottom is still on screen
+  const at = sections.find((s) => s.el.getBoundingClientRect().bottom > 0);
+  try { stop3D?.(); } catch (e) { console.error(e); }
   document.body.classList.add('fallback');
   const note = $('#modeNote');
-  note.textContent = mode === 'nogl' ? ui.noWebGL : ui.reducedMotion;
+  note.textContent = { nogl: ui.noWebGL, reduced: ui.reducedMotion, error: ui.glError ?? ui.noWebGL }[mode];
   note.hidden = false;
   for (const s of sections) {
     if (!s.still) continue;
@@ -233,7 +243,15 @@ function fallback(sections, mode) {
     s.el.insertBefore(img, s.el.firstChild);
   }
   $('#loading').hidden = true;
+  if (mode === 'error' && at && at !== sections[0]) at.el.scrollIntoView({ block: 'start' });
+  window.__fallback = mode;
   window.__ready = true;
+}
+// the 3D scene failed: show the still images instead of leaving the cards over an empty canvas
+function failed3D(e) {
+  console.error('3D scene failed, showing still images instead', e);
+  window.__glError = String((e && e.message) || e);
+  fallback(SECTIONS, 'error');
 }
 
 function hasWebGL() {
@@ -255,11 +273,16 @@ export async function main(story) {
     $('#loading').textContent = ui.loading;
     await Promise.all(['400 16px Archivo', '700 16px Archivo', '400 16px "Space Mono"', '400 16px "Source Serif 4"', '700 16px "Source Serif 4"'].map((f) => document.fonts.load(f)));
     const sections = buildDOM();
+    SECTIONS = sections;
     setupInteraction();
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches || FORCE === 'reduced';
     if (FORCE === 'nogl' || !hasWebGL()) return fallback(sections, 'nogl');
     if (reduced) return fallback(sections, 'reduced');
-    await run3D(sections);
+    try {
+      await run3D(sections);
+    } catch (e) {
+      failed3D(e);
+    }
   } catch (e) {
     console.error(e);
     window.__error = String((e && e.stack) || e);
@@ -268,7 +291,10 @@ export async function main(story) {
 
 async function run3D(sections) {
   if (CAPTURE) document.body.classList.add('capture');
+  if (FORCE === 'error') throw new Error('fallback=error (test)');
   const canvas = $('#gl');
+  // a lost context (the browser reclaiming graphics memory, a GPU reset) would leave an empty canvas
+  canvas.addEventListener('webglcontextlost', (e) => failed3D(new Error('WebGL context lost')), { once: true });
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: CAPTURE });
   renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
   renderer.shadowMap.enabled = true;
@@ -699,9 +725,13 @@ async function run3D(sections) {
     if (ins) out.push([ins.e, -1.4], [ins.w, -0.6], [ins.h, -0.9]);
     return out;
   };
-  let last = performance.now(), frames = 0;
+  let last = performance.now(), frames = 0, dead = false;
   function loop(now) {
+    if (dead) return;
     requestAnimationFrame(loop);
+    try { draw(now); } catch (e) { failed3D(e); }
+  }
+  function draw(now) {
     const dt = Math.min(0.1, (now - last) / 1000);
     const cur = STEPS[view.si] ?? STEPS[0];
     const tick = mounted[cur.plate]?.plate.tick;   // a plate that animates itself (the closing loops)
@@ -729,8 +759,15 @@ async function run3D(sections) {
   }
 
   window.__stf = { frames: 0, render: () => { update(); request(); }, sections: () => secs.map((s) => ({ id: s.el.dataset.id ?? (s.outro ? 'outro' : 'intro'), rest: Math.round(s.rest) })), stats: () => renderer.info.render };
+  const onResize = () => { layout(); update(); };
   addEventListener('scroll', update, { passive: true });
-  addEventListener('resize', () => { layout(); update(); });
+  addEventListener('resize', onResize);
+  stop3D = () => {
+    dead = true;
+    removeEventListener('scroll', update);
+    removeEventListener('resize', onResize);
+    renderer.dispose();
+  };
 
   // Plate 0 and the inset first, then the rest of the table in the background
   await buildPlate('p0');
@@ -739,8 +776,10 @@ async function run3D(sections) {
   await buildPlate('inset');
   for (const key of BUILD_ORDER.slice(2)) {
     await new Promise((r) => setTimeout(r, 30));
+    if (dead) return;
     await buildPlate(key);
   }
+  if (dead) return;
   layout(); update();
   window.__ready = true;
 }

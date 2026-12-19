@@ -37,7 +37,7 @@ Documented facts (deed, filing, permit) are drawn solid. Company claims are an o
 ## Build and check
 
 1. Run `npm ci`.
-2. Serve the repository root with any static server and open `/src/index.html` (add `?c=<case>` for another case). Add `?fallback=nogl` or `?fallback=reduced` to see the still-image fallback, or `?capture=1` to hide the cards.
+2. Serve the repository root with any static server and open `/src/index.html` (add `?c=<case>` for another case). Add `?fallback=nogl`, `?fallback=reduced` or `?fallback=error` to see the still-image fallback, or `?capture=1` to hide the cards.
 3. Run `npm run render -- N` to render Van Wert frame N into `renders/frame-N.png`. `src/frame.html?f=N` shows the same frame in a browser.
 4. Run `node scripts/shoot-scroll.mjs 640 800 renders/stills/van-wert src/index.html "c=van-wert&capture=1"` to remake the fallback stills, then keep the 13 files the folder already has.
 5. Run `npm run build` to write `site/`, and `npm run export` to copy the frames to `export/facebook/`.
