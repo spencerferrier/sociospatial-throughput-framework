@@ -1,10 +1,8 @@
 {
   "meta": {
     "version": "academic",
-    "title": "Reading a Data Center Across Six Scales · QTS Van Wert",
-    "search": "A scroll-driven 3D explainer that follows the QTS Van Wert data center campus in Ohio through six scale models on one table, from the fence line out to the planet. Readers scroll through short step cards, tap any number for its source and date, and open a glossary of the Sociospatial Throughput Framework. Pale matte models with blue, orange and gold flow lines, like a newspaper scrollytelling piece.",
     "framework": "Sociospatial Throughput Framework (STF)",
-    "note": "All on-screen wording for the academic version. Placeholders {fact_id} are filled from the case file; {fact_id|round} rounds, {fact_id|value} drops the unit."
+    "note": "Wording shared by every case in the academic version. Each case adds its own in src/cases/<case>/text/academic.json, merged over this file. Placeholders {fact_id} are filled from the case file; {fact_id|round} rounds, {fact_id|value} drops the unit."
   },
   "status": {
     "documented": {
@@ -44,347 +42,8 @@
     "x": "times"
   },
   "approxPrefix": "about ",
-  "frame0": {
-    "eyebrow": "Sociospatial Throughput Framework · Plate 0 · Node n · scale model 1:2,000",
-    "title": "QTS Van Wert, inside the fence line",
-    "deck": "About {site_area_annexed|round} acres of farmland north of US 30, annexed by the City of Van Wert. QTS plans {buildings_planned}, and a PJM filing lists {load_need_2028} of new load here by the end of 2028 and {load_need_2031} more by 2031. Heat load, backup generators and tenant are <b>not disclosed</b>.",
-    "moment": "Moment 3 of 5 · Build · case file as of {as_of}",
-    "labels": {
-      "boundary": {
-        "title": "Site and road frame",
-        "body": "{site_area_annexed} annexed {annexation_date} from Ridge and Hoaglin Twps, inside a frame of US 30, the township line, US 224 and Mendon Rd ({site_frame_area}). Parcel lines not mapped."
-      },
-      "grading": {
-        "title": "Excavation underway",
-        "body": "{excavation_area}, drawn where the site plan puts Phase 1 (an inference). An Ohio EPA stormwater filing covers {stormwater_disturbance_area} of disturbance."
-      },
-      "buildings": {
-        "title": "Seven buildings",
-        "body": "First targeted {first_building_target}. Footprints traced from the site plan, {phase1_buildings} in Phase 1. Heights are schematic."
-      },
-      "power": {
-        "title": "Power in",
-        "body": "New {norse_substation_voltage} Norse substation and {line_length} line from Maddox Creek. {load_need_2028} by end 2028."
-      },
-      "water": {
-        "title": "Water in",
-        "body": "Initial fill {initial_fill} from the city, then a closed loop, per QTS."
-      },
-      "heat": {
-        "title": "Heat out",
-        "body": "The plan draws equipment rows along each hall. What they hold, the heat load and the backup generators are not disclosed."
-      },
-      "compute": {
-        "title": "Compute out",
-        "body": "Leaves for global circuits. Tenant not disclosed."
-      }
-    },
-    "interpretation": {
-      "tag": "Interpretation · Pr1",
-      "props": [
-        "Pr1"
-      ],
-      "body": "The asset moved first. {thor_purchase_acres} bought for {thor_purchase_price} in August 2025 sold to QTS for {thor_resale_price}, {thor_hold_days} later, before any power flowed."
-    },
-    "plinth": {
-      "name": "Plate 0 · Node n",
-      "scale": "1:2,000"
-    },
-    "schematicNote": "Roads, creeks and ponds from Census TIGER/Line 2025, true to scale at 1:2,000. Buildings, substations and stormwater ponds are traced from the site plan rendering onto the measured roads, accurate to tens of meters. Heights are not in the plan and are schematic. Parcel lines are not mapped. The excavation placed under Phase 1, the equipment rows and the line and pipe routes are schematic. Trees are landscape character only.",
-    "places": {
-      "us30": "US 30",
-      "stripe": "Stripe Rd",
-      "mendon": "Mendon Rd",
-      "us224": "US 224",
-      "us127": "US 127"
-    }
-  },
   "legendTitle": "How solid a thing looks shows how well it is known",
   "sourcesTitle": "Sources",
-  "moment": "Moment 3 of 5 · Build · case file as of {as_of}",
-  "frame1": {
-    "eyebrow": "Sociospatial Throughput Framework · Plate 1 · Locale ⊂1 · scale model 1:20,000",
-    "title": "Who the deal runs through",
-    "deck": "The site was annexed to the City of Van Wert but sits in Lincolnview Local School District, which the PILOT is set to reach. QTS projects {revenue_projected} over 20 years. The PILOT amount and its split are <b>not disclosed</b>.",
-    "labels": {
-      "site": {
-        "title": "The site, annexed",
-        "body": "{site_area_annexed} annexed {annexation_date}. The council vote was {council_vote}."
-      },
-      "schools": {
-        "title": "Lincolnview Local SD",
-        "body": "Term sheets went to its board {term_sheets_sent}, and the CRA goes to council after. The PILOT amount and split are not disclosed."
-      },
-      "annex684": {
-        "title": "More land, rezoned I-2",
-        "body": "{annex_684} next door, annexed and rezoned. The party to its letter of intent is under NDA. Also {annex_156} near Vision Industrial Park."
-      },
-      "petition": {
-        "title": "The petition",
-        "body": "An initiative to ban data centers in I-2 failed with {petition_valid|value} valid signatures of {petition_needed} needed."
-      },
-      "reservoirs": {
-        "title": "The city's water",
-        "body": "Town Creek, pumped to upground reservoirs holding {reservoir_capacity}. The Q2 2026 TTHM violation was {tthm_violation} against a limit of {tthm_limit}."
-      }
-    },
-    "interpretation": {
-      "tag": "Interpretation · Pr3 · Pr5",
-      "props": [
-        "Pr3",
-        "Pr5"
-      ],
-      "body": "Fiscal R is set to land in Lincolnview, not in the city's schools, while the city gains territory. Annexation is the deal mechanism. Organized opposition stayed under the threshold, {petition_valid|value} of {petition_needed}, so amplification has not yet produced a binding vote."
-    },
-    "plinth": {
-      "name": "Plate 1 · Locale",
-      "scale": "1:20,000"
-    },
-    "schematicNote": "City limits, townships, school districts, roads and water from Census TIGER/Line 2025. Legal boundaries are as of January 1, 2025, so the city line predates the May 2026 annexation. Road and creek widths are exaggerated. The 684 ac is drawn as a dashed circle of true area, because its outline and exact position are not mapped. The petition ring marks the city as a whole. Flags mark votes, solid when decided and dashed when still to come, and their placements are schematic. Relief across the plate is {relief_plate1}, under 1.5 mm at this scale, so the model is drawn flat.",
-    "places": {
-      "vanwert": "Van Wert",
-      "us30": "US 30",
-      "us127": "US 127",
-      "towncreek": "Town Creek",
-      "lvsd": "Lincolnview Local SD",
-      "vwsd": "Van Wert City SD",
-      "twp_Pleasant": "Pleasant Twp",
-      "twp_Ridge": "Ridge Twp",
-      "twp_Hoaglin": "Hoaglin Twp",
-      "twp_Union": "Union Twp"
-    }
-  },
-  "frame2": {
-    "eyebrow": "Sociospatial Throughput Framework · Plate 2 · MCMR edge ⊂2 · scale model 1:150,000",
-    "title": "Between metropolitan edges",
-    "deck": "Van Wert is not located along a metropolitan edge but in the interstitial zone between two. The site sits {dist_lima} from Lima and {dist_fort_wayne} from Fort Wayne, beside a 345 kV node that ties both.",
-    "labels": {
-      "fw": {
-        "title": "Fort Wayne",
-        "body": "{dist_fort_wayne} from the site, straight line between centroids."
-      },
-      "lima": {
-        "title": "Lima",
-        "body": "{dist_lima} away. PJM lists a Lima load need of {lima_need} in the same package."
-      },
-      "site": {
-        "title": "A node in the interstitial zone",
-        "body": "Farmland between two metropolitan areas. The nearest grid node, Maddox Creek 345 kV, is about {line_length} from the site."
-      },
-      "ties": {
-        "title": "345 kV ties",
-        "body": "Maddox Creek ties {maddox_ties}. The routes are not mapped, so they are drawn dashed."
-      }
-    },
-    "places": {
-      "fw": "Fort Wayne",
-      "lima": "Lima",
-      "vanwert": "Van Wert",
-      "indiana": "Indiana",
-      "ohio": "Ohio"
-    },
-    "interpretation": {
-      "tag": "Interpretation · Pr2",
-      "props": [
-        "Pr2"
-      ],
-      "body": "Van Wert fits the second clause. The pull here is the 345 kV node at Maddox Creek rather than a metropolitan edge. Google's campus at the edge of Fort Wayne, on this same plate, is the direct test of the first clause in a later case."
-    },
-    "plinth": {
-      "name": "Plate 2 · MCMR edge",
-      "scale": "1:150,000 · relief ×20"
-    },
-    "schematicNote": "A map, not a measured model. Relief from USGS 3DEP 1 arc-second elevation in 1 km cells, exaggerated 20 times ({relief_plate2} of relief in all). City footprints and primary roads from Census TIGER/Line 2025, county and state lines from us-atlas. Cities stand 3 to 6 mm above the ground for legibility (heights are not data). Road widths exaggerated. Distances are straight lines between centroids."
-  },
-  "frame3": {
-    "eyebrow": "Sociospatial Throughput Framework · Plate 3 · Megaregional commons ⊂3 · scale model 1:1,000,000",
-    "title": "Burdens pool at the commons",
-    "deck": "The grid work arrives as one PJM package of {pjm_package_cost}, shared by Van Wert, Lima, Findlay and a 1955 line. Who pays for it is <b>not disclosed</b>, and the basin and the airshed are not confirmed.",
-    "labels": {
-      "package": {
-        "title": "One package, four needs",
-        "body": "AEP's combined solution in PJM's Dec 1 review costs {pjm_package_cost}, in service {pjm_in_service}, status scoping. It also serves Lima, Findlay and the East Lima–Sorenson rebuild, so it is not Van Wert's cost alone."
-      },
-      "loads": {
-        "title": "Load needs",
-        "body": "Van Wert {load_need_2028} by 2028 and {load_need_2031} more by 2031. Lima {lima_need}, Findlay {findlay_need}. Columns are drawn at 1 mm = 10 MW."
-      },
-      "whopays": {
-        "title": "Who pays",
-        "body": "QTS says {qts_funds_energy}. How the package is allocated is {cost_allocation}."
-      },
-      "basin": {
-        "title": "Basin",
-        "body": "Likely Town Creek to the Auglaize, the Maumee and Lake Erie. The receiving basin is {basin}, so the route is drawn dashed."
-      },
-      "airshed": {
-        "title": "Airshed, NW Ohio",
-        "body": "Carbon of the new load and generator emissions are {carbon}. The ring is schematic."
-      }
-    },
-    "places": {
-      "vanwert": "Van Wert",
-      "lima": "Lima",
-      "findlay": "Findlay",
-      "toledo": "Toledo",
-      "fw": "Fort Wayne",
-      "columbus": "Columbus",
-      "cleveland": "Cleveland",
-      "cincinnati": "Cincinnati",
-      "dayton": "Dayton",
-      "indianapolis": "Indianapolis",
-      "erie": "Lake Erie",
-      "michigan": "Lake Michigan",
-      "ohio": "Ohio",
-      "indiana": "Indiana",
-      "michiganState": "Michigan",
-      "ontario": "Ontario"
-    },
-    "interpretation": {
-      "tag": "Interpretation · Pr3",
-      "props": [
-        "Pr3"
-      ],
-      "body": "The land money of Plate 0 stayed within a few miles and arrived first, in 2025 and 2026. The grid work arrives in 2031, spread across a package that serves three load centers and an old line. If it is recovered through AEP zonal rates, as supplemental projects ordinarily are, the cost lands on the whole zone. No filing yet says so."
-    },
-    "plinth": {
-      "name": "Plate 3 · Megaregional commons",
-      "scale": "1:1,000,000"
-    },
-    "schematicNote": "A map with diagrams on it. States from us-atlas, Canada from Natural Earth, lakes from OpenStreetMap (geo-maps, 10 km detail). Ohio is raised 1.4 mm for emphasis. Columns are load, not height, at 1 mm = 10 MW. The orange slab is a hull around the three load centers, not a service territory. The basin route and the airshed ring are schematic."
-  },
-  "frame4": {
-    "eyebrow": "Sociospatial Throughput Framework · Plate 4 · National policy regime ⊂4 · scale model 1:5,000,000",
-    "title": "The rules that set the speed",
-    "deck": "Over Ohio, a utility tariff, a paused tax break, a bill to cut it and a siting board still to rule stack like sheets. The federal layer is <b>not yet in the case file</b>.",
-    "labels": {
-      "puco": {
-        "title": "PUCO data-center tariff",
-        "body": "Minimum demand charge of {puco_min_demand}, with {puco_terms}. The state utility commission's answer to grid cost."
-      },
-      "dcste": {
-        "title": "Sales-tax exemption, paused",
-        "body": "The governor paused new grants {dcste_pause}, and QTS announced Van Wert {qts_announce}. ODOD's list of {dcste_approvals} has none for Van Wert."
-      },
-      "hb646": {
-        "title": "HB 646, pending",
-        "body": "Would cut new exemptions from {hb646}."
-      },
-      "opsb": {
-        "title": "Power Siting Board",
-        "body": "Norse line filing due {opsb_filing_target}. A decision on the upstream rebuild, Case 26-0276, is expected {opsb_26_0276}."
-      },
-      "federal": {
-        "title": "Federal layer",
-        "body": "FERC interconnection, PJM planning rules and chip trade are {federal_rules}. On-site gas is {btm_gas}."
-      }
-    },
-    "places": {
-      "ohio": "Ohio",
-      "vanwert": "Van Wert"
-    },
-    "interpretation": {
-      "tag": "Interpretation · Pr4 · Pr6",
-      "props": [
-        "Pr4",
-        "Pr6"
-      ],
-      "body": "At Van Wert, neither process shows yet. No on-site gas is on record, and after the petition failed no filing at PUCO, the Power Siting Board or a court is in the case file. The national layer acted on timing instead. QTS announced two days after the pause, with no exemption on record."
-    },
-    "plinth": {
-      "name": "Plate 4 · National policy regime",
-      "scale": "1:5,000,000"
-    },
-    "schematicNote": "A diagram placed on a map. Lower 48 states from us-atlas, Albers equal-area. The rule layers are Ohio's outline enlarged 1.3 times and lifted into a stack over the state, and their size and spacing are not data. Each layer is drawn by status, solid for documented, ghost for projected, dashed for not in the case file. The dashed national edge stands for the federal layer."
-  },
-  "frame5": {
-    "eyebrow": "Sociospatial Throughput Framework · Plate 5 · Planetary metabolic regime ⊂5 · scale model 1:40,000,000",
-    "title": "Where the largest flows go unrecorded",
-    "deck": "At the scale of the whole Earth, compute leaves and carbon rises. The tenant, the chips, the fuel and the carbon are all <b>not disclosed</b>.",
-    "labels": {
-      "compute": {
-        "title": "Compute out",
-        "body": "Leaves for global circuits. The tenant and destinations are {tenant}, so the line turns dashed where the record ends."
-      },
-      "carbon": {
-        "title": "Carbon up",
-        "body": "Carbon of the new load and of backup generators is {carbon}."
-      },
-      "energy": {
-        "title": "Fuel in",
-        "body": "The fuel mix serving the load is {pjm_fuel_mix}. On-site gas is {btm_gas}. Origin not drawn."
-      },
-      "chips": {
-        "title": "Chips in",
-        "body": "Chip and server type and origin are {chip_sourcing}."
-      },
-      "capital": {
-        "title": "Capital in",
-        "body": "Owned by {owner}, through QTS Van Wert LLC. The money's origin is not mapped, so the line starts in the air."
-      }
-    },
-    "places": {
-      "vanwert": "Van Wert"
-    },
-    "interpretation": {
-      "tag": "Interpretation · Externality vector",
-      "props": [
-        "EXT"
-      ],
-      "body": "At Van Wert the record thins as the scale grows. The deed is public at the fence line, but the tenant, the chips, the fuel and the carbon are not. Each gap is a finding. The scale that bears the widest effects has the least public record."
-    },
-    "plinth": {
-      "name": "Plate 5 · Planetary metabolic regime",
-      "scale": "1:40,000,000"
-    },
-    "schematicNote": "A diagram placed on a globe. Land from Natural Earth (world-atlas), drawn as a flat texture from vector data. The globe is true to scale at 1:40,000,000, and the stand is not data. Flows are schematic. Stubs that end in the air mark an origin or destination the case file does not name."
-  },
-  "frame6": {
-    "eyebrow": "Sociospatial Throughput Framework · Closing view · the six scale models from above",
-    "title": "The diagram is the landscape seen from above",
-    "deck": "From straight above, the six scale models become the six rings of the framework. Inputs converge on one parcel, compute leaves, burdens pool at the commons, and rents stay home only where the deal holds them.",
-    "labels": {
-      "reinforcing": {
-        "title": "Reinforcing loop",
-        "body": "Land, annexation, rezoning, more land. After the first site, {annex_684} next door and {annex_156} near Vision Industrial Park were annexed and rezoned I-2. The party to the 684 ac letter of intent is {annex_684_buyer}."
-      },
-      "balancing": {
-        "title": "Balancing loop",
-        "body": "Burden, opposition, regulation. Neighbors raised water, noise and light, and an initiative to ban data centers in I-2 fell short, {petition_valid} of {petition_needed}."
-      }
-    },
-    "places": {
-      "ring0": "n · Node · 1:2,000",
-      "ring1": "⊂1 · Locale · 1:20,000",
-      "ring2": "⊂2 · MCMR edge (multicentered metropolitan region) · 1:150,000",
-      "ring3": "⊂3 · Megaregional commons · 1:1,000,000",
-      "ring4": "⊂4 · National policy regime · 1:5,000,000",
-      "ring5": "⊂5 · Planetary metabolic regime · 1:40,000,000",
-      "note0": "about {site_area_annexed|round} ac, {buildings_planned}",
-      "note1": "annexed {annexation_date}, Lincolnview schools",
-      "note2": "{dist_lima} to Lima, {dist_fort_wayne} to Fort Wayne",
-      "note3": "{pjm_package_cost} package, shared four ways",
-      "note4": "{puco_min_demand} tariff, exemptions paused {dcste_pause}",
-      "note5": "tenant, chips, fuel and carbon not disclosed",
-      "dOut": "to global circuits"
-    },
-    "interpretation": {
-      "tag": "Interpretation · Pr7",
-      "props": [
-        "Pr7"
-      ],
-      "body": "The reinforcing loop at Van Wert runs through annexation and rezoning, without a state tax break on record. The balancing loop has not closed. The petition fell short, and no filing has yet carried the fight past the locale. Both readings remain to be tested as the build goes on."
-    },
-    "schematicNote": "A diagram. The rings stand for the six scale models (Plates 0 to 5) and are evenly spaced, not to scale. Flow colors follow the framework, with blue inputs, orange burdens, gold rents, black compute, and dashed sign value and politics. The loops are drawn as symbols, not measured flows.",
-    "placesShort": {
-      "ring0": "n · Node · 1:2,000",
-      "ring1": "⊂1 · Locale · 1:20,000",
-      "ring2": "⊂2 · MCMR edge · 1:150,000",
-      "ring3": "⊂3 · Commons · 1:1,000,000",
-      "ring4": "⊂4 · National · 1:5,000,000",
-      "ring5": "⊂5 · Planetary · 1:40,000,000"
-    }
-  },
   "variables": {
     "title": "Variables",
     "n": "Node",
@@ -486,7 +145,6 @@
     "source": "Source",
     "asOf": "As of",
     "landsAt": "Where it lands",
-    "thisCase": "At Van Wert",
     "openGlossary": "Open the glossary",
     "loading": "Building the scale models",
     "scrollCue": "Scroll to begin",
@@ -498,186 +156,13 @@
     "sources": "Sources",
     "method": "Method",
     "references": "References",
-    "credit": "Created by Spencer Ferrier · Built with Claude Code"
+    "credit": "Created by Spencer Ferrier · Built with Claude Code",
+    "allCases": "All cases"
   },
   "intro": {
-    "eyebrow": "Sociospatial Throughput Framework · Case 1 · QTS Van Wert, Ohio",
-    "title": "Reading a Data Center Across Six Scales",
-    "dek": "One AI data center campus, followed from its fence line out to the planet in six scale models on one table.",
     "statement": "The Sociospatial Throughput Framework (STF) is a working framework for reading AI data centers as both metabolic nodes and second-circuit assets. It synthesizes concepts of operational landscapes (Brenner and Katsikis 2020) and geometabolic escalation (Brenner and Ghosh 2025), the sociospatial perspective and the multicentered metropolitan region (Gottdiener 1985), the second circuit of capital (Lefebvre 1970; Harvey 1978), and the megaregion (Gottmann 1961). Its contribution is the combination and a method for tracing each flow to the scale where it lands. It has not been peer reviewed. Case facts are sourced. The readings are the author's and are offered as propositions to test.",
     "howTitle": "How to read the scale models",
     "how": "Each scale model carries its scale on its base. How solid a thing looks shows how well it is known. Tap any underlined number for its source and date, and any round token for its definition."
-  },
-  "story": {
-    "s1": {
-      "kicker": "Plate 0 · Node n · 1:2,000",
-      "title": "Before",
-      "body": "Farmland north of US 30, promoted since at least {megasite_since} as the Van Wert Mega Site, also called the Jobs Ready Site. In {annexation_date} the city annexed and zoned {site_area_annexed} here. Parcel lines are not mapped, so the dashed line follows the roads that frame the site, {site_frame_area} in all.",
-      "callouts": {
-        "boundary": {
-          "title": "The boundary",
-          "body": "Annexed {annexation_date} from Ridge and Hoaglin Twps. Parcel lines not mapped."
-        }
-      }
-    },
-    "s2": {
-      "kicker": "Plate 0 · Node n · the deal",
-      "title": "The land changes hands",
-      "body": "In August 2025 Thor Van Wert LLC bought {thor_purchase_acres} of the site for {thor_purchase_price}, {thor_purchase_per_acre}. {thor_hold_days} later the same acres sold to QTS for {thor_resale_price}, {thor_resale_per_acre}, or {thor_multiple} the purchase price.",
-      "chart": {
-        "title": "Same 221.15 acres, two sales",
-        "bars": [
-          {
-            "label": "Aug 2025, Marsh Foundation Trustees to Thor Van Wert LLC",
-            "fact": "thor_purchase_price"
-          },
-          {
-            "label": "Jun 2026, Thor Van Wert Investment LLC etal to QTS",
-            "fact": "thor_resale_price"
-          }
-        ],
-        "note": "Source: Van Wert County Auditor 2026"
-      },
-      "callouts": {
-        "boundary": {
-          "title": "Owner",
-          "body": "{owner}, through QTS Van Wert LLC and related entities."
-        }
-      }
-    },
-    "s3": {
-      "kicker": "Plate 0 · Node n · build",
-      "title": "Seven buildings rise",
-      "body": "QTS plans {buildings_planned}, the first targeted for {first_building_target}. The site plan puts {phase1_buildings} in Phase 1 in the northeast corner and marks the rest future development, so the halls are traced from it and drawn as ghosts. Power arrives in blue from a new {norse_substation_voltage} Norse substation, {line_length} from Maddox Creek. Water arrives in blue from the city.",
-      "callouts": {
-        "power": {
-          "title": "Power in",
-          "body": "PJM lists {load_need_2028} of new load here by the end of 2028."
-        },
-        "water": {
-          "title": "Water in",
-          "body": "Initial fill of {initial_fill} from the city, per QTS."
-        },
-        "heat": {
-          "title": "Cooling and generators",
-          "body": "Equipment rows in the plan. Contents not disclosed."
-        }
-      }
-    },
-    "s4": {
-      "kicker": "Inset · one hall, one rack · 1:50",
-      "title": "Power becomes compute and heat",
-      "body": "Inside one hall, electricity and cooling water meet chips and capital. The framework writes this conversion as D = f(E, W, M, K, L). Compute is a produced commodity with a material recipe. At Van Wert the racks, the chips and the tenant are not disclosed, so everything inside is dashed or schematic.",
-      "callouts": {
-        "rack": {
-          "title": "Racks and chips",
-          "body": "Layout, count, type and origin not disclosed."
-        },
-        "power": {
-          "title": "Power in",
-          "body": "Contracted load not disclosed."
-        },
-        "heat": {
-          "title": "Heat out",
-          "body": "Design heat load not disclosed."
-        },
-        "compute": {
-          "title": "Compute out",
-          "body": "Tenant not disclosed."
-        }
-      }
-    },
-    "s5": {
-      "kicker": "Plate 0 · Node n · run",
-      "title": "Closed loop",
-      "body": "QTS describes the cooling as a {cooling_type}. The loop is filled once, with {initial_fill} bought from the city, and QTS says operating water use will be {operating_water_use}. Heat leaves the loop by fans to the air. The cooling plant and its heat load are not disclosed.",
-      "callouts": {
-        "loop": {
-          "title": "The loop",
-          "body": "Filled once from the city, then sealed, per QTS."
-        },
-        "fans": {
-          "title": "Heat to air",
-          "body": "Fan count and heat load not disclosed."
-        }
-      }
-    },
-    "s6": {
-      "title": "Who the deal runs through",
-      "body": "In {annexation_date} the City of Van Wert annexed {site_area_annexed} from {annexed_from}. The site sits in Lincolnview Local School District, not the city's, and the PILOT is set to reach Lincolnview. QTS projects {revenue_projected} over 20 years. The PILOT amount and its split are <b>not disclosed</b>.",
-      "callouts": {
-        "site": {
-          "title": "The site, annexed",
-          "body": "{site_area_annexed} moved from {annexed_from} into the city in {annexation_date}."
-        },
-        "schools": {
-          "title": "Lincolnview Local SD",
-          "body": "Term sheets went to its board {term_sheets_sent}. The PILOT amount and split are not disclosed."
-        },
-        "city": {
-          "title": "Pledges",
-          "body": "QTS pledged {vantage_gift} to Vantage Career Center and {n2n_pledge} over three years to AEP Ohio's Neighbor to Neighbor program."
-        }
-      },
-      "interpretation": {
-        "tag": "Interpretation · Pr3",
-        "props": [
-          "Pr3"
-        ],
-        "body": "Rents and revenues reach several bodies before any rate effect arrives. The land money went first to the Marsh Foundation and Thor (Plate 0), the PILOT is set for Lincolnview, and the city gains territory and a say over the community fund. Annexation is the deal mechanism. The host jurisdiction in Pr3 is plural here, and the proposition will need to allow for that."
-      }
-    },
-    "s7": {
-      "title": "Signs, hearings, the petition",
-      "body": "Opponents raised {opposition_concerns}, and a citizen initiative to ban data centers in I-2 fell short. Two votes are still to come, Lincolnview's board and then council on the CRA, and neither had been reported by Dec 14, 2026. The dashed flag marks them.",
-      "chart": {
-        "title": "Initiative to ban data centers in I-2",
-        "bars": [
-          {
-            "label": "Valid signatures",
-            "fact": "petition_valid"
-          },
-          {
-            "label": "Needed",
-            "fact": "petition_needed"
-          }
-        ],
-        "note": "Source: <i>VW Independent</i>, July 27, 2026"
-      },
-      "callouts": {
-        "council": {
-          "title": "The city",
-          "body": "Council passed annexation and zoning {council_vote}. The abstainer is {council_abstainer}. The dashed ring marks the failed petition."
-        },
-        "annex684": {
-          "title": "More land, rezoned I-2",
-          "body": "{annex_684} next door was {annex_684_vote}. Its hearing drew {hearing_684}. The party to its letter of intent is under NDA."
-        }
-      },
-      "interpretation": {
-        "tag": "Interpretation · Pr5",
-        "props": [
-          "Pr5"
-        ],
-        "body": "The project arrived framed by local institutions, a children's charity as seller and pledges to a career center and an AEP Ohio assistance program, more than by the farmland it replaces. Opponents named {opposition_concerns}, which are burdens rather than meanings, so this case reads against the second sentence of Pr5. The contest also stayed under the threshold, {petition_valid|value} of {petition_needed}, and moved from the chamber to the petition after votes with readings waived and a hearing with no speakers. Amplification has not yet produced a binding vote."
-      }
-    },
-    "s9": {
-      "callouts": {
-        "commons": {
-          "title": "Water and air",
-          "body": "The basin is likely Town Creek to the Auglaize, the Maumee and Lake Erie, and is {basin}. Carbon of the new load and generator emissions are {carbon}. Route and ring are schematic."
-        }
-      }
-    },
-    "s12": {
-      "kicker": "All six scale models · stacked by scale",
-      "title": "Six scales, one stack",
-      "body": "The six scale models flatten and stack by scale, the planet at the base and the node on top. Each keeps its own ratio, printed on its edge, from 1:2,000 to 1:40,000,000. Seen from above, each layer frames the one inside it."
-    },
-    "close": {
-      "kicker": "All six scale models, from above"
-    }
   },
   "glossary": {
     "intro": "The framework's vocabulary. ⊂ reads \"is contained within and conditioned by.\"",
@@ -789,9 +274,99 @@
     "statusTitle": "How solid a thing looks",
     "nodeTitle": "The node, where the flows meet"
   },
-  "method": {
-    "title": "Method",
-    "body": "Case facts come from deeds, filings, permits and local reporting compiled in the Van Wert case profile, draft v0.3, as of {as_of}. Each fact on screen carries a status, a source and a date, and opens them on tap. Sources are cited in Chicago author-date style, and the reference list follows. Plates 0 and 1 are measured drawings from Census TIGER/Line 2025. The buildings, substations and ponds on Plate 0 are traced from a site plan rendering onto those roads, accurate to tens of meters, and their heights are schematic. Plates 2 and 3 are maps, and Plates 4 and 5 are diagrams placed on a map. Where a position or size is not published, it is schematic and says so. Anything dated after the case file date is drawn as projected. Facts and readings are kept apart. Sourced facts sit in white cards, and readings sit in cards marked Interpretation with their proposition. The interactive was built with Claude Code, an AI coding tool made by Anthropic. The framework, the case research and the readings are the author's."
-  },
-  "credit": "Created by Spencer Ferrier · Built with Claude Code"
+  "credit": "Created by Spencer Ferrier · Built with Claude Code",
+  "index": {
+    "title": "Reading Data Centers Across Six Scales",
+    "search": "The index of the Sociospatial Throughput Framework interactive. AI data center campuses grouped by design type, each followed from its fence line out to the planet in six scale models on one table.",
+    "eyebrow": "Sociospatial Throughput Framework",
+    "dek": "Each case follows one AI data center campus from its fence line out to the planet, in six scale models on one table. Cases are grouped by design type, which sorts campuses by three choices a scale model can show, building form, cooling and power.",
+    "typesTitle": "Design types",
+    "typesNote": "Type A is the template, built from the Van Wert case. The descriptions of Types B to G are working descriptions, to be checked against each lead case's research.",
+    "labels": {
+      "form": "Form",
+      "cooling": "Cooling",
+      "power": "Power",
+      "lead": "Lead case"
+    },
+    "status": {
+      "open": "Open the case",
+      "research": "In research",
+      "planned": "Planned"
+    },
+    "types": {
+      "A": {
+        "name": "Farmland campus",
+        "form": "Large halls on new land",
+        "cooling": "Closed loop",
+        "power": "Grid"
+      },
+      "B": {
+        "name": "Patchwork cluster",
+        "form": "Halls plus tents across a park",
+        "cooling": "Mixed, to be verified",
+        "power": "Grid plus on-site gas"
+      },
+      "C": {
+        "name": "Gas-backed megacampus",
+        "form": "Eight repeated halls",
+        "cooling": "Closed loop",
+        "power": "On-site gas plus grid"
+      },
+      "D": {
+        "name": "Evaporative campus",
+        "form": "Older halls with cooling towers",
+        "cooling": "Evaporative",
+        "power": "Grid"
+      },
+      "E": {
+        "name": "Converted factory",
+        "form": "Reused industrial shell",
+        "cooling": "Aquifer now, recycled water promised",
+        "power": "Turbines, then permanent gas"
+      },
+      "F": {
+        "name": "Old energy site",
+        "form": "New halls on power or nuclear land",
+        "cooling": "To be verified",
+        "power": "Existing grid connection, new generation"
+      },
+      "G": {
+        "name": "Nuclear neighbor",
+        "form": "Campus beside a working reactor",
+        "cooling": "To be verified",
+        "power": "Nuclear, first wired directly, then moved to a grid contract"
+      }
+    },
+    "cases": {
+      "van-wert": {
+        "name": "QTS Van Wert",
+        "place": "Van Wert, Ohio"
+      },
+      "new-albany": {
+        "name": "Meta Prometheus",
+        "place": "New Albany, Ohio"
+      },
+      "abilene": {
+        "name": "Stargate Abilene",
+        "place": "Abilene, Texas"
+      },
+      "the-dalles": {
+        "name": "Google The Dalles",
+        "place": "The Dalles, Oregon"
+      },
+      "memphis": {
+        "name": "xAI Colossus",
+        "place": "Memphis, Tennessee, and Southaven, Mississippi"
+      },
+      "adams-county": {
+        "name": "Amazon Adams County",
+        "place": "Adams County, Ohio"
+      },
+      "salem-township": {
+        "name": "Amazon Salem Township",
+        "place": "Salem Township, Pennsylvania"
+      }
+    },
+    "aboutTitle": "About the framework"
+  }
 }

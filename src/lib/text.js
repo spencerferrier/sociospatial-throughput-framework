@@ -1,5 +1,6 @@
 // Text helpers shared by every frame and, later, the scroll engine.
-// All wording comes from src/text/<version>.json; all values from src/data/<case>.json.
+// Wording comes from src/text/<version>.json (shared) merged with src/cases/<case>/text/<version>.json;
+// all values from src/cases/<case>/case.json.
 // Nothing here holds case facts or on-screen sentences.
 
 // A single-file build puts every data file in globalThis.__STF_INLINE.json, keyed by the same URL.
@@ -22,6 +23,33 @@ export function textVersion() {
 // A name followed by its claim ends in a full stop, unless it already ends in ? or !.
 export const endStop = (s) => (/[.?!]$/.test(s) ? s : s + '.');
 export const textURL = () => `./text/${textVersion()}.json`;
+
+// Which case to show. A built case page sets globalThis.__STF_CASE, and in development ?c=<case>
+// picks one (default van-wert). Each case lives in src/cases/<case>/: case.json (facts),
+// story.js (layout and steps) and text/<version>.json (its wording).
+export const DEFAULT_CASE = 'van-wert';
+export function caseId() {
+  const c = globalThis.__STF_CASE || (typeof location !== 'undefined' && new URLSearchParams(location.search).get('c'));
+  return c && /^[a-z0-9-]+$/.test(c) ? c : DEFAULT_CASE;
+}
+export const caseURL = (c = caseId()) => `./cases/${c}/case.json`;
+export const caseTextURL = (c = caseId()) => `./cases/${c}/text/${textVersion()}.json`;
+
+// Merge a case's wording over the shared wording. Objects merge key by key; anything else replaces.
+export function mergeText(shared, own) {
+  const out = { ...shared };
+  for (const [k, v] of Object.entries(own ?? {})) {
+    const s = out[k];
+    out[k] = v && typeof v === 'object' && !Array.isArray(v) && s && typeof s === 'object' && !Array.isArray(s) ? mergeText(s, v) : v;
+  }
+  return out;
+}
+
+// The case file and the merged wording for one case.
+export async function loadCase(c = caseId()) {
+  const [data, shared, own] = await Promise.all([loadJSON(caseURL(c)), loadJSON(textURL()), loadJSON(caseTextURL(c))]);
+  return { data, text: mergeText(shared, own) };
+}
 
 const nf = new Intl.NumberFormat('en-US', { maximumFractionDigits: 3 });
 

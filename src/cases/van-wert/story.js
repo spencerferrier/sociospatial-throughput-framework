@@ -1,13 +1,17 @@
 // The Van Wert story: where each scale model sits on the table, and what each scroll step shows.
-// Layout and scene state only. All wording is in text/<version>.json, all values in data/van-wert.json.
-import { buildPlate0 } from '../scenes/plate0.js';
-import { buildInset } from '../scenes/inset.js';
-import { buildPlate1 } from '../scenes/plate1.js';
-import { buildPlate2 } from '../scenes/plate2.js';
-import { buildPlate3 } from '../scenes/plate3.js';
-import { buildPlate4 } from '../scenes/plate4.js';
-import { buildPlate5 } from '../scenes/plate5.js';
-import { buildPlate6 } from '../scenes/plate6.js';
+// Layout and scene state only. All wording is in text/<version>.json (shared) and cases/van-wert/text/<version>.json (this case), all values in cases/van-wert/case.json.
+import { buildPlate0 } from '../../scenes/plate0.js';
+import { buildInset } from '../../scenes/inset.js';
+import { buildPlate1 } from '../../scenes/plate1.js';
+import { buildPlate2 } from '../../scenes/plate2.js';
+import { buildPlate3 } from '../../scenes/plate3.js';
+import { buildPlate4 } from '../../scenes/plate4.js';
+import { buildPlate5 } from '../../scenes/plate5.js';
+import { buildPlate6 } from '../../scenes/plate6.js';
+
+// This case's derived map values (site centroid, distances), built by scripts/build-geo.mjs.
+// The build inlines every loadJSON literal it finds, so keep the path written out in full.
+export const GEO_META = './data/geo/meta.json';
 
 // Plates in a row on one table, model meters from the table's origin. textKey names the
 // text block that holds each plate's place names and plinth label.

@@ -2,7 +2,7 @@
 // Each plate is built in real meters and scaled here to model size (1 / scale denominator),
 // so all six scale models sit on the same table at about 1.2 to 1.8 m across.
 import * as THREE from 'three';
-import { loadJSON, textURL, endStop, fill, sourcesLine } from './text.js';
+import { loadJSON, loadCase, endStop, fill, sourcesLine } from './text.js';
 import { COLORS } from './parts.js';
 import { mountPlate, PLINTH_T } from './mount.js';
 
@@ -43,9 +43,7 @@ export async function runFrame(cfg) {
 }
 
 async function run(cfg) {
-  const [data, text, geoMeta] = await Promise.all([
-    loadJSON('./data/van-wert.json'), loadJSON(textURL()), loadJSON('./data/geo/meta.json'),
-  ]);
+  const [{ data, text }, geoMeta] = await Promise.all([loadCase(), loadJSON('./data/geo/meta.json')]);
   const T = text[cfg.textKey];
   const used = new Set();
   await fontsReady();

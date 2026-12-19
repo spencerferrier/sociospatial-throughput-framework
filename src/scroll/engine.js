@@ -1,11 +1,10 @@
 // The scroll engine: one pinned 3D canvas, a table of scale models, text cards passing over it,
 // and a camera that flies between named views. Wording comes from text/<version>.json, values from
-// the case file, layout from story/<case>.js. Nothing here holds case facts or on-screen sentences.
+// the case file, layout from cases/<case>/story.js. Nothing here holds case facts or on-screen sentences.
 import * as THREE from 'three';
-import { loadJSON, textURL, endStop, fill, sourcesLine, citeList, referenceList, formatFact, asset } from '../lib/text.js';
+import { loadJSON, loadCase, endStop, fill, sourcesLine, citeList, referenceList, formatFact, asset } from '../lib/text.js';
 import { COLORS, rise } from '../lib/parts.js';
 import { mountPlate, PLINTH_T } from '../lib/mount.js';
-import { PLATES, BUILD_ORDER, STEPS } from '../story/van-wert.js';
 import { RADII } from '../scenes/plate6.js';
 
 const ORDER = ['n', 'K', 'E', 'W', 'M', 'L', 'H', 'C', 'Δ', 'D', 'R', 'S', 'P'];
@@ -21,6 +20,7 @@ const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const ease = (t) => t * t * (3 - 2 * t);
 
 let data, text, geoMeta, ui;
+let PLATES, BUILD_ORDER, STEPS;   // from the case's story.js, passed to main()
 const usedAll = new Set();
 
 function tok(t) {
@@ -156,6 +156,9 @@ function setupInteraction() {
   const gloss = $('#gloss');
   const btn = $('#glossBtn');
   btn.textContent = ui.glossary;
+  // back to the index of cases (shown on built pages, where the index sits one folder up)
+  const home = $('#homeLink');
+  if (home && globalThis.__STF_CASE && ui.allCases) { home.textContent = ui.allCases; home.hidden = false; }
   const openGloss = (id) => {
     gloss.hidden = false; btn.setAttribute('aria-expanded', 'true');
     pop.hidden = true;
@@ -238,9 +241,14 @@ function hasWebGL() {
 }
 
 // ---------------------------------------------------------------- main
-export async function main() {
+// story: the case's story.js module (PLATES, BUILD_ORDER, STEPS). Each case page has its own
+// entry file, src/cases/<case>/entry.js, that imports its story and calls main(story).
+export async function main(story) {
   try {
-    [data, text, geoMeta] = await Promise.all([loadJSON('./data/van-wert.json'), loadJSON(textURL()), loadJSON('./data/geo/meta.json')]);
+    ({ PLATES, BUILD_ORDER, STEPS } = story);
+    const [c, meta] = await Promise.all([loadCase(), story.GEO_META ? loadJSON(story.GEO_META) : {}]);
+    ({ data, text } = c);
+    geoMeta = meta;
     ui = text.ui;
     document.title = text.meta.title ?? `${text.intro.title} · ${data.case.name}`;
     document.documentElement.dataset.version = text.meta.version;
