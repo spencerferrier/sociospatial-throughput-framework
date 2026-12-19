@@ -900,7 +900,7 @@
   "sty_equipment": {
    "var": "M",
    "label": "Socrates the Younger equipment in draft air permit P0139969",
-   "value": "three Solar Titan 250, nine Titan 130, three Siemens SGT-400 and fifteen Caterpillar 3520 engines",
+   "value": "three Solar Titan 250, nine Titan 130, three Siemens SGT-400, and fifteen Caterpillar 3520 engines",
    "unit": null,
    "status": "documented",
    "source": "Ohio EPA draft permit P0139969, as cited by an advocacy site. Seen in search excerpts; the record itself was not opened.",
@@ -1292,7 +1292,7 @@
   "revenue_formula": {
    "var": "R",
    "label": "City minimum revenue formula",
-   "value": "met through income tax, TIF, fees or PILOT, with school compensation agreements pre-approved",
+   "value": "met through income tax, TIF, fees, or PILOT, with school compensation agreements pre-approved",
    "unit": null,
    "status": "documented",
    "source": "City of New Albany data center site, as seen in search excerpts (the site was not reachable)",
@@ -1431,7 +1431,7 @@
   "names": {
    "var": "S",
    "label": "Names",
-   "value": "Prometheus (the cluster); Socrates, Socrates the Younger and Neo (the plants, OPSB and Williams); Plato (Ohio EPA)",
+   "value": "Prometheus (the cluster); Socrates, Socrates the Younger, and Neo (the plants, OPSB and Williams); Plato (Ohio EPA)",
    "unit": null,
    "status": "documented",
    "source": "Williams Companies 10-Q; OPSB dockets; EPA Facility Registry Service",

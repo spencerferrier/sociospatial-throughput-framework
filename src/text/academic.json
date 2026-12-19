@@ -71,7 +71,7 @@
     },
     "Pr3": {
       "name": "Pr3, scale mismatch",
-      "claim": "Rents and revenues (R) concentrate in the host jurisdiction, while heat (H), carbon (C) and rate effects (Δ) pool at a commons no government covers. Conflict follows the mismatch, not the impact."
+      "claim": "Rents and revenues (R) concentrate in the host jurisdiction, while heat (H), carbon (C), and rate effects (Δ) pool at a commons no government covers. Conflict follows the mismatch, not the impact."
     },
     "Pr4": {
       "name": "Pr4, speed selects fossil",
@@ -83,15 +83,15 @@
     },
     "Pr6": {
       "name": "Pr6, scale-jumping",
-      "claim": "With no government at the scale of the commons, opposition jumps from the zoning board to the utility docket, to state law and to the courts."
+      "claim": "With no government at the scale of the commons, opposition jumps from the zoning board to the utility docket, to state law, and to the courts."
     },
     "Pr7": {
       "name": "Pr7, bifurcation",
-      "claim": "Two loops pull toward two futures. A reinforcing loop runs from subsidy to buildout, tax base and boosterism, and a balancing loop runs from burden to opposition, regulation and relocation."
+      "claim": "Two loops pull toward two futures. A reinforcing loop runs from subsidy to buildout, tax base, and boosterism, and a balancing loop runs from burden to opposition, regulation, and relocation."
     },
     "EXT": {
       "name": "Externality vector (H, C, Δ)",
-      "claim": "What escapes the fence line lands at a scale above the locale that approved the project. Heat goes to the airshed, carbon to the planet and grid costs to the utility territory."
+      "claim": "What escapes the fence line lands at a scale above the locale that approved the project. Heat goes to the airshed, carbon to the planet, and grid costs to the utility territory."
     }
   },
   "references": [
@@ -187,15 +187,15 @@
         "lands": "Drawn from the shared grid, at the megaregional commons"
       },
       "W": {
-        "def": "Gallons, source basin and cooling regime, including water consumed off site at power plants.",
+        "def": "Gallons, source basin, and cooling regime, including water consumed off site at power plants.",
         "lands": "Drawn from the basin, at the megaregional commons"
       },
       "M": {
-        "def": "Chips, steel, copper, transformers and diesel. The global supply chain arriving as truckloads.",
+        "def": "Chips, steel, copper, transformers, and diesel. The global supply chain arriving as truckloads.",
         "lands": "Drawn from the planetary scale"
       },
       "L": {
-        "def": "Acres converted, the construction workforce and the small permanent crew.",
+        "def": "Acres converted, the construction workforce, and the small permanent crew.",
         "lands": "Drawn from the locale and the metropolitan edge"
       },
       "H": {
@@ -215,22 +215,22 @@
         "lands": "The planetary scale"
       },
       "R": {
-        "def": "Abatements, minimum payments, wages and land appreciation. The money that stays somewhere.",
+        "def": "Abatements, minimum payments, wages, and land appreciation. The money that stays somewhere.",
         "lands": "The locale, if its deal structure can hold it, or distant shareholders"
       },
       "S": {
-        "def": "What the box means in place, as progress, threat or anonymity. Gottdiener's semiotic layer.",
+        "def": "What the box means in place, as progress, threat, or anonymity. Gottdiener's semiotic layer.",
         "lands": "The locale"
       },
       "P": {
-        "def": "The political output, from consent to moratoria, referenda and lawsuits. It feeds back on everything.",
+        "def": "The political output, from consent to moratoria, referenda, and lawsuits. It feeds back on everything.",
         "lands": "The locale first, then jumping scales (Pr6)"
       }
     },
     "nodeFunction": {
       "title": "The node function",
       "formula": "D = f(E, W, M, K, L)",
-      "def": "Compute is a produced commodity with a material recipe. The same conversion produces four geographies. D goes global, H, C and Δ regionalize, R splits, and S and P stay local."
+      "def": "Compute is a produced commodity with a material recipe. The same conversion produces four geographies. D goes global, H, C, and Δ regionalize, R splits, and S and P stay local."
     },
     "scalesTitle": "Six nested scales",
     "scales": [
@@ -243,7 +243,7 @@
       {
         "sym": "⊂1",
         "name": "Locale",
-        "role": "Zoning, abatement deals, services and meaning. Where the growth network operates and sign value is felt.",
+        "role": "Zoning, abatement deals, services, and meaning. Where the growth network operates and sign value is felt.",
         "plate": "Plate 1 · 1:20,000"
       },
       {
@@ -255,13 +255,13 @@
       {
         "sym": "⊂3",
         "name": "Megaregional commons",
-        "role": "The shared grid, basin and airshed. Externalities pool here, yet no government exists at this scale.",
+        "role": "The shared grid, basin, and airshed. Externalities pool here, yet no government exists at this scale.",
         "plate": "Plate 3 · 1:1,000,000"
       },
       {
         "sym": "⊂4",
         "name": "National policy regime",
-        "role": "Tax law, interconnection rules, siting law and trade policy. Sets the speed and the subsidy menu.",
+        "role": "Tax law, interconnection rules, siting law, and trade policy. Sets the speed and the subsidy menu.",
         "plate": "Plate 4 · 1:5,000,000"
       },
       {
@@ -280,7 +280,7 @@
     "title": "Reading Data Centers Across Six Scales",
     "search": "The index of the Sociospatial Throughput Framework interactive. AI data center campuses grouped by design type, each followed from its fence line out to the planet in six scale models on one table.",
     "eyebrow": "Sociospatial Throughput Framework",
-    "dek": "Each case follows one AI data center campus from its fence line out to the planet, in six scale models on one table. Cases are grouped by design type, which sorts campuses by three choices a scale model can show, building form, cooling and power.",
+    "dek": "Each case follows one AI data center campus from its fence line out to the planet, in six scale models on one table. Cases are grouped by design type, which sorts campuses by three choices a scale model can show, building form, cooling, and power.",
     "typesTitle": "Design types",
     "typesNote": "Type A is the template, built from the Van Wert case. Type B is checked against the New Albany research. The descriptions of Types C to G are working descriptions, to be checked against each lead case's research.",
     "labels": {

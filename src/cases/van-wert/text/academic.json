@@ -2,7 +2,7 @@
   "meta": {
     "note": "Wording for the Van Wert case in the academic version, merged over src/text/academic.json. Placeholders {fact_id} are filled from src/cases/van-wert/case.json.",
     "title": "Reading a Data Center Across Six Scales · QTS Van Wert",
-    "search": "A scroll-driven 3D explainer that follows the QTS Van Wert data center campus in Ohio through six scale models on one table, from the fence line out to the planet. Readers scroll through short step cards, tap any number for its source and date, and open a glossary of the Sociospatial Throughput Framework. Pale matte models with blue, orange and gold flow lines, like a newspaper scrollytelling piece."
+    "search": "A scroll-driven 3D explainer that follows the QTS Van Wert data center campus in Ohio through six scale models on one table, from the fence line out to the planet. Readers scroll through short step cards, tap any number for its source and date, and open a glossary of the Sociospatial Throughput Framework. Pale matte models with blue, orange, and gold flow lines, like a newspaper scrollytelling piece."
   },
   "intro": {
     "eyebrow": "Sociospatial Throughput Framework · Case 1 · QTS Van Wert, Ohio",
@@ -72,11 +72,11 @@
     "s4": {
       "kicker": "Inset · one hall, one rack · 1:50",
       "title": "Power becomes compute and heat",
-      "body": "Inside one hall, electricity and cooling water meet chips and capital. The framework writes this conversion as D = f(E, W, M, K, L). Compute is a produced commodity with a material recipe. At Van Wert the racks, the chips and the tenant are not disclosed, so everything inside is dashed or schematic.",
+      "body": "Inside one hall, electricity and cooling water meet chips and capital. The framework writes this conversion as D = f(E, W, M, K, L). Compute is a produced commodity with a material recipe. At Van Wert the racks, the chips, and the tenant are not disclosed, so everything inside is dashed or schematic.",
       "callouts": {
         "rack": {
           "title": "Racks and chips",
-          "body": "Layout, count, type and origin not disclosed."
+          "body": "Layout, count, type, and origin not disclosed."
         },
         "power": {
           "title": "Power in",
@@ -171,7 +171,7 @@
       "callouts": {
         "commons": {
           "title": "Water and air",
-          "body": "The basin is likely Town Creek to the Auglaize, the Maumee and Lake Erie, and is {basin}. Carbon of the new load and generator emissions are {carbon}. Route and ring are schematic."
+          "body": "The basin is likely Town Creek to the Auglaize, the Maumee, and Lake Erie, and is {basin}. Carbon of the new load and generator emissions are {carbon}. Route and ring are schematic."
         }
       }
     },
@@ -187,12 +187,12 @@
   "frame0": {
     "eyebrow": "Sociospatial Throughput Framework · Plate 0 · Node n · scale model 1:2,000",
     "title": "QTS Van Wert, inside the fence line",
-    "deck": "About {site_area_annexed|round} acres of farmland north of US 30, annexed by the City of Van Wert. QTS plans {buildings_planned}, and a PJM filing lists {load_need_2028} of new load here by the end of 2028 and {load_need_2031} more by 2031. Heat load, backup generators and tenant are <b>not disclosed</b>.",
+    "deck": "About {site_area_annexed|round} acres of farmland north of US 30, annexed by the City of Van Wert. QTS plans {buildings_planned}, and a PJM filing lists {load_need_2028} of new load here by the end of 2028 and {load_need_2031} more by 2031. Heat load, backup generators, and tenant are <b>not disclosed</b>.",
     "moment": "Moment 3 of 5 · Build · case file as of {as_of}",
     "labels": {
       "boundary": {
         "title": "Site and road frame",
-        "body": "{site_area_annexed} annexed {annexation_date} from Ridge and Hoaglin Twps, inside a frame of US 30, the township line, US 224 and Mendon Rd ({site_frame_area}). Parcel lines not mapped."
+        "body": "{site_area_annexed} annexed {annexation_date} from Ridge and Hoaglin Twps, inside a frame of US 30, the township line, US 224, and Mendon Rd ({site_frame_area}). Parcel lines not mapped."
       },
       "grading": {
         "title": "Excavation underway",
@@ -212,7 +212,7 @@
       },
       "heat": {
         "title": "Heat out",
-        "body": "The plan draws equipment rows along each hall. What they hold, the heat load and the backup generators are not disclosed."
+        "body": "The plan draws equipment rows along each hall. What they hold, the heat load, and the backup generators are not disclosed."
       },
       "compute": {
         "title": "Compute out",
@@ -230,7 +230,7 @@
       "name": "Plate 0 · Node n",
       "scale": "1:2,000"
     },
-    "schematicNote": "Roads, creeks and ponds from Census TIGER/Line 2025, true to scale at 1:2,000. Buildings, substations and stormwater ponds are traced from the site plan rendering onto the measured roads, accurate to tens of meters. Heights are not in the plan and are schematic. Parcel lines are not mapped. The excavation placed under Phase 1, the equipment rows and the line and pipe routes are schematic. Trees are landscape character only.",
+    "schematicNote": "Roads, creeks, and ponds from Census TIGER/Line 2025, true to scale at 1:2,000. Buildings, substations, and stormwater ponds are traced from the site plan rendering onto the measured roads, accurate to tens of meters. Heights are not in the plan and are schematic. Parcel lines are not mapped. The excavation placed under Phase 1, the equipment rows, and the line and pipe routes are schematic. Trees are landscape character only.",
     "places": {
       "us30": "US 30",
       "stripe": "Stripe Rd",
@@ -277,7 +277,7 @@
       "name": "Plate 1 · Locale",
       "scale": "1:20,000"
     },
-    "schematicNote": "City limits, townships, school districts, roads and water from Census TIGER/Line 2025. Legal boundaries are as of January 1, 2025, so the city line predates the May 2026 annexation. Road and creek widths are exaggerated. The 684 ac is drawn as a dashed circle of true area, because its outline and exact position are not mapped. The petition ring marks the city as a whole. Flags mark votes, solid when decided and dashed when still to come, and their placements are schematic. Relief across the plate is {relief_plate1}, under 1.5 mm at this scale, so the model is drawn flat.",
+    "schematicNote": "City limits, townships, school districts, roads, and water from Census TIGER/Line 2025. Legal boundaries are as of January 1, 2025, so the city line predates the May 2026 annexation. Road and creek widths are exaggerated. The 684 ac is drawn as a dashed circle of true area, because its outline and exact position are not mapped. The petition ring marks the city as a whole. Flags mark votes, solid when decided and dashed when still to come, and their placements are schematic. Relief across the plate is {relief_plate1}, under 1.5 mm at this scale, so the model is drawn flat.",
     "places": {
       "vanwert": "Van Wert",
       "us30": "US 30",
@@ -336,11 +336,11 @@
   "frame3": {
     "eyebrow": "Sociospatial Throughput Framework · Plate 3 · Megaregional commons ⊂3 · scale model 1:1,000,000",
     "title": "Burdens pool at the commons",
-    "deck": "The grid work arrives as one PJM package of {pjm_package_cost}, shared by Van Wert, Lima, Findlay and a 1955 line. Who pays for it is <b>not disclosed</b>, and the basin and the airshed are not confirmed.",
+    "deck": "The grid work arrives as one PJM package of {pjm_package_cost}, shared by Van Wert, Lima, Findlay, and a 1955 line. Who pays for it is <b>not disclosed</b>, and the basin and the airshed are not confirmed.",
     "labels": {
       "package": {
         "title": "One package, four needs",
-        "body": "AEP's combined solution in PJM's Dec 1 review costs {pjm_package_cost}, in service {pjm_in_service}, status scoping. It also serves Lima, Findlay and the East Lima–Sorenson rebuild, so it is not Van Wert's cost alone."
+        "body": "AEP's combined solution in PJM's Dec 1 review costs {pjm_package_cost}, in service {pjm_in_service}, status scoping. It also serves Lima, Findlay, and the East Lima–Sorenson rebuild, so it is not Van Wert's cost alone."
       },
       "loads": {
         "title": "Load needs",
@@ -352,7 +352,7 @@
       },
       "basin": {
         "title": "Basin",
-        "body": "Likely Town Creek to the Auglaize, the Maumee and Lake Erie. The receiving basin is {basin}, so the route is drawn dashed."
+        "body": "Likely Town Creek to the Auglaize, the Maumee, and Lake Erie. The receiving basin is {basin}, so the route is drawn dashed."
       },
       "airshed": {
         "title": "Airshed, NW Ohio",
@@ -393,7 +393,7 @@
   "frame4": {
     "eyebrow": "Sociospatial Throughput Framework · Plate 4 · National policy regime ⊂4 · scale model 1:5,000,000",
     "title": "The rules that set the speed",
-    "deck": "Over Ohio, a utility tariff, a paused tax break, a bill to cut it and a siting board still to rule stack like sheets. The federal layer is <b>not yet in the case file</b>.",
+    "deck": "Over Ohio, a utility tariff, a paused tax break, a bill to cut it, and a siting board still to rule stack like sheets. The federal layer is <b>not yet in the case file</b>.",
     "labels": {
       "puco": {
         "title": "PUCO data-center tariff",
@@ -413,7 +413,7 @@
       },
       "federal": {
         "title": "Federal layer",
-        "body": "FERC interconnection, PJM planning rules and chip trade are {federal_rules}. On-site gas is {btm_gas}."
+        "body": "FERC interconnection, PJM planning rules, and chip trade are {federal_rules}. On-site gas is {btm_gas}."
       }
     },
     "places": {
@@ -426,7 +426,7 @@
         "Pr4",
         "Pr6"
       ],
-      "body": "At Van Wert, neither process shows yet. No on-site gas is on record, and after the petition failed no filing at PUCO, the Power Siting Board or a court is in the case file. The national layer acted on timing instead. QTS announced two days after the pause, with no exemption on record."
+      "body": "At Van Wert, neither process shows yet. No on-site gas is on record, and after the petition failed no filing at PUCO, the Power Siting Board, or a court is in the case file. The national layer acted on timing instead. QTS announced two days after the pause, with no exemption on record."
     },
     "plinth": {
       "name": "Plate 4 · National policy regime",
@@ -437,7 +437,7 @@
   "frame5": {
     "eyebrow": "Sociospatial Throughput Framework · Plate 5 · Planetary metabolic regime ⊂5 · scale model 1:40,000,000",
     "title": "Where the largest flows go unrecorded",
-    "deck": "At the scale of the whole Earth, compute leaves and carbon rises. The tenant, the chips, the fuel and the carbon are all <b>not disclosed</b>.",
+    "deck": "At the scale of the whole Earth, compute leaves and carbon rises. The tenant, the chips, the fuel, and the carbon are all <b>not disclosed</b>.",
     "labels": {
       "compute": {
         "title": "Compute out",
@@ -468,7 +468,7 @@
       "props": [
         "EXT"
       ],
-      "body": "At Van Wert the record thins as the scale grows. The deed is public at the fence line, but the tenant, the chips, the fuel and the carbon are not. Each gap is a finding. The scale that bears the widest effects has the least public record."
+      "body": "At Van Wert the record thins as the scale grows. The deed is public at the fence line, but the tenant, the chips, the fuel, and the carbon are not. Each gap is a finding. The scale that bears the widest effects has the least public record."
     },
     "plinth": {
       "name": "Plate 5 · Planetary metabolic regime",
@@ -487,7 +487,7 @@
       },
       "balancing": {
         "title": "Balancing loop",
-        "body": "Burden, opposition, regulation. Neighbors raised water, noise and light, and an initiative to ban data centers in I-2 fell short, {petition_valid} of {petition_needed}."
+        "body": "Burden, opposition, regulation. Neighbors raised water, noise, and light, and an initiative to ban data centers in I-2 fell short, {petition_valid} of {petition_needed}."
       }
     },
     "places": {
@@ -524,6 +524,6 @@
   },
   "method": {
     "title": "Method",
-    "body": "Case facts come from deeds, filings, permits and local reporting compiled in the Van Wert case profile, draft v0.3, as of {as_of}. Each fact on screen carries a status, a source and a date, and opens them on tap. Sources are cited in Chicago author-date style, and the reference list follows. Plates 0 and 1 are measured drawings from Census TIGER/Line 2025. The buildings, substations and ponds on Plate 0 are traced from a site plan rendering onto those roads, accurate to tens of meters, and their heights are schematic. Plates 2 and 3 are maps, and Plates 4 and 5 are diagrams placed on a map. Where a position or size is not published, it is schematic and says so. Anything dated after the case file date is drawn as projected. Facts and readings are kept apart. Sourced facts sit in white cards, and readings sit in cards marked Interpretation with their proposition. The interactive was built with Claude Code, an AI coding tool made by Anthropic. The framework, the case research and the readings are the author's."
+    "body": "Case facts come from deeds, filings, permits, and local reporting compiled in the Van Wert case profile, draft v0.3, as of {as_of}. Each fact on screen carries a status, a source, and a date, and opens them on tap. Sources are cited in Chicago author-date style, and the reference list follows. Plates 0 and 1 are measured drawings from Census TIGER/Line 2025. The buildings, substations, and ponds on Plate 0 are traced from a site plan rendering onto those roads, accurate to tens of meters, and their heights are schematic. Plates 2 and 3 are maps, and Plates 4 and 5 are diagrams placed on a map. Where a position or size is not published, it is schematic and says so. Anything dated after the case file date is drawn as projected. Facts and readings are kept apart. Sourced facts sit in white cards, and readings sit in cards marked Interpretation with their proposition. The interactive was built with Claude Code, an AI coding tool made by Anthropic. The framework, the case research, and the readings are the author's."
   }
 }

@@ -6,8 +6,8 @@
  },
  "intro": {
   "eyebrow": "Sociospatial Throughput Framework · Case 2 · Meta Prometheus, New Albany, Ohio",
-  "title": "Halls, Tents and Turbines Across a Business Park",
-  "dek": "One AI training cluster, spread across a business park in halls, colocation buildings and tents and fed by its own gas plants, followed from the fence line out to the planet in six scale models on one table."
+  "title": "Halls, Tents, and Turbines Across a Business Park",
+  "dek": "One AI training cluster, spread across a business park in halls, colocation buildings, and tents and fed by its own gas plants, followed from the fence line out to the planet in six scale models on one table."
  },
  "ui": {
   "thisCase": "At New Albany"
@@ -150,7 +150,7 @@
   },
   "s6": {
    "title": "Who the deal runs through",
-   "body": "The City of New Albany grants Meta a {abatement} property tax abatement, the same terms it gives Google, QTS, EdgeConneX and Microsoft. In return it collects data center charges under a minimum revenue formula, {city_dc_revenue} in 2024, {city_dc_share} of its general fund. Licking Heights schools receive {licking_heights} a year. The text of the agreements is <b>not in the case file</b>.",
+   "body": "The City of New Albany grants Meta a {abatement} property tax abatement, the same terms it gives Google, QTS, EdgeConneX, and Microsoft. In return it collects data center charges under a minimum revenue formula, {city_dc_revenue} in 2024, {city_dc_share} of its general fund. Licking Heights schools receive {licking_heights} a year. The text of the agreements is <b>not in the case file</b>.",
    "callouts": {
     "site": {
      "title": "The abatement",
@@ -232,7 +232,7 @@
  "frame0": {
   "eyebrow": "Sociospatial Throughput Framework · Plate 0 · Node n · scale model 1:2,000",
   "title": "Meta Prometheus, the southern core",
-  "deck": "Meta's halls and tents and the Socrates South gas plant, inside {node_mapped_area} of mapped sites in New Albany International Business Park. Epoch AI estimates {epoch_it_nov26} of IT load across Prometheus. Meta's own megawatts, water use and heat load are <b>not disclosed</b>.",
+  "deck": "Meta's halls and tents and the Socrates South gas plant, inside {node_mapped_area} of mapped sites in New Albany International Business Park. Epoch AI estimates {epoch_it_nov26} of IT load across Prometheus. Meta's own megawatts, water use, and heat load are <b>not disclosed</b>.",
   "moment": "Moment 4 of 5 · Run, with building still underway · case file as of {as_of}",
   "labels": {
    "boundary": {
@@ -283,7 +283,7 @@
    "name": "Plate 0 · Node n",
    "scale": "1:2,000"
   },
-  "schematicNote": "Roads and creeks from Census TIGER/Line 2025, true to scale at 1:2,000. Building footprints, Meta's site outlines, substations and transmission lines are as mapped in OpenStreetMap, accurate to a few meters; the lines are held at a schematic height. The plant stands at its EPA registry point, its area from the OPSB filing and its layout schematic. Tents are drawn from Epoch AI's count in schematic positions and sizes. Heights of all buildings are schematic. Other operators' buildings are drawn plain, for context. Parcel lines are not mapped. The feed and pipe routes are schematic. Trees are landscape character only.",
+  "schematicNote": "Roads and creeks from Census TIGER/Line 2025, true to scale at 1:2,000. Building footprints, Meta's site outlines, substations, and transmission lines are as mapped in OpenStreetMap, accurate to a few meters; the lines are held at a schematic height. The plant stands at its EPA registry point, its area from the OPSB filing and its layout schematic. Tents are drawn from Epoch AI's count in schematic positions and sizes. Heights of all buildings are schematic. Other operators' buildings are drawn plain, for context. Parcel lines are not mapped. The feed and pipe routes are schematic. Trees are landscape character only.",
   "places": {
    "beech": "Beech Rd SW",
    "morse": "Morse Rd SW",
@@ -308,7 +308,7 @@
    "name": "Plate 1 · Locale",
    "scale": "1:20,000"
   },
-  "schematicNote": "City, village, township and school district lines, roads and water from Census TIGER/Line 2025, with legal boundaries as of January 1, 2025, so later annexations are not shown. Meta's sites and the Intel site are as mapped in OpenStreetMap. The plants stand at their EPA registry points, and their size is schematic. The northern tents are placed schematically beside Socrates North, inside a dashed ring, because their positions are not mapped. The Green Chapel route is not mapped and is drawn dashed. Flags mark votes and hearings, solid when held and dashed when not in the case file, and they stand for the township or city as a whole. Road and creek widths are exaggerated. Relief across the plate is {relief_plate1}, about 6 mm at this scale, and the model is drawn flat.",
+  "schematicNote": "City, village, township, and school district lines, roads, and water from Census TIGER/Line 2025, with legal boundaries as of January 1, 2025, so later annexations are not shown. Meta's sites and the Intel site are as mapped in OpenStreetMap. The plants stand at their EPA registry points, and their size is schematic. The northern tents are placed schematically beside Socrates North, inside a dashed ring, because their positions are not mapped. The Green Chapel route is not mapped and is drawn dashed. Flags mark votes and hearings, solid when held and dashed when not in the case file, and they stand for the township or city as a whole. Road and creek widths are exaggerated. Relief across the plate is {relief_plate1}, about 6 mm at this scale, and the model is drawn flat.",
   "places": {
    "newalbany": "New Albany",
    "sr161": "SR 161",
@@ -337,7 +337,7 @@
    },
    "bans": {
     "title": "Bans by vote",
-    "body": "Data centers of 25 MW or more banned in Sunbury ({ban_sunbury}), Pataskala ({ban_pataskala}) and Granville ({ban_granville}), unofficial results."
+    "body": "Data centers of 25 MW or more banned in Sunbury ({ban_sunbury}), Pataskala ({ban_pataskala}), and Granville ({ban_granville}), unofficial results."
    },
    "site": {
     "title": "The node at the edge",
@@ -410,7 +410,7 @@
    "props": [
     "Pr3"
    ],
-   "body": "The rents of Plate 1 stay in New Albany. The new load arrives at the commons as delivery points due in 2030, PJM's 765 kV links and gas plant exhaust in an ozone maintenance area. AEP says Meta pays for the Green Chapel substation. No filing in the case file says who pays for the rest."
+   "body": "The rents of Plate 1 stay in New Albany. The new load arrives at the commons as delivery points due in 2030, PJM's 765 kV links, and gas plant exhaust in an ozone maintenance area. AEP says Meta pays for the Green Chapel substation. No filing in the case file says who pays for the rest."
   },
   "plinth": {
    "name": "Plate 3 · Megaregional commons",
@@ -421,7 +421,7 @@
  "frame4": {
   "eyebrow": "Sociospatial Throughput Framework · Plate 4 · National policy regime ⊂4 · scale model 1:5,000,000",
   "title": "The rules that set the speed",
-  "deck": "Over Ohio, a utility tariff, a law that eased on-site generation, the siting board's gas plant cases, a paused tax break and a bill to cut it stack like sheets. The federal layer is <b>not yet in the case file</b>.",
+  "deck": "Over Ohio, a utility tariff, a law that eased on-site generation, the siting board's gas plant cases, a paused tax break, and a bill to cut it stack like sheets. The federal layer is <b>not yet in the case file</b>.",
   "labels": {
    "puco": {
     "title": "PUCO data-center tariff",
@@ -458,7 +458,7 @@
     "Pr4",
     "Pr6"
    ],
-   "body": "Both processes show at New Albany. The state helped open the fast path with HB 15, and the siting board approved plant after plant behind the meter. The contest jumped scale in turn. It runs through the siting board's hearings, Ohio EPA permits, a tariff appealed to the Ohio Supreme Court and a House select committee, and sideways into neighboring towns that changed their own rules by vote."
+   "body": "Both processes show at New Albany. The state helped open the fast path with HB 15, and the siting board approved plant after plant behind the meter. The contest jumped scale in turn. It runs through the siting board's hearings, Ohio EPA permits, a tariff appealed to the Ohio Supreme Court, and a House select committee, and sideways into neighboring towns that changed their own rules by vote."
   },
   "plinth": {
    "name": "Plate 4 · National policy regime",
@@ -469,7 +469,7 @@
  "frame5": {
   "eyebrow": "Sociospatial Throughput Framework · Plate 5 · Planetary metabolic regime ⊂5 · scale model 1:40,000,000",
   "title": "Gas in, compute and carbon out",
-  "deck": "At the scale of the whole Earth, gas and chips arrive, compute leaves and carbon rises. Epoch AI estimates the compute, and Williams discloses the capital in its plants. The origins of the chips, the turbines and the gas, and the carbon, are <b>not disclosed</b>.",
+  "deck": "At the scale of the whole Earth, gas and chips arrive, compute leaves, and carbon rises. Epoch AI estimates the compute, and Williams discloses the capital in its plants. The origins of the chips, the turbines, and the gas, and the carbon, are <b>not disclosed</b>.",
   "labels": {
    "compute": {
     "title": "Compute out",
@@ -542,7 +542,7 @@
    "props": [
     "Pr7"
    ],
-   "body": "Both loops are visible at New Albany, and the reinforcing loop leads. Standard abatements, a city budget that leans on data center charges and a growing count of gas plants feed it. The pause on exemptions, HB 646, the bans and the tariff's minimum push back. Neo's move into Jersey Township may be the balancing loop's relocation step, or the reinforcing loop spreading."
+   "body": "Both loops are visible at New Albany, and the reinforcing loop leads. Standard abatements, a city budget that leans on data center charges, and a growing count of gas plants feed it. The pause on exemptions, HB 646, the bans, and the tariff's minimum push back. Neo's move into Jersey Township may be the balancing loop's relocation step, or the reinforcing loop spreading."
   },
   "schematicNote": "A diagram. The rings stand for the six scale models (Plates 0 to 5) and are evenly spaced, not to scale. Flow colors follow the framework, with blue inputs, orange burdens, gold rents, black compute, and dashed sign value and politics. The loops are drawn as symbols, not measured flows.",
   "placesShort": {
@@ -556,6 +556,6 @@
  },
  "method": {
   "title": "Method",
-  "body": "Case facts come from public records, company filings, estimates and local reporting compiled in the New Albany case profile, draft v0.1, as of {as_of} (Ferrier 2026d). Each fact on screen carries a status, a source and a date, and opens them on tap. Public records came first: the EPA Facility Registry, Williams's quarterly filing at the SEC and Epoch AI's data center files were read in full. Dockets at PUCO and the Power Siting Board, Ohio EPA permits, PJM documents, the city's data center site and Meta's engineering blog could not be opened from the build environment; facts from them were seen in search excerpts, and each source line says so. Company statements by Meta, Williams and AEP are marked claimed. Epoch AI's estimates are drawn as documented and marked approximate for past dates, and as projected for future ones. Where two sources disagree, both are given. Sources are cited in Chicago author-date style, and the reference list follows. Plate 0 is drawn from Census TIGER/Line 2025 and OpenStreetMap, and its heights are schematic. Plate 1 is a measured drawing from TIGER. Plates 2 and 3 are maps, and Plates 4 and 5 are diagrams placed on a map. Where a position or size is not published, it is schematic and says so. Facts and readings are kept apart. Sourced facts sit in white cards, and readings sit in cards marked Interpretation with their proposition. The interactive was built with Claude Code, an AI coding tool made by Anthropic. The framework, the case research and the readings are the author's."
+  "body": "Case facts come from public records, company filings, estimates, and local reporting compiled in the New Albany case profile, draft v0.1, as of {as_of} (Ferrier 2026d). Each fact on screen carries a status, a source, and a date, and opens them on tap. Public records came first: the EPA Facility Registry, Williams's quarterly filing at the SEC, and Epoch AI's data center files were read in full. Dockets at PUCO and the Power Siting Board, Ohio EPA permits, PJM documents, the city's data center site, and Meta's engineering blog could not be opened from the build environment; facts from them were seen in search excerpts, and each source line says so. Company statements by Meta, Williams, and AEP are marked claimed. Epoch AI's estimates are drawn as documented and marked approximate for past dates, and as projected for future ones. Where two sources disagree, both are given. Sources are cited in Chicago author-date style, and the reference list follows. Plate 0 is drawn from Census TIGER/Line 2025 and OpenStreetMap, and its heights are schematic. Plate 1 is a measured drawing from TIGER. Plates 2 and 3 are maps, and Plates 4 and 5 are diagrams placed on a map. Where a position or size is not published, it is schematic and says so. Facts and readings are kept apart. Sourced facts sit in white cards, and readings sit in cards marked Interpretation with their proposition. The interactive was built with Claude Code, an AI coding tool made by Anthropic. The framework, the case research, and the readings are the author's."
  }
 }

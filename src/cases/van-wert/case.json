@@ -941,7 +941,7 @@
     "opposition_concerns": {
       "var": "S",
       "label": "Concerns raised by opponents",
-      "value": "water levels, noise and light",
+      "value": "water levels, noise, and light",
       "unit": null,
       "status": "documented",
       "source": "The VW Independent, as compiled in case profile v0.3 (P row). The article date is not recorded in the profile, so the date given is the profile's research date",
@@ -1025,7 +1025,7 @@
     "benefits_governance": {
       "var": "R",
       "label": "Community benefits governance",
-      "value": "Van Wert County Foundation as fiscal agent, a city board and a five-member county board",
+      "value": "Van Wert County Foundation as fiscal agent, a city board, and a five-member county board",
       "unit": null,
       "status": "documented",
       "source": "The VW Independent, Oct 26, 2026",
