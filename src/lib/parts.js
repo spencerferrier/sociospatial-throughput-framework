@@ -53,6 +53,54 @@ export function ghostBox(parent, w, h, d, x, y, z, rotY = 0) {
   return mesh;
 }
 
+// Claimed: an ink outline over a see-through fill. The company says it exists; no record shows it.
+export const claimedMat = () => new THREE.MeshLambertMaterial({ color: 0xffffff, emissive: 0x6a6a6a, transparent: true, opacity: 0.3, depthWrite: false });
+const claimedEdgeMat = () => new THREE.LineBasicMaterial({ color: COLORS.unknown, transparent: true, opacity: 0.95 });
+
+export function claimedBox(parent, w, h, d, x, y, z, rotY = 0) {
+  const geo = new THREE.BoxGeometry(w, h, d);
+  const mesh = new THREE.Mesh(geo, claimedMat());
+  mesh.position.set(x, y + h / 2, z);
+  mesh.rotation.y = rotY;
+  mesh.renderOrder = 2;
+  const edges = new THREE.LineSegments(new THREE.EdgesGeometry(geo), claimedEdgeMat());
+  edges.position.copy(mesh.position);
+  edges.rotation.y = rotY;
+  edges.renderOrder = 3;
+  parent.add(mesh, edges);
+  mesh.userData.edges = edges;
+  mesh.userData.rise = { y, h };
+  return mesh;
+}
+
+// A footprint (ring of [x, z] in plate meters) raised to height h and drawn by status. Returns the
+// mesh, which rise() can grow (for unknown, a dashed outline that rise() cannot grow).
+export function prism(parent, ring, h, y, status = 'documented', { color = 0xe6e5e1, dash = 10, gap = 8 } = {}) {
+  const shape = new THREE.Shape(ring.map(([x, z]) => new THREE.Vector2(x, -z)));
+  const geo = new THREE.ExtrudeGeometry(shape, { depth: h, bevelEnabled: false });
+  geo.rotateX(-Math.PI / 2);
+  geo.translate(0, -h / 2, 0);
+  if (status === 'unknown') {
+    const e = new THREE.EdgesGeometry(geo, 30);
+    const ls = new LineSegments2(new LineSegmentsGeometry().setPositions(e.attributes.position.array), new LineMaterial({ color: COLORS.unknown, linewidth: 1.4, dashed: true, dashSize: dash, gapSize: gap }));
+    ls.computeLineDistances(); ls.position.y = y + h / 2;
+    parent.add(ls);
+    return ls;
+  }
+  const mat = status === 'documented' ? new THREE.MeshLambertMaterial({ color }) : status === 'claimed' ? claimedMat() : ghostMat();
+  const mesh = new THREE.Mesh(geo, mat);
+  mesh.position.y = y + h / 2;
+  if (status === 'documented') { mesh.castShadow = true; mesh.receiveShadow = true; } else mesh.renderOrder = 2;
+  const edges = new THREE.LineSegments(new THREE.EdgesGeometry(geo, 30),
+    status === 'documented' ? new THREE.LineBasicMaterial({ color: 0x6c6c6f, transparent: true, opacity: 0.7 }) : status === 'claimed' ? claimedEdgeMat() : ghostEdgeMat());
+  edges.position.copy(mesh.position);
+  edges.renderOrder = 3;
+  parent.add(mesh, edges);
+  mesh.userData.edges = edges;
+  mesh.userData.rise = { y, h };
+  return mesh;
+}
+
 export function solidBox(parent, w, h, d, x, y, z, color, { cast = true } = {}) {
   const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), new THREE.MeshLambertMaterial({ color }));
   m.position.set(x, y + h / 2, z);

@@ -340,9 +340,9 @@ async function run3D(sections) {
     const m = mounted[key];
     const pt = plateText(key);
     const list = [];
-    // priority: lower wins a collision. Van Wert first, then tokens, big names, measured facts,
+    // priority: lower wins a collision. The home place (the case's own town) first, then tokens, big names, measured facts,
     // ordinary names, water names, dim names; the scale bar's middle tick last.
-    const prio = (pl) => (pl.key === 'vanwert' ? 0 : pl.token ? 1 : pl.cls === 'big' || pl.cls === 'ringname' ? 2 : pl.fact ? 3 : pl.cls === 'water' ? 5 : pl.cls === 'dim' || pl.cls === 'ringnote' || pl.cls === 'keynote' ? 6 : 4);
+    const prio = (pl) => (pl.home ? 0 : pl.token ? 1 : pl.cls === 'big' || pl.cls === 'ringname' ? 2 : pl.fact ? 3 : pl.cls === 'water' ? 5 : pl.cls === 'dim' || pl.cls === 'ringnote' || pl.cls === 'keynote' ? 6 : 4);
     for (const pl of m.plate.places ?? []) {
       const label = pl.token ? tok(pl.token) : pl.fact ? F(`{${pl.fact}}`, new Set()) : pt.places?.[pl.key] != null ? F(pt.places[pl.key], new Set()) : null;
       if (label == null) continue;
@@ -400,7 +400,7 @@ async function run3D(sections) {
   }
 
   // ---------- build the table ----------
-  const ctxFor = (key) => ({ data, text, T: plateText(key), geoMeta, used: new Set() });
+  const ctxFor = (key) => ({ data, text, T: plateText(key), geoMeta, opts: PLATES[key].opts ?? {}, used: new Set() });
   async function buildPlate(key) {
     const P = PLATES[key];
     const plate = await P.build(ctxFor(key));
@@ -424,22 +424,30 @@ async function run3D(sections) {
     if (!p0) return;
     const g = (k) => st[k] ?? 0;
     const frame = p0.frame;
-    const nSeg = frame.geometry.attributes.instanceStart.count;
-    frame.visible = g('frame') > 0.002;
-    frame.geometry.instanceCount = Math.max(1, Math.round(g('frame') * nSeg));
-    frame.material.color.copy(FENCE).lerp(MONEY, g('money'));
-    frame.material.linewidth = 2.2 + g('money') * 1.6;
+    if (frame) {
+      const nSeg = frame.geometry.attributes.instanceStart.count;
+      frame.visible = g('frame') > 0.002;
+      frame.geometry.instanceCount = Math.max(1, Math.round(g('frame') * nSeg));
+      frame.material.color.copy(FENCE).lerp(MONEY, g('money'));
+      frame.material.linewidth = 2.2 + g('money') * 1.6;
+    }
     const b = g('build');
-    p0.excavation.visible = b > 0.05;
-    p0.excavation.material.opacity = clamp(b * 3);
-    p0.excavation.material.transparent = b < 0.99;
-    p0.halls.forEach((m, i) => rise(m, ease(clamp(b * 1.8 - i * 0.11))));
-    p0.sub.visible = b > 0.35;
-    if (p0.plan) p0.plan.visible = b > 0.25;
-    p0.power.visible = p0.water.visible = b > 0.5;
-    p0.unknowns.visible = b > 0.65;
-    p0.compute.visible = g('compute') > 0.5;
-    p0.cooling.visible = g('cool') > 0.5;
+    // a case's Plate 0 names the parts it has; a part it lacks is skipped
+    const show = (part, on) => { if (part) part.visible = on; };
+    if (p0.excavation) {
+      p0.excavation.visible = b > 0.05;
+      p0.excavation.material.opacity = clamp(b * 3);
+      p0.excavation.material.transparent = b < 0.99;
+    }
+    (p0.halls ?? []).forEach((m, i) => rise(m, ease(clamp(b * 1.8 - i * 0.11))));
+    show(p0.sub, b > 0.35);
+    show(p0.plan, b > 0.25);
+    show(p0.power, b > 0.5);
+    show(p0.water, b > 0.5);
+    show(p0.unknowns, b > 0.65);
+    show(p0.compute, g('compute') > 0.5);
+    show(p0.cooling, g('cool') > 0.5);
+    p0.update?.(st);
     // other plates name their own switchable layers (plate.layers), keyed like the state,
     // or update themselves from the state (plate.update)
     for (const m of Object.values(mounted)) {
@@ -718,11 +726,12 @@ async function run3D(sections) {
     const out = [];
     const p0 = mounted.p0?.plate.parts, ins = mounted.inset?.plate.parts;
     if (p0) {
-      if (p0.power.visible) out.push([p0.eLine, -55], [p0.eFeed, -55]);
-      if (p0.water.visible) out.push([p0.wLine, -22]);
-      if (p0.cooling.visible) { out.push([p0.wLoop, -30]); p0.hLines.forEach((l) => out.push([l, -40])); }
+      const on = (part) => part?.visible;
+      if (on(p0.power)) for (const l of [p0.eLine, p0.eFeed, ...(p0.eMore ?? [])]) if (l) out.push([l, -55]);
+      if (on(p0.water) && p0.wLine) out.push([p0.wLine, -22]);
+      if (on(p0.cooling)) { if (p0.wLoop) out.push([p0.wLoop, -30]); (p0.hLines ?? []).forEach((l) => out.push([l, -40])); }
     }
-    if (ins) out.push([ins.e, -1.4], [ins.w, -0.6], [ins.h, -0.9]);
+    if (ins) for (const [l, v] of [[ins.e, -1.4], [ins.w, -0.6], [ins.h, -0.9]]) if (l) out.push([l, v]);
     return out;
   };
   let last = performance.now(), frames = 0, dead = false;

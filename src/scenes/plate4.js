@@ -12,7 +12,9 @@ import { LineMaterial } from 'three/addons/lines/LineMaterial.js';
 
 const NOT_48 = new Set(['02', '15', '60', '66', '69', '72', '78']);
 
-export async function buildPlate4({ data, geoMeta }) {
+// The rule layers and the case's pin come from the case's story.js (PLATES.p4.opts):
+// layers, lowest first, each { fact, key }, drawn by that fact's status; home, the pin's label key.
+export async function buildPlate4({ data, geoMeta, opts = {} }) {
   const us = await loadJSON('../node_modules/us-atlas/states-10m.json');
   const proj = makeProjection('albers', [-96, 38.5]);
   const W = 4900000, D = 3150000;
@@ -74,14 +76,11 @@ export async function buildPlate4({ data, geoMeta }) {
     anchors[key] = new THREE.Vector3(cx + side * halfW * 0.92, y + T, cz + halfD * 0.1);
   };
   const base = 180000, step = 380000;
-  layer(base, f.puco_min_demand.status, 'puco', 1);
-  layer(base + step, f.dcste_pause.status, 'dcste', 1);
-  layer(base + 2 * step, f.hb646.status, 'hb646', 1);
-  layer(base + 3 * step, f.opsb_26_0276.status, 'opsb', 1);
+  (opts.layers ?? []).forEach(({ fact, key }, j) => layer(base + j * step, f[fact].status, key, 1));
   // a dashed post from the state up to the stack, so the stack reads as "over Ohio"
   const post = flowLine(g, [new THREE.Vector3(cx, 12000, cz), new THREE.Vector3(cx, base, cz)], 0x4a4a4d, { width: 1.2, halo: false, dashSize: 12000, gapSize: 9000 });
 
-  // Van Wert pin on the state
+  // the case's pin on the state
   const [vx, vz] = proj(geoMeta.derived.site_frame_centroid);
   const pin = new THREE.Mesh(new THREE.CylinderGeometry(9000, 9000, 30000, 16), new THREE.MeshLambertMaterial({ color: COLORS.compute }));
   pin.position.set(vx, 27000, vz); g.add(pin);
@@ -89,7 +88,7 @@ export async function buildPlate4({ data, geoMeta }) {
 
   const places = [
     { key: 'ohio', a: new THREE.Vector3(cx, 12000, front + 70000), cls: 'big' },
-    { key: 'vanwert', a: new THREE.Vector3(vx, 40000, vz), dx: -50, dy: 4 },
+    { key: opts.home ?? 'home', home: true, a: new THREE.Vector3(vx, 40000, vz), dx: -50, dy: 4 },
   ];
   // scroll state: rules from 0 to 1. Each sheet falls from above into place, the lowest first.
   const DROP = 900000;

@@ -17,12 +17,43 @@ export const GEO_META = './data/geo/meta.json';
 // text block that holds each plate's place names and plinth label.
 export const PLATES = {
   p0: { build: buildPlate0, x: 0, z: 0, textKey: 'frame0' },
-  inset: { build: buildInset, x: 1.3, z: 0.62, textKey: 's4' },
+  // nothing inside the hall is disclosed: a ghost shell and dashed racks
+  inset: { build: buildInset, x: 1.3, z: 0.62, textKey: 's4', opts: { shell: 'projected', racks: 'unknown' } },
   p1: { build: buildPlate1, x: 2.6, z: 0, textKey: 'frame1' },
   p2: { build: buildPlate2, x: 3.95, z: 0, textKey: 'frame2' },
-  p3: { build: buildPlate3, x: 5.25, z: 0, textKey: 'frame3' },
-  p4: { build: buildPlate4, x: 6.6, z: 0, textKey: 'frame4' },
-  p5: { build: buildPlate5, x: 7.95, z: 0, textKey: 'frame5' },
+  p3: {
+    build: buildPlate3, x: 5.25, z: 0, textKey: 'frame3',
+    // the shared PJM plate, set up for Van Wert: one AEP package serving three load centers
+    opts: {
+      drums: ['Toledo', 'Columbus', 'Dayton', 'Cincinnati', 'Cleveland', 'Fort Wayne', 'Indianapolis', 'Defiance'],
+      // load needs in MW, as projected columns: [bottom, top, opacity]. Van Wert stacks 2028 and 2031.
+      columns: (f) => {
+        const n28 = f.load_need_2028.value, n31 = f.load_need_2031.value;
+        const [limaLo, limaHi] = String(f.lima_need.value).split(/\s*to\s*/).map(Number);
+        return [
+          { at: 'site', segs: [[0, n28, 0.78], [n28 + 15, n28 + n31, 0.55]] },
+          { at: 'Lima', segs: [[0, limaLo, 0.78], [limaLo + 15, limaHi, 0.4]] },
+          { at: 'Findlay', segs: [[0, f.findlay_need.value, 0.78]] },
+        ];
+      },
+      hull: ['site', 'Lima', 'Findlay'],
+      // basin, unconfirmed: Van Wert -> Defiance (Auglaize meets the Maumee) -> Toledo -> Lake Erie
+      basin: [['site', 1800], ['Defiance', 1800], ['Toledo', 1800], [[-83.25, 41.78], 400]],
+      airshed: { between: ['site', 'Lima'], rx: 82000, rz: 62000 },
+      marks: [
+        { key: 'vanwert', at: 'site', home: true, dx: -58, dy: 10, cls: 'big' },
+        { key: 'lima', at: 'Lima', dx: 30, dy: 18, cls: 'big' },
+        { key: 'findlay', at: 'Findlay', dx: 36, dy: 6, cls: 'big' },
+      ],
+      cities: ['Toledo', 'Fort Wayne', 'Columbus', 'Cleveland', 'Cincinnati', 'Dayton', 'Indianapolis'],
+    },
+  },
+  p4: {
+    build: buildPlate4, x: 6.6, z: 0, textKey: 'frame4',
+    // Ohio's rule layers, lowest first, each drawn by its fact's status
+    opts: { home: 'vanwert', layers: [{ fact: 'puco_min_demand', key: 'puco' }, { fact: 'dcste_pause', key: 'dcste' }, { fact: 'hb646', key: 'hb646' }, { fact: 'opsb_26_0276', key: 'opsb' }] },
+  },
+  p5: { build: buildPlate5, x: 7.95, z: 0, textKey: 'frame5', opts: { home: 'vanwert' } },
   p6: { build: buildPlate6, x: 9.35, z: 0, textKey: 'frame6' },
 };
 export const BUILD_ORDER = ['p0', 'inset', 'p1', 'p2', 'p3', 'p4', 'p5', 'p6'];

@@ -10,7 +10,8 @@ import { COLORS, flowLine, arrowHead } from '../lib/parts.js';
 
 const R = 6371000;
 
-export async function buildPlate5({ data, geoMeta }) {
+// The case's pin label key comes from the case's story.js (PLATES.p5.opts.home).
+export async function buildPlate5({ data, geoMeta, opts = {} }) {
   const land = await loadJSON('../node_modules/world-atlas/land-110m.json');
   const W = 27000000, D = 19000000;
   const g = new THREE.Group();
@@ -51,7 +52,7 @@ export async function buildPlate5({ data, geoMeta }) {
   const pin = new THREE.Mesh(new THREE.SphereGeometry(R * 0.028, 16, 12), new THREE.MeshBasicMaterial({ color: COLORS.compute }));
   pin.position.copy(P0); g.add(pin);
 
-  // a local frame at Van Wert: n (out), e (east), u (north)
+  // a local frame at the site: n (out), e (east), u (north)
   const e = new THREE.Vector3(0, 1, 0).cross(n).normalize();
   const u = n.clone().cross(e).normalize();
   const at = (a, b, c) => P0.clone().add(n.clone().multiplyScalar(a)).add(e.clone().multiplyScalar(b)).add(u.clone().multiplyScalar(c));
@@ -95,7 +96,7 @@ export async function buildPlate5({ data, geoMeta }) {
   anchors.capital = kFrom;
   }
 
-  const places = [{ key: 'vanwert', a: P0.clone(), dx: -30, dy: 26, cls: 'big' }];
+  const places = [{ key: opts.home ?? 'home', home: true, a: P0.clone(), dx: -30, dy: 26, cls: 'big' }];
   return {
     group: g, anchors, update: (st) => { flows.visible = (st.globe ?? 0) > 0.5 && (st.stack ?? 0) < 0.3; }, denom: 40000000, w: W, d: D, places, topColor: COLORS.ground, clip: false,
     scaleBar: { length: 5000000, label: { first: '1,000', last: '5,000 km' } },

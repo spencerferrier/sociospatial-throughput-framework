@@ -102,7 +102,7 @@ export async function buildPlate2({ data, geoMeta }) {
   const places = [
     { key: 'fw', a: onGround(fw, 900), cls: 'big', dy: -26 },
     { key: 'lima', a: onGround(lima, 900), cls: 'big', dy: -22 },
-    { key: 'vanwert', a: V([-84.585, 40.862], 900), cls: '', dy: 20 },
+    { key: 'vanwert', home: true, a: V([-84.585, 40.862], 900), cls: '', dy: 20 },
     { fact: 'dist_fort_wayne', a: onGround(site.clone().lerp(fw, 0.5), 1600), dy: -12, fixed: true, cls: 'chip' },
     { fact: 'dist_lima', a: onGround(site.clone().lerp(lima, 0.5), 1600), dy: -12, fixed: true, cls: 'chip' },
     { key: 'indiana', a: V([-85.30, 40.62], 60), cls: 'dim' },

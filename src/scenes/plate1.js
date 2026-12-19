@@ -81,7 +81,7 @@ export async function buildPlate1({ data, geoMeta }) {
   anchors.reservoirs = V([-84.5762, 40.8395], 8);
 
   const places = [
-    { key: 'vanwert', a: V([-84.600, 40.872], 12), cls: 'big' },
+    { key: 'vanwert', home: true, a: V([-84.600, 40.872], 12), cls: 'big' },
     { key: 'us30', a: pointOn(geo.roads.features, 'US Hwy 30', [-84.525, 40.8848], proj, 10), along: new THREE.Vector3(100, 0, 0), dy: -12 },
     { key: 'us127', a: pointOn(geo.roads.features, 'US Hwy 127', [-84.572, 40.935], proj, 10), along: new THREE.Vector3(0, 0, 100), dx: -12 },
     { key: 'towncreek', a: pointOn(geo.linearwater.features, 'Town Crk', [-84.655, 40.858], proj, 8), cls: 'dim', dy: 12 },
