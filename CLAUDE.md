@@ -56,7 +56,7 @@ renders/stills/<case>/  fallback stills per case (public repository: the same pa
 - When quoting geometabolic escalation, cite Brenner and Ghosh. Explain crowding (growth crowding into the densest urban corridors) instead of naming Gottmann.
 - Call the space between metropolitan edges the interstitial zone, never a blank.
 - Write full sentences. Use a colon only to introduce a subject or caption and a semicolon only to join two sentences. Scale ratios such as 1:2,000 are fine.
-- No em-dashes. Do not use the word "dossier".
+- No em-dashes. Do not use the words "dossier", "fickle" or "coevolve", in any form (fickleness, co-evolve).
 - The academic credit is "Created by Spencer Ferrier · Built with Claude Code". The public credit is "Created by Spencer Ferrier".
 - Project Rainier is used by Anthropic, which makes Claude. For that case use independent sources and public records where possible, label Amazon and Anthropic statements as claimed, and say so in the method note.
 
