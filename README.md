@@ -8,7 +8,7 @@ STF has not been peer reviewed. Case facts are sourced, and the readings are the
 
 ## What is here
 
-- `site/index.html` is the finished page, one self-contained file ready for GitHub Pages.
+- `site/index.html` is the finished page, one self-contained file. It is online at https://spencerferrier.github.io/sociospatial-throughput-framework/, published by the workflow in `.github/workflows/pages.yml` whenever `site/` changes.
 - `export/facebook/` holds the seven still frames at 1080 x 1350.
 - `src/text/academic.json` holds every word on screen, including the theory references. Placeholders such as `{load_need_2028}` are filled from the case file.
 - `src/data/van-wert.json` is the case file. Each fact has a value, unit, status (documented, claimed, projected or unknown), source, date and the references behind it. Its `references` list holds every case source in Chicago author-date form.
@@ -44,7 +44,7 @@ Documented facts (deed, filing, permit) are drawn solid. Company claims are an o
 
 ## Publishing with GitHub Pages
 
-Pages serves from the repository root, from `/docs` on a branch, or from any folder through a GitHub Actions workflow. To serve `site/`, add a Pages workflow that uploads `site/`, or copy `site/index.html` to the root or `docs/` of the branch Pages serves.
+The workflow in `.github/workflows/pages.yml` uploads `site/` to GitHub Pages on every push to `main` that changes `site/`. In the repository settings, Pages must use GitHub Actions as its source.
 
 ## License
 
