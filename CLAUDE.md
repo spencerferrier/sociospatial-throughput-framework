@@ -44,6 +44,25 @@ renders/stills/<case>/  fallback stills per case (public repository: the same pa
 5. Write the case wording in `src/cases/<case>/text/academic.json`, then the public wording in the public repository.
 6. Set its status in `cases.json` to `open`, run `npm run build`, make its fallback stills, and check the page at 390 px and 1280 px wide.
 
+## Next case: Type B, New Albany
+
+| | |
+|---|---|
+| Design type | B, patchwork cluster |
+| Form | Halls plus tents across a park |
+| Cooling | Mixed, to be verified |
+| Power | Grid plus on-site gas |
+| Lead case | Meta Prometheus, New Albany, Ohio |
+| Case id | `new-albany` (status `research` in `cases.json`) |
+| Status | Operating and expanding, as of December 17, 2026 (epoch.ai data center directory, October 2, 2026) |
+| Why include it | The author's worked case already. Its tents and turbines look like nothing else. |
+
+- Build order after Van Wert (A) is B, D, G, C, E, F.
+- New Albany sits in PJM, like Van Wert, so the PJM Plate 3 can be shared where the drawing allows. Its Plates 0 and 1 are new. Plates 4 and 5 are shared by every case. Plate 2 depends on its metropolitan region, which is not Van Wert's.
+- The Van Wert first read contrasts Van Wert with New Albany as a "rentier-broker" locale. Treat that as a proposition to test against the New Albany research, not as a finding.
+- Type B's cooling and the role of on-site gas are working descriptions. Verify them in the research before drawing them, and draw what stays unconfirmed as unknown.
+- The case profile is research for the author's approval. Deliver it as a private artifact, not a file in either repository, since both are public.
+
 ## Rules
 
 - Never invent a number. A gap is drawn as a dashed wireframe and labeled "not disclosed".
