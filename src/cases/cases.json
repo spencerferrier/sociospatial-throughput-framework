@@ -2,7 +2,7 @@
   "note": "Every case, in index order. id is the case's folder in src/cases/ and its address on the site (/<id>/): the place name, lowercase, with hyphens. type is the design type letter, whose wording is in src/text/<version>.json under index.types. status is open (built, linked from the index), research (case profile under way) or planned.",
   "cases": [
     { "id": "van-wert", "type": "A", "status": "open" },
-    { "id": "new-albany", "type": "B", "status": "research" },
+    { "id": "new-albany", "type": "B", "status": "open" },
     { "id": "the-dalles", "type": "D", "status": "planned" },
     { "id": "salem-township", "type": "G", "status": "planned" },
     { "id": "abilene", "type": "C", "status": "planned" },

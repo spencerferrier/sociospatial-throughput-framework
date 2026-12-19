@@ -73,6 +73,27 @@ export function claimedBox(parent, w, h, d, x, y, z, rotY = 0) {
   return mesh;
 }
 
+// A tent: an arched membrane over a long floor (length along z), drawn as claimed (outline over a see-through fill).
+// rise() grows it from the ground, like the halls.
+export function claimedTent(parent, len, wid, h, x, z, y = 0) {
+  const shape = new THREE.Shape();
+  shape.moveTo(-wid / 2, 0);
+  for (let k = 1; k <= 16; k++) { const a = Math.PI * (1 - k / 16); shape.lineTo(Math.cos(a) * wid / 2, Math.sin(a) * h); }
+  shape.lineTo(-wid / 2, 0);
+  const geo = new THREE.ExtrudeGeometry(shape, { depth: len, bevelEnabled: false, curveSegments: 1 });
+  geo.translate(0, -h / 2, -len / 2);
+  const mesh = new THREE.Mesh(geo, claimedMat());
+  mesh.position.set(x, y + h / 2, z);
+  mesh.renderOrder = 2;
+  const edges = new THREE.LineSegments(new THREE.EdgesGeometry(geo, 25), new THREE.LineBasicMaterial({ color: COLORS.unknown, transparent: true, opacity: 0.9 }));
+  edges.position.copy(mesh.position);
+  edges.renderOrder = 3;
+  parent.add(mesh, edges);
+  mesh.userData.edges = edges;
+  mesh.userData.rise = { y, h };
+  return mesh;
+}
+
 // A footprint (ring of [x, z] in plate meters) raised to height h and drawn by status. Returns the
 // mesh, which rise() can grow (for unknown, a dashed outline that rise() cannot grow).
 export function prism(parent, ring, h, y, status = 'documented', { color = 0xe6e5e1, dash = 10, gap = 8 } = {}) {

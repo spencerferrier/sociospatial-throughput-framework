@@ -1,0 +1,17 @@
+{
+  "source": "U.S. Census Bureau, TIGER/Line Shapefiles 2025 (roads, linear and area water for Licking, Franklin and Delaware counties; places, county subdivisions, unified school districts and primary roads for Ohio). Legal boundaries as of January 1, 2025. OpenStreetMap contributors (ODbL), footprints and outlines as mapped on the build date. USGS 3DEP 1 arc-second DEM (USGS_1 tiles n40w083, n40w084, n41w083 and n41w084).",
+  "cite": "Census TIGER/Line 2025; OpenStreetMap",
+  "date": "2025-01-01",
+  "built": "2026-12-19",
+  "derived": {
+    "node_mapped_area_ac": 645,
+    "site_frame_centroid": [
+      -82.74682,
+      40.06201
+    ],
+    "dist_columbus_mi": 13.9,
+    "dist_plato_mi": 4.9,
+    "relief_plate1_m": 128,
+    "relief_plate2_m": 275.7
+  }
+}

@@ -1,0 +1,1780 @@
+{
+ "case": {
+  "id": "new-albany-meta",
+  "name": "Meta Prometheus",
+  "place": "New Albany, Ohio",
+  "location": "New Albany International Business Park, Licking County, with plants in Jersey Township and to the north (Beech Rd SW, Morse Rd SW and Green Chapel Rd NW)",
+  "operator": "Meta, through Sidecat LLC",
+  "design_type": "B. Patchwork cluster",
+  "moment": "Run",
+  "as_of": "2026-12-19",
+  "profile": "Meta Prometheus case profile, draft v0.1 (private to the author)",
+  "status_values": [
+   "documented",
+   "claimed",
+   "projected",
+   "unknown"
+  ]
+ },
+ "facts": {
+  "operator": {
+   "var": "K",
+   "label": "Operator: Sidecat LLC, Meta's affiliate (Ohio EPA facility 0145000554, 1300 to 1700 Beech Rd SW, Licking County)",
+   "value": "Sidecat LLC, Meta's affiliate",
+   "unit": null,
+   "status": "documented",
+   "source": "EPA Facility Registry Service record for Sidecat LLC",
+   "date": "2026-12-19",
+   "refs": [
+    "epa-frs"
+   ]
+  },
+  "node_mapped_area": {
+   "var": "n",
+   "label": "Meta's three sites as mapped in OpenStreetMap (New Albany Data Center, LCO 3 Project, NLH)",
+   "value": 645,
+   "unit": "ac",
+   "status": "documented",
+   "source": "Computed from OpenStreetMap outlines by scripts/build-geo-new-albany.mjs. These are mapped site outlines, not parcel lines",
+   "date": "2026-12-19",
+   "refs": [
+    "osm"
+   ]
+  },
+  "parcels": {
+   "var": "n",
+   "label": "Deeds and parcel lines for every Sidecat parcel",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "County auditor records not read for this profile",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "first_site_acres": {
+   "var": "L",
+   "label": "First site, east of Beech Rd and south of SR 161 (announced August 2017)",
+   "value": 345,
+   "unit": "ac",
+   "status": "documented",
+   "source": "American Prospect, as reported by DatacenterDynamics. Seen in search excerpts; the record itself was not opened.",
+   "date": "2017-08",
+   "refs": [
+    "prospect",
+    "dcd-2017"
+   ]
+  },
+  "first_breaks": {
+   "var": "R",
+   "label": "State and local breaks approved for \"Sidecat\" before Facebook was named",
+   "value": 37000000,
+   "unit": "USD",
+   "status": "documented",
+   "source": "DatacenterDynamics, 2017 (Ohio Tax Credit Authority approval for a project known only as Sidecat). Seen in search excerpts; the record itself was not opened.",
+   "date": "2017-08",
+   "refs": [
+    "dcd-2017"
+   ],
+   "approx": true
+  },
+  "land_first_five": {
+   "var": "K",
+   "label": "Paid for the 323 acres under the first five buildings",
+   "value": "more than $36 million",
+   "unit": null,
+   "status": "documented",
+   "source": "American Prospect, October 26, 2026. Seen in search excerpts; the record itself was not opened.",
+   "date": "2026-10-26",
+   "refs": [
+    "prospect"
+   ]
+  },
+  "land_2026_acres": {
+   "var": "K",
+   "label": "Sidecat purchase in New Albany and Jersey Township, 2026",
+   "value": 429,
+   "unit": "ac",
+   "status": "documented",
+   "source": "Columbus Dispatch via Reuters Connect, cited in the author's Compute Atlas Plate 1.C-02",
+   "date": "2026",
+   "refs": [
+    "dispatch-land",
+    "ferrier-2026a"
+   ],
+   "approx": true
+  },
+  "land_2026_price": {
+   "var": "K",
+   "label": "Price of the 2026 Sidecat purchase",
+   "value": 167400000,
+   "unit": "USD",
+   "status": "documented",
+   "source": "Columbus Dispatch via Reuters Connect, cited in the author's Compute Atlas Plate 1.C-02",
+   "date": "2026",
+   "refs": [
+    "dispatch-land",
+    "ferrier-2026a"
+   ]
+  },
+  "opening_commit": {
+   "var": "K",
+   "label": "Investment committed at opening, 2020",
+   "value": "$1.5 billion",
+   "unit": null,
+   "status": "claimed",
+   "source": "Meta, at the opening of the first buildings. Seen in search excerpts; the record itself was not opened.",
+   "date": "2020-02",
+   "refs": [
+    "wosu-2020"
+   ]
+  },
+  "capex_epoch": {
+   "var": "K",
+   "label": "Capital cost of Prometheus in 2025 dollars, Epoch AI estimate (counts the colocation halls Epoch assigns to the site)",
+   "value": "$31.6 billion",
+   "unit": null,
+   "status": "documented",
+   "source": "Epoch AI, Frontier Data Centers, Meta Prometheus (estimate from satellite images and filings)",
+   "date": "2026-12-19",
+   "refs": [
+    "epoch"
+   ],
+   "approx": true
+  },
+  "williams_stake": {
+   "var": "K",
+   "label": "Committed capital for a minority stake in five Williams Ohio power projects (Socrates, Apollo, Aquila, Socrates the Younger, Neo)",
+   "value": "$5.34 billion",
+   "unit": null,
+   "status": "documented",
+   "source": "Williams Companies, Form 10-Q for the quarter ended September 30, 2026",
+   "date": "2026-07",
+   "refs": [
+    "williams-10q"
+   ]
+  },
+  "socrates_owner": {
+   "var": "K",
+   "label": "Owner of Socrates: Pantheon Power LLC, 51 percent Williams",
+   "value": "Pantheon Power LLC (51 percent Williams)",
+   "unit": null,
+   "status": "documented",
+   "source": "Williams Companies, Form 10-Q for the quarter ended September 30, 2026",
+   "date": "2026-09-30",
+   "refs": [
+    "williams-10q"
+   ]
+  },
+  "socrates_cost": {
+   "var": "K",
+   "label": "Cost of the two Socrates plants",
+   "value": "$1.6 billion",
+   "unit": null,
+   "status": "claimed",
+   "source": "Williams, as reported by DatacenterDynamics. Seen in search excerpts; the record itself was not opened.",
+   "date": "2025",
+   "refs": [
+    "dcd-williams"
+   ],
+   "approx": true
+  },
+  "meta_spend": {
+   "var": "K",
+   "label": "Meta's own spending on Prometheus",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Not disclosed by Meta",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "dist_columbus": {
+   "var": "L",
+   "label": "Straight-line distance, centroid of Meta's mapped sites to the Columbus city centroid",
+   "value": 13.9,
+   "unit": "mi",
+   "status": "documented",
+   "source": "Computed from OpenStreetMap and Census TIGER/Line 2025 by scripts/build-geo-new-albany.mjs",
+   "date": "2026-12-19",
+   "refs": [
+    "osm",
+    "census-tiger"
+   ],
+   "decimals": 1
+  },
+  "dist_plato": {
+   "var": "L",
+   "label": "Straight-line distance, Plato South to Plato North (EPA registry points)",
+   "value": 4.9,
+   "unit": "mi",
+   "status": "documented",
+   "source": "Computed from the EPA Facility Registry Service points by scripts/build-geo-new-albany.mjs",
+   "date": "2026-12-19",
+   "refs": [
+    "epa-frs"
+   ],
+   "decimals": 1
+  },
+  "jobs": {
+   "var": "L",
+   "label": "Construction and permanent jobs",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "No figure found, claimed or documented",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "school_parcels": {
+   "var": "R",
+   "label": "School district of each Sidecat parcel",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Not read for this profile",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "green_chapel": {
+   "var": "E",
+   "label": "PUCO Case 25-1096-EL-AEC, Ohio Power and Sidecat: temporary service from the Green Chapel substation, built for Intel",
+   "value": "December 17, 2025",
+   "unit": null,
+   "status": "documented",
+   "source": "PUCO order approving the arrangement. Seen in search excerpts; the record itself was not opened.",
+   "date": "2025-12-17",
+   "refs": [
+    "puco-gc"
+   ]
+  },
+  "green_chapel_first": {
+   "var": "E",
+   "label": "Green Chapel arrangement, load at first",
+   "value": 120,
+   "unit": "MW",
+   "status": "documented",
+   "source": "PUCO Case 25-1096-EL-AEC, as reported, and Epoch AI. Seen in search excerpts; the record itself was not opened.",
+   "date": "2025-12-17",
+   "refs": [
+    "puco-gc",
+    "epoch"
+   ]
+  },
+  "green_chapel_max": {
+   "var": "E",
+   "label": "Green Chapel arrangement, load at most",
+   "value": 250,
+   "unit": "MW",
+   "status": "documented",
+   "source": "PUCO Case 25-1096-EL-AEC, as reported, and Epoch AI. Seen in search excerpts; the record itself was not opened.",
+   "date": "2025-12-17",
+   "refs": [
+    "puco-gc",
+    "epoch"
+   ]
+  },
+  "green_chapel_end": {
+   "var": "E",
+   "label": "Green Chapel arrangement ends",
+   "value": "December 31, 2028",
+   "unit": null,
+   "status": "projected",
+   "source": "PUCO Case 25-1096-EL-AEC, as reported. Seen in search excerpts; the record itself was not opened.",
+   "date": "2025-12-17",
+   "refs": [
+    "puco-gc"
+   ]
+  },
+  "socrates_mw": {
+   "var": "E",
+   "label": "Socrates South and North, rating together",
+   "value": 556,
+   "unit": "MW",
+   "status": "documented",
+   "source": "Williams Companies, Form 10-Q for the quarter ended September 30, 2026",
+   "date": "2026-09-30",
+   "refs": [
+    "williams-10q"
+   ]
+  },
+  "socrates_south_mw": {
+   "var": "E",
+   "label": "Socrates South, OPSB Case 25-0185-EL-BLN, behind the meter, power to Sidecat",
+   "value": 200,
+   "unit": "MW",
+   "status": "documented",
+   "source": "Ohio Power Siting Board Case 25-0185-EL-BLN. Seen in search excerpts; the record itself was not opened.",
+   "date": "2025",
+   "refs": [
+    "opsb"
+   ]
+  },
+  "socrates_south_service": {
+   "var": "E",
+   "label": "Socrates South placed in service",
+   "value": "late July 2026",
+   "unit": null,
+   "status": "documented",
+   "source": "Williams Companies, Form 10-Q for the quarter ended September 30, 2026",
+   "date": "2026-07",
+   "refs": [
+    "williams-10q"
+   ]
+  },
+  "socrates_north_service": {
+   "var": "E",
+   "label": "Socrates North in service",
+   "value": "later in the fourth quarter of 2026",
+   "unit": null,
+   "status": "projected",
+   "source": "Williams Companies, Form 10-Q for the quarter ended September 30, 2026",
+   "date": "2026-09-30",
+   "refs": [
+    "williams-10q"
+   ]
+  },
+  "socrates_south_turbines": {
+   "var": "M",
+   "label": "Gas turbines at Socrates South, counted by exhaust stacks",
+   "value": 10,
+   "unit": "turbines",
+   "status": "documented",
+   "source": "Epoch AI, satellite image of March 12, 2026 (estimate)",
+   "date": "2026-03-12",
+   "refs": [
+    "epoch"
+   ],
+   "approx": true
+  },
+  "socrates_north_partial": {
+   "var": "E",
+   "label": "Socrates North running on December 1, 2026: three Solar Titan 130 and one Titan 250",
+   "value": 73,
+   "unit": "MW",
+   "status": "documented",
+   "source": "Epoch AI, citing RAAD thermal drone footage of December 1, 2026 (estimate of nameplate capacity)",
+   "date": "2026-12-01",
+   "refs": [
+    "epoch"
+   ],
+   "approx": true
+  },
+  "socrates_dates": {
+   "var": "E",
+   "label": "Which approval date belongs to which Socrates plant",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Sources disagree. One search excerpt has South approved June 9, 2025, while the author's Plate 2.C-02 has North approved in June 2025 and South on September 18, 2025",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "ppa_term": {
+   "var": "E",
+   "label": "Power purchase agreement for Socrates",
+   "value": "10 years, with a 5-year option",
+   "unit": null,
+   "status": "documented",
+   "source": "Williams Companies, Form 10-Q for the quarter ended September 30, 2026. The 10-Q does not name the customer; the OPSB filing for Socrates South names Sidecat",
+   "date": "2026-09-30",
+   "refs": [
+    "williams-10q",
+    "opsb"
+   ]
+  },
+  "sty_williams": {
+   "var": "E",
+   "label": "Socrates the Younger, Williams figure, in service second half of 2028",
+   "value": 340,
+   "unit": "MW",
+   "status": "projected",
+   "source": "Williams Companies, Form 10-Q for the quarter ended September 30, 2026",
+   "date": "2026-09-30",
+   "refs": [
+    "williams-10q"
+   ]
+  },
+  "sty_opsb": {
+   "var": "E",
+   "label": "Socrates the Younger, OPSB Case 26-0169-EL-BLN, approved June 26, 2026",
+   "value": "250 MW plus 116 MW of batteries",
+   "unit": null,
+   "status": "documented",
+   "source": "Ohio Power Siting Board Case 26-0169-EL-BLN. Seen in search excerpts; the record itself was not opened.",
+   "date": "2026-06-26",
+   "refs": [
+    "opsb"
+   ]
+  },
+  "neo_williams": {
+   "var": "E",
+   "label": "Neo, Jersey Township, Williams figure, 12.5-year term, second half of 2028",
+   "value": 682,
+   "unit": "MW",
+   "status": "projected",
+   "source": "Williams Companies, Form 10-Q for the quarter ended September 30, 2026",
+   "date": "2026-09-30",
+   "refs": [
+    "williams-10q"
+   ]
+  },
+  "neo_opsb": {
+   "var": "E",
+   "label": "Neo, OPSB Case 26-627-EL-BGN, filed",
+   "value": "500 MW simple-cycle plus 260 MW of batteries",
+   "unit": null,
+   "status": "projected",
+   "source": "Ohio Power Siting Board Case 26-627-EL-BGN, as announced. Seen in search excerpts; the record itself was not opened.",
+   "date": "2026",
+   "refs": [
+    "opsb",
+    "npm-neo"
+   ]
+  },
+  "size_conflict": {
+   "var": "E",
+   "label": "Why Williams and OPSB give different sizes for Socrates the Younger and Neo",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Not explained in either source. Perhaps gas alone against gas plus batteries; not confirmed",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "epoch_it_jul25": {
+   "var": "E",
+   "label": "IT load, Epoch AI estimate, July 2025",
+   "value": 176,
+   "unit": "MW",
+   "status": "documented",
+   "source": "Epoch AI, data center timeline (estimate from satellite images)",
+   "date": "2025-07",
+   "refs": [
+    "epoch"
+   ],
+   "approx": true
+  },
+  "epoch_it_jan26": {
+   "var": "E",
+   "label": "IT load, Epoch AI estimate, January 2026",
+   "value": 544,
+   "unit": "MW",
+   "status": "documented",
+   "source": "Epoch AI, data center timeline (estimate from satellite images)",
+   "date": "2026-01",
+   "refs": [
+    "epoch"
+   ],
+   "approx": true
+  },
+  "epoch_it_nov26": {
+   "var": "E",
+   "label": "IT load, Epoch AI estimate, November 30, 2026",
+   "value": 833,
+   "unit": "MW",
+   "status": "documented",
+   "source": "Epoch AI, data center timeline (estimate). Counts every building Epoch assigns to Prometheus, the colocation halls included",
+   "date": "2026-11-30",
+   "refs": [
+    "epoch"
+   ],
+   "approx": true
+  },
+  "epoch_fac_nov26": {
+   "var": "E",
+   "label": "Facility load, Epoch AI estimate, November 30, 2026",
+   "value": 1083,
+   "unit": "MW",
+   "status": "documented",
+   "source": "Epoch AI, data center timeline (estimate)",
+   "date": "2026-11-30",
+   "refs": [
+    "epoch"
+   ],
+   "approx": true
+  },
+  "epoch_it_sep27": {
+   "var": "E",
+   "label": "IT load, Epoch AI projection, September 2027",
+   "value": 1421,
+   "unit": "MW",
+   "status": "projected",
+   "source": "Epoch AI, data center timeline (projection)",
+   "date": "2027-09",
+   "refs": [
+    "epoch"
+   ],
+   "approx": true
+  },
+  "atlas_load": {
+   "var": "E",
+   "label": "Load shown on the author's Compute Atlas Plate 1.C-02, from Epoch AI",
+   "value": 676,
+   "unit": "MW",
+   "status": "documented",
+   "source": "Ferrier 2026a, citing Epoch AI. Not reconciled with Epoch's current 833 MW",
+   "date": "2026-12",
+   "refs": [
+    "ferrier-2026a"
+   ],
+   "approx": true
+  },
+  "meta_mw": {
+   "var": "E",
+   "label": "Megawatts stated by Meta for the site",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Meta has published no megawatt figure",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "grid_gas_split": {
+   "var": "E",
+   "label": "How the load splits between gas and grid",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Not disclosed",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "contracted_mw": {
+   "var": "E",
+   "label": "Capacity under contract in the PUCO data center tariff",
+   "value": null,
+   "unit": "MW",
+   "status": "unknown",
+   "source": "No electric service agreement found",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "backup_generators": {
+   "var": "C",
+   "label": "Backup generators: count and fuel",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "One secondary outlet says there is no diesel. Not verified",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "celtic_mw": {
+   "var": "E",
+   "label": "PJM AEP supplemental project AEP-2024-OH030: Celtic 345 kV station, load",
+   "value": 461,
+   "unit": "MW",
+   "status": "projected",
+   "source": "PJM Interconnection, AEP supplemental projects. Seen in search excerpts; the record itself was not opened.",
+   "date": "2024",
+   "refs": [
+    "pjm-aep"
+   ]
+  },
+  "delivery_429": {
+   "var": "E",
+   "label": "New AEP delivery point in New Albany, load",
+   "value": 429,
+   "unit": "MW",
+   "status": "projected",
+   "source": "PJM Interconnection, April 2026 AEP supplemental needs. Seen in search excerpts; the record itself was not opened.",
+   "date": "2026-04",
+   "refs": [
+    "pjm-aep"
+   ]
+  },
+  "delivery_244": {
+   "var": "E",
+   "label": "Second new AEP delivery point in New Albany, load",
+   "value": 244,
+   "unit": "MW",
+   "status": "projected",
+   "source": "PJM Interconnection, April 2026 AEP supplemental needs. Seen in search excerpts; the record itself was not opened.",
+   "date": "2026-04",
+   "refs": [
+    "pjm-aep"
+   ]
+  },
+  "delivery_date": {
+   "var": "E",
+   "label": "Delivery points required by",
+   "value": "June 1, 2030",
+   "unit": null,
+   "status": "projected",
+   "source": "PJM Interconnection, April 2026 AEP supplemental needs. Seen in search excerpts; the record itself was not opened.",
+   "date": "2026-04",
+   "refs": [
+    "pjm-aep"
+   ]
+  },
+  "vassell_gc": {
+   "var": "E",
+   "label": "Vassell to Green Chapel 345 kV line",
+   "value": "complete (2026)",
+   "unit": null,
+   "status": "documented",
+   "source": "AEP project pages, cited in the author's power bank",
+   "date": "2026",
+   "refs": [
+    "ferrier-2026c"
+   ]
+  },
+  "vassell_cost": {
+   "var": "Δ",
+   "label": "Vassell to Green Chapel and Vassell to Curleys, each, in PJM's 2023 plan",
+   "value": 75000000,
+   "unit": "USD",
+   "status": "documented",
+   "source": "PJM 2023 plan, cited in the author's Compute Atlas Plate 2.C-02",
+   "date": "2023",
+   "refs": [
+    "ferrier-2026b"
+   ],
+   "approx": true
+  },
+  "rtep_765": {
+   "var": "Δ",
+   "label": "PJM 765 kV links (2025 RTEP Window 1), approved February 12, 2026, in service by",
+   "value": "June 1, 2030",
+   "unit": null,
+   "status": "projected",
+   "source": "PJM TEAC recommendations of February 2026, cited in the author's power bank",
+   "date": "2026-02-12",
+   "refs": [
+    "ferrier-2026c"
+   ]
+  },
+  "edgeconnex_plants": {
+   "var": "E",
+   "label": "EdgeConneX PowerConneX plants",
+   "value": "I, 120 MW (approved July 2025); II, 216 MW (approved November 20, 2025); III, 430 to 450 MW (filed)",
+   "unit": null,
+   "status": "documented",
+   "source": "Ohio Power Siting Board dockets, cited in the author's Compute Atlas Plate 2.C-02. Seen in search excerpts; the record itself was not opened.",
+   "date": "2025-11-20",
+   "refs": [
+    "opsb",
+    "ferrier-2026b"
+   ]
+  },
+  "btm_gas": {
+   "var": "E",
+   "label": "Behind-the-meter gas generation for the site",
+   "value": "Socrates South and North, 556 MW together",
+   "unit": null,
+   "status": "documented",
+   "source": "Williams Companies, Form 10-Q, and OPSB Cases 25-0185-EL-BLN and 25-0188-EL-BGN",
+   "date": "2026-09-30",
+   "refs": [
+    "williams-10q",
+    "opsb"
+   ]
+  },
+  "pjm_fuel_mix": {
+   "var": "E",
+   "label": "Fuel mix of the grid share",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Not in the case file",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "cooling_claim": {
+   "var": "W",
+   "label": "Cooling, by Meta's account",
+   "value": "air-assisted liquid cooling in the tents and free-air halls, facility liquid cooling in the purpose-built AI hall",
+   "unit": null,
+   "status": "claimed",
+   "source": "Meta, Engineering at Meta blog, October 19, 2026. Seen in search excerpts; the record itself was not opened.",
+   "date": "2026-10-19",
+   "refs": [
+    "meta-blog"
+   ]
+  },
+  "zero_water": {
+   "var": "W",
+   "label": "Water use of the newest Ohio halls, by Meta's account",
+   "value": "closed-loop liquid cooling, \"zero water for the majority of the year\"",
+   "unit": null,
+   "status": "claimed",
+   "source": "Meta, Engineering at Meta blog, October 19, 2026. Seen in search excerpts; the record itself was not opened.",
+   "date": "2026-10-19",
+   "refs": [
+    "meta-blog"
+   ]
+  },
+  "cooling_by_building": {
+   "var": "W",
+   "label": "Cooling type of each building",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Epoch AI lists cooling as unknown and has no chiller or cooling tower rows for the site",
+   "date": "2026-12-19",
+   "refs": [
+    "epoch"
+   ]
+  },
+  "water_supplier": {
+   "var": "W",
+   "label": "Water supplier",
+   "value": "Columbus Water & Power, under New Albany's 2015 service plan",
+   "unit": null,
+   "status": "documented",
+   "source": "Columbus Dispatch, July 13, 2026, cited in the author's Compute Atlas Plate 2.C-02",
+   "date": "2026-07-13",
+   "refs": [
+    "dispatch-water",
+    "ferrier-2026b"
+   ]
+  },
+  "park_water_cap": {
+   "var": "W",
+   "label": "Water allowed to the business park under the 2015 plan",
+   "value": 16,
+   "unit": "MGD",
+   "status": "documented",
+   "source": "Cited in the author's Compute Atlas Plate 2.C-02",
+   "date": "2015",
+   "refs": [
+    "ferrier-2026b"
+   ]
+  },
+  "park_water_use": {
+   "var": "W",
+   "label": "Water used by the business park",
+   "value": 9,
+   "unit": "MGD",
+   "status": "documented",
+   "source": "Cited in the author's Compute Atlas Plate 2.C-02",
+   "date": "2026",
+   "refs": [
+    "ferrier-2026b"
+   ],
+   "approx": true
+  },
+  "dc_water_year": {
+   "var": "W",
+   "label": "Water counted for data centers by Columbus, May 2025 to May 2026",
+   "value": 1.26,
+   "unit": "billion gallons",
+   "status": "documented",
+   "source": "Columbus Dispatch, July 13, 2026, cited in the author's Compute Atlas Plate 2.C-02. The city cannot always tell which meters serve data centers",
+   "date": "2026-07-13",
+   "refs": [
+    "dispatch-water",
+    "ferrier-2026b"
+   ],
+   "approx": true
+  },
+  "dc_water_share": {
+   "var": "W",
+   "label": "Share of the Columbus system",
+   "value": 3,
+   "unit": "%",
+   "status": "documented",
+   "source": "Columbus Dispatch, July 13, 2026, cited in the author's Compute Atlas Plate 2.C-02",
+   "date": "2026-07-13",
+   "refs": [
+    "dispatch-water",
+    "ferrier-2026b"
+   ],
+   "approx": true
+  },
+  "meta_water": {
+   "var": "W",
+   "label": "Meta's yearly water use at New Albany",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Not disclosed",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "basin": {
+   "var": "W",
+   "label": "Receiving basin for wastewater",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Not confirmed. The site drains to Blacklick Creek, then Big Walnut Creek and the Scioto River (TIGER water lines); where wastewater goes is not in the case file",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "tents_south": {
+   "var": "M",
+   "label": "Meta tents in the south, Buildings 7 to 12 (Epoch numbering)",
+   "value": 6,
+   "unit": "tents",
+   "status": "documented",
+   "source": "Epoch AI, satellite images through November 30, 2026 (estimate). Positions are not mapped",
+   "date": "2026-11-30",
+   "refs": [
+    "epoch"
+   ],
+   "approx": true
+  },
+  "tents_north": {
+   "var": "M",
+   "label": "Meta tents in the north, Buildings 16 to 27 (Epoch numbering)",
+   "value": 12,
+   "unit": "tents",
+   "status": "documented",
+   "source": "Epoch AI, satellite images through November 30, 2026 (estimate). Positions are not mapped",
+   "date": "2026-11-30",
+   "refs": [
+    "epoch"
+   ],
+   "approx": true
+  },
+  "tents_claim": {
+   "var": "M",
+   "label": "Meta's name for the tents",
+   "value": "\"rapid deployment structures\"",
+   "unit": null,
+   "status": "claimed",
+   "source": "Meta, Engineering at Meta blog. Seen in search excerpts; the record itself was not opened.",
+   "date": "2026-10-19",
+   "refs": [
+    "meta-blog"
+   ]
+  },
+  "racks_claim": {
+   "var": "M",
+   "label": "Racks, by Meta's account",
+   "value": "GB200 and GB300 racks at about 135 kW each",
+   "unit": null,
+   "status": "claimed",
+   "source": "Meta, Engineering at Meta blog. Seen in search excerpts; the record itself was not opened.",
+   "date": "2026-10-19",
+   "refs": [
+    "meta-blog"
+   ]
+  },
+  "chips_epoch": {
+   "var": "M",
+   "label": "Chip types, Epoch AI",
+   "value": "B200 and B300 now, R200 later",
+   "unit": null,
+   "status": "documented",
+   "source": "Epoch AI, Frontier Data Centers (estimate)",
+   "date": "2026-12-19",
+   "refs": [
+    "epoch"
+   ]
+  },
+  "h100e": {
+   "var": "D",
+   "label": "Compute in H100 equivalents, Epoch AI estimate",
+   "value": 962000,
+   "unit": "H100 equivalents",
+   "status": "documented",
+   "source": "Epoch AI, Frontier Data Centers (estimate)",
+   "date": "2026-12-19",
+   "refs": [
+    "epoch"
+   ],
+   "approx": true
+  },
+  "chip_origin": {
+   "var": "M",
+   "label": "Chip and server origin",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Not disclosed",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "turbine_origin": {
+   "var": "M",
+   "label": "Turbine and engine origin",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Not disclosed",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "sty_equipment": {
+   "var": "M",
+   "label": "Socrates the Younger equipment in draft air permit P0139969",
+   "value": "three Solar Titan 250, nine Titan 130, three Siemens SGT-400 and fifteen Caterpillar 3520 engines",
+   "unit": null,
+   "status": "documented",
+   "source": "Ohio EPA draft permit P0139969, as cited by an advocacy site. Seen in search excerpts; the record itself was not opened.",
+   "date": "2026",
+   "refs": [
+    "ohio-epa"
+   ]
+  },
+  "pipeline": {
+   "var": "E",
+   "label": "Gas supply: Williams Aristotle pipeline, booster stations on Fancher Rd (Franklin County) and Blacklick Eastern Rd (Fairfield County)",
+   "value": "Williams Aristotle pipeline",
+   "unit": null,
+   "status": "documented",
+   "source": "EPA Facility Registry Service records for Will-Power Pipeline OH",
+   "date": "2026-12-19",
+   "refs": [
+    "epa-frs"
+   ]
+  },
+  "gas_route": {
+   "var": "E",
+   "label": "Gas supply route past the booster stations",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Not mapped",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "footprints": {
+   "var": "M",
+   "label": "Building footprints",
+   "value": "as mapped in OpenStreetMap",
+   "unit": null,
+   "status": "documented",
+   "source": "OpenStreetMap contributors, footprints named NAO 1 to 6 and LCO 1 and 2, operator Meta",
+   "date": "2026-12-19",
+   "refs": [
+    "osm"
+   ]
+  },
+  "plato_south_addr": {
+   "var": "L",
+   "label": "EPA registry: Will-Power OH LLC, \"Plato South\"",
+   "value": "14248 Morse Rd SW",
+   "unit": null,
+   "status": "documented",
+   "source": "EPA Facility Registry Service",
+   "date": "2026-12-19",
+   "refs": [
+    "epa-frs"
+   ]
+  },
+  "plato_north_addr": {
+   "var": "L",
+   "label": "EPA registry: Will-Power OH LLC, \"Plato North\"",
+   "value": "13385 Green Chapel Rd NW",
+   "unit": null,
+   "status": "documented",
+   "source": "EPA Facility Registry Service",
+   "date": "2026-12-19",
+   "refs": [
+    "epa-frs"
+   ]
+  },
+  "plato_identity": {
+   "var": "L",
+   "label": "Whether \"Plato\" in Ohio EPA records is \"Socrates\" in OPSB records",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "The addresses match the OPSB sites. That they are the same plants is not confirmed",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "socrates_south_acres": {
+   "var": "L",
+   "label": "Socrates South site, beside a Sidecat data center on a 740-acre campus",
+   "value": 20,
+   "unit": "ac",
+   "status": "documented",
+   "source": "Ohio Power Siting Board Case 25-0185-EL-BLN. Seen in search excerpts; the record itself was not opened.",
+   "date": "2025",
+   "refs": [
+    "opsb"
+   ],
+   "approx": true
+  },
+  "exhaust_seen": {
+   "var": "H",
+   "label": "Turbine exhaust at both Socrates plants",
+   "value": "visible in thermal drone footage",
+   "unit": null,
+   "status": "documented",
+   "source": "Epoch AI, citing RAAD drone footage",
+   "date": "2026-12-01",
+   "refs": [
+    "epoch"
+   ]
+  },
+  "rack_heat_claim": {
+   "var": "H",
+   "label": "Rack density and heat rejection, by Meta's account",
+   "value": "135 to above 170 kW per rack, cooled by liquid with dry heat rejection",
+   "unit": null,
+   "status": "claimed",
+   "source": "Meta, Engineering at Meta blog. Seen in search excerpts; the record itself was not opened.",
+   "date": "2026-10-19",
+   "refs": [
+    "meta-blog"
+   ]
+  },
+  "heat_load": {
+   "var": "H",
+   "label": "Design heat load",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Not disclosed",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "dry_coolers": {
+   "var": "H",
+   "label": "Dry cooler count",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Not disclosed",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "noise": {
+   "var": "H",
+   "label": "Noise at the fence line",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Not in the case file",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "air_permits": {
+   "var": "C",
+   "label": "Ohio EPA air permits",
+   "value": "P0140901 (\"Plato South\"); P0140568 and P0137960 (\"Plato North\"); draft P0139969 (Socrates the Younger)",
+   "unit": null,
+   "status": "documented",
+   "source": "Ohio EPA permits. Seen in search excerpts; the record itself was not opened.",
+   "date": "2026",
+   "refs": [
+    "ohio-epa"
+   ]
+  },
+  "ozone": {
+   "var": "C",
+   "label": "Columbus area ozone status",
+   "value": "marginal maintenance",
+   "unit": null,
+   "status": "documented",
+   "source": "US EPA Green Book, March 31, 2026. Seen in search excerpts; the record itself was not opened.",
+   "date": "2026-03-31",
+   "refs": [
+    "epa-greenbook"
+   ]
+  },
+  "plant_type": {
+   "var": "C",
+   "label": "Plant type",
+   "value": "simple-cycle gas turbines and reciprocating engines, behind the meter",
+   "unit": null,
+   "status": "documented",
+   "source": "OPSB filings and Ohio EPA permits. Seen in search excerpts; the record itself was not opened.",
+   "date": "2026",
+   "refs": [
+    "opsb",
+    "ohio-epa"
+   ]
+  },
+  "emissions": {
+   "var": "C",
+   "label": "Permitted and actual tons of NOx, CO, VOC, PM2.5 and CO2e for each permit",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Permits not opened for this profile",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "carbon": {
+   "var": "C",
+   "label": "Carbon of the gas plants and of the grid share",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "No GHGRP report yet (none expected before the 2026 reporting year) and grid carbon not in the case file",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "gc_cost_claim": {
+   "var": "Δ",
+   "label": "Who pays for the Green Chapel substation, by AEP's account",
+   "value": "Meta's charges cover its full cost over three years",
+   "unit": null,
+   "status": "claimed",
+   "source": "AEP Ohio, in PUCO Case 25-1096-EL-AEC as reported. Seen in search excerpts; the record itself was not opened.",
+   "date": "2025-12-17",
+   "refs": [
+    "puco-gc"
+   ]
+  },
+  "cost_allocation": {
+   "var": "Δ",
+   "label": "How the cost of the 345 kV lines and stations is split",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "No allocation filing found",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "capacity_effects": {
+   "var": "Δ",
+   "label": "Capacity price effects on AEP Ohio bills traceable to this load",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Not in the case file",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "puco_min_demand": {
+   "var": "Δ",
+   "label": "PUCO data-center tariff: minimum demand charge",
+   "value": 85,
+   "unit": "%",
+   "status": "documented",
+   "source": "PUCO Case No. 24-508-EL-ATA and July 2025 order",
+   "date": "2025-07",
+   "refs": [
+    "puco"
+   ]
+  },
+  "puco_terms": {
+   "var": "Δ",
+   "label": "Tariff terms",
+   "value": "12-year terms, 3-year exit fee",
+   "unit": null,
+   "status": "documented",
+   "source": "PUCO Case No. 24-508-EL-ATA and July 2025 order (as summarized in the STF infographic ledger)",
+   "date": "2025-07",
+   "refs": [
+    "puco"
+   ]
+  },
+  "court_appeal": {
+   "var": "P",
+   "label": "Manufacturers' appeal of the data center tariff, Ohio Supreme Court Case 2025-1458",
+   "value": "pending",
+   "unit": null,
+   "status": "documented",
+   "source": "Cited in the author's Compute Atlas Plate 2.C-02",
+   "date": "2026-12",
+   "refs": [
+    "ferrier-2026b"
+   ]
+  },
+  "tenant": {
+   "var": "D",
+   "label": "Users of Meta's own buildings",
+   "value": "Meta",
+   "unit": null,
+   "status": "documented",
+   "source": "EPA Facility Registry Service (operator Sidecat LLC, Meta's affiliate) and Epoch AI",
+   "date": "2026-12-19",
+   "refs": [
+    "epa-frs",
+    "epoch"
+   ]
+  },
+  "training_claim": {
+   "var": "D",
+   "label": "Buildings 28 to 30 (Epoch numbering), by Meta's account",
+   "value": "reworked for frontier model training",
+   "unit": null,
+   "status": "claimed",
+   "source": "Meta, Engineering at Meta blog. Seen in search excerpts; the record itself was not opened.",
+   "date": "2026-10-19",
+   "refs": [
+    "meta-blog"
+   ]
+  },
+  "colo_tenants": {
+   "var": "D",
+   "label": "Tenants of the QTS and Vantage halls Epoch counts in Prometheus",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Epoch counts them as Meta. The public record names no tenant",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "edgeconnex_tenant": {
+   "var": "D",
+   "label": "EdgeConneX New Albany tenant, as reported through its bank loans",
+   "value": "Meta",
+   "unit": null,
+   "status": "documented",
+   "source": "Bloomberg, via The Star, April 10, 2026, cited in the author's Compute Atlas Plate 1.C-02",
+   "date": "2026-04-10",
+   "refs": [
+    "bloomberg-star",
+    "ferrier-2026a"
+   ]
+  },
+  "workloads": {
+   "var": "D",
+   "label": "Workloads and models trained",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Not disclosed",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "abatement": {
+   "var": "R",
+   "label": "New Albany property tax abatement for Meta",
+   "value": "15-year, 100 percent",
+   "unit": null,
+   "status": "documented",
+   "source": "Governing 2024 and Bloomberg Tax 2026, cited in the author's Compute Atlas Plate 1.C-02",
+   "date": "2017",
+   "refs": [
+    "governing",
+    "ferrier-2026a"
+   ]
+  },
+  "state_exemption": {
+   "var": "R",
+   "label": "State data center sales tax exemption to Sidecat",
+   "value": "granted 2017",
+   "unit": null,
+   "status": "documented",
+   "source": "Cited in the author's Compute Atlas Plate 1.C-02",
+   "date": "2017",
+   "refs": [
+    "ferrier-2026a"
+   ]
+  },
+  "licking_heights": {
+   "var": "R",
+   "label": "Annual payment to Licking Heights Local School District, from 2019",
+   "value": 500000,
+   "unit": "USD",
+   "status": "documented",
+   "source": "Construction Equipment Guide, 2017, citing NBC4. Not confirmed against the agreement. Seen in search excerpts; the record itself was not opened.",
+   "date": "2017",
+   "refs": [
+    "ceg-2017"
+   ]
+  },
+  "city_dc_revenue": {
+   "var": "R",
+   "label": "Data center charges to the City of New Albany, tax year 2024",
+   "value": 10000000,
+   "unit": "USD",
+   "status": "documented",
+   "source": "Axios, October 31, 2026, matching the city's finance page (community development charge revenue)",
+   "date": "2026-10-31",
+   "refs": [
+    "axios-2026"
+   ],
+   "approx": true
+  },
+  "city_dc_share": {
+   "var": "R",
+   "label": "Share of the city's 2024 general fund revenue",
+   "value": "nearly one-fifth",
+   "unit": null,
+   "status": "documented",
+   "source": "Axios, October 31, 2026",
+   "date": "2026-10-31",
+   "refs": [
+    "axios-2026"
+   ]
+  },
+  "revenue_formula": {
+   "var": "R",
+   "label": "City minimum revenue formula",
+   "value": "met through income tax, TIF, fees or PILOT, with school compensation agreements pre-approved",
+   "unit": null,
+   "status": "documented",
+   "source": "City of New Albany data center site, as seen in search excerpts (the site was not reachable)",
+   "date": "2026-12-19",
+   "refs": [
+    "na-city"
+   ]
+  },
+  "williams_revenue": {
+   "var": "R",
+   "label": "Rise in Williams power revenue in the quarter",
+   "value": 53000000,
+   "unit": "USD",
+   "status": "documented",
+   "source": "Williams Companies, Form 10-Q for the quarter ended September 30, 2026. The PPA is mainly fixed-price and booked as an operating lease",
+   "date": "2026-09-30",
+   "refs": [
+    "williams-10q"
+   ]
+  },
+  "mbj_microsoft": {
+   "var": "R",
+   "label": "MBJ Holdings land sale to Microsoft",
+   "value": 56900000,
+   "unit": "USD",
+   "status": "documented",
+   "source": "American Prospect, October 26, 2026. Seen in search excerpts; the record itself was not opened.",
+   "date": "2026-10-26",
+   "refs": [
+    "prospect"
+   ]
+  },
+  "mbj_amazon": {
+   "var": "R",
+   "label": "MBJ Holdings land sale to Amazon",
+   "value": 116600000,
+   "unit": "USD",
+   "status": "documented",
+   "source": "American Prospect, October 26, 2026. Seen in search excerpts; the record itself was not opened.",
+   "date": "2026-10-26",
+   "refs": [
+    "prospect"
+   ]
+  },
+  "founder_sales": {
+   "var": "R",
+   "label": "The New Albany Company founder's land sales since 2019",
+   "value": "more than $450 million",
+   "unit": null,
+   "status": "documented",
+   "source": "Forbes and American Prospect. Seen in search excerpts; the record itself was not opened.",
+   "date": "2026-10-26",
+   "refs": [
+    "prospect",
+    "forbes"
+   ]
+  },
+  "abatement_terms": {
+   "var": "R",
+   "label": "Text and payments of Meta's abatement and compensation agreements",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Not read for this profile",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "land_markup": {
+   "var": "R",
+   "label": "Markup on Meta's land",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Needs the deeds",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "dcste_pause": {
+   "var": "R",
+   "label": "Governor's pause on new data-center sales-tax exemption grants",
+   "value": "May 27, 2026",
+   "unit": null,
+   "status": "documented",
+   "source": "Governor DeWine release, May 27, 2026",
+   "date": "2026-05-27",
+   "refs": [
+    "governor"
+   ]
+  },
+  "hb646": {
+   "var": "R",
+   "label": "HB 646 (pending): new exemptions cut from 100% to 50%",
+   "value": "100% to 50%",
+   "unit": null,
+   "status": "projected",
+   "source": "The VW Independent, Dec 12, 2026",
+   "date": "2026-12-12",
+   "refs": [
+    "vwi-1212"
+   ]
+  },
+  "hb15": {
+   "var": "E",
+   "label": "Ohio HB 15 (2025)",
+   "value": "eased behind-the-meter generation",
+   "unit": null,
+   "status": "documented",
+   "source": "Ohio House Bill 15 of the 136th General Assembly, as summarized in the author's power bank",
+   "date": "2025",
+   "refs": [
+    "ferrier-2026c"
+   ]
+  },
+  "opsb_cases": {
+   "var": "P",
+   "label": "OPSB cases for the Meta site plants",
+   "value": "25-0185 and 25-0188 (Socrates), 26-0169 (Socrates the Younger), 26-627 (Neo)",
+   "unit": null,
+   "status": "documented",
+   "source": "Ohio Power Siting Board dockets. Seen in search excerpts; the record itself was not opened.",
+   "date": "2026",
+   "refs": [
+    "opsb"
+   ]
+  },
+  "federal_rules": {
+   "var": "P",
+   "label": "Federal layer: FERC and PJM large-load and capacity rules, chip trade policy",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Not yet in the case file",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "names": {
+   "var": "S",
+   "label": "Names",
+   "value": "Prometheus (the cluster); Socrates, Socrates the Younger and Neo (the plants, OPSB and Williams); Plato (Ohio EPA)",
+   "unit": null,
+   "status": "documented",
+   "source": "Williams Companies 10-Q; OPSB dockets; EPA Facility Registry Service",
+   "date": "2026-12-19",
+   "refs": [
+    "williams-10q",
+    "opsb",
+    "epa-frs"
+   ]
+  },
+  "design_review": {
+   "var": "S",
+   "label": "Whether the tents went through New Albany's architectural review",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Not checked",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "look_complaints": {
+   "var": "S",
+   "label": "Resident complaints about the look of the tents or turbines",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "None found",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "hearing_for": {
+   "var": "P",
+   "label": "Speakers in support at the OPSB local hearing on a fourth gas plant for the Meta site (industry and unions)",
+   "value": 5,
+   "unit": "speakers",
+   "status": "documented",
+   "source": "Spectrum News 1, October 7, 2026. The article names a fourth gas plant for the Meta site; the case profile takes it to be Neo. Seen in search excerpts; the record itself was not opened.",
+   "date": "2026-10-06",
+   "refs": [
+    "spectrum-2026"
+   ]
+  },
+  "hearing_against": {
+   "var": "P",
+   "label": "Speakers opposed at the same hearing",
+   "value": 20,
+   "unit": "speakers",
+   "status": "documented",
+   "source": "Spectrum News 1, October 7, 2026. Seen in search excerpts; the record itself was not opened.",
+   "date": "2026-10-06",
+   "refs": [
+    "spectrum-2026"
+   ]
+  },
+  "house_hearing": {
+   "var": "P",
+   "label": "Ohio House Select Committee on Data Centers, public comment hearing",
+   "value": "June 1, 2026",
+   "unit": null,
+   "status": "documented",
+   "source": "Search excerpt; the committee record was not opened",
+   "date": "2026-06-01",
+   "refs": [
+    "ohio-house"
+   ]
+  },
+  "ban_sunbury": {
+   "var": "P",
+   "label": "Sunbury vote to ban data centers of 25 MW or more (unofficial)",
+   "value": 79,
+   "unit": "%",
+   "status": "documented",
+   "source": "Cited in the author's Compute Atlas Plate 1.C-02",
+   "date": "2026-11-03",
+   "refs": [
+    "ferrier-2026a"
+   ]
+  },
+  "ban_pataskala": {
+   "var": "P",
+   "label": "Pataskala vote to ban data centers of 25 MW or more (unofficial)",
+   "value": 74,
+   "unit": "%",
+   "status": "documented",
+   "source": "Cited in the author's Compute Atlas Plate 1.C-02",
+   "date": "2026-11-03",
+   "refs": [
+    "ferrier-2026a"
+   ]
+  },
+  "ban_granville": {
+   "var": "P",
+   "label": "Granville vote to ban data centers of 25 MW or more (unofficial)",
+   "value": 82,
+   "unit": "%",
+   "status": "documented",
+   "source": "Cited in the author's Compute Atlas Plate 1.C-02",
+   "date": "2026-11-03",
+   "refs": [
+    "ferrier-2026a"
+   ]
+  },
+  "opsb_interventions": {
+   "var": "P",
+   "label": "Interventions in the OPSB dockets for Socrates, Socrates the Younger and Neo",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Dockets not opened",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "local_opposition": {
+   "var": "P",
+   "label": "Organized opposition inside New Albany",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "None found in the case profile research",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "council_votes": {
+   "var": "P",
+   "label": "Council votes on Meta's agreements",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Not read for this profile",
+   "date": "2026-12-19",
+   "refs": []
+  },
+  "relief_plate1": {
+   "var": "n",
+   "label": "Relief across Plate 1 (250 m cells)",
+   "value": 128,
+   "unit": "m",
+   "status": "documented",
+   "source": "Computed from the USGS 3DEP 1 arc-second DEM by scripts/build-geo-new-albany.mjs, from 252.5 to 380.5 m above sea level",
+   "date": "2026",
+   "refs": [
+    "usgs-3dep"
+   ]
+  },
+  "relief_plate2": {
+   "var": "n",
+   "label": "Relief across Plate 2 (1 km cells)",
+   "value": 275.7,
+   "unit": "m",
+   "status": "documented",
+   "source": "Computed from the USGS 3DEP 1 arc-second DEM by scripts/build-geo-new-albany.mjs, from 171.1 to 446.8 m above sea level",
+   "date": "2026",
+   "refs": [
+    "usgs-3dep"
+   ],
+   "decimals": 1
+  }
+ },
+ "references": {
+  "axios-2026": {
+   "cite": "Axios 2026",
+   "sort": "axios 2026",
+   "text": "Axios. 2026. “The Tricky Economics of Welcoming Data Centers.” October 31, 2026. https://www.axios.com/2026/10/31/data-centers-economy-ohio."
+  },
+  "bloomberg-star": {
+   "cite": "Bloomberg 2026",
+   "sort": "bloomberg 2026",
+   "text": "Bloomberg. 2026. Report on EdgeConneX bank loans for New Albany, republished in <i>The Star</i>, April 10, 2026. Cited from Ferrier 2026a."
+  },
+  "ceg-2017": {
+   "cite": "Construction Equipment Guide 2017",
+   "sort": "construction equipment guide 2017",
+   "text": "Construction Equipment Guide. 2017. “Local Community to Benefit From Facebook’s $750M Data Center.” Citing NBC4. Seen in search excerpts. https://www.constructionequipmentguide.com."
+  },
+  "dcd-2017": {
+   "cite": "DatacenterDynamics 2017",
+   "sort": "datacenterdynamics 2017",
+   "text": "DatacenterDynamics. 2017. “Facebook Behind $750 Million New Albany, Ohio Data Center.” August 2017. Seen in search excerpts. https://www.datacenterdynamics.com."
+  },
+  "dcd-williams": {
+   "cite": "DatacenterDynamics 2025",
+   "sort": "datacenterdynamics 2025",
+   "text": "DatacenterDynamics. 2025. Reporting on Williams’s Socrates power project for Meta in New Albany, Ohio. Seen in search excerpts. https://www.datacenterdynamics.com."
+  },
+  "dispatch-land": {
+   "cite": "<i>Columbus Dispatch</i> 2026a",
+   "sort": "columbus dispatch 2026a",
+   "text": "<i>Columbus Dispatch</i>. 2026a. “Meta Spends $167 Million Buying 429 Acres in New Albany, Jersey Township.” Via Reuters Connect. Cited from Ferrier 2026a."
+  },
+  "dispatch-water": {
+   "cite": "<i>Columbus Dispatch</i> 2026b",
+   "sort": "columbus dispatch 2026b",
+   "text": "<i>Columbus Dispatch</i>. 2026b. Columbus Water &amp; Power data center consumption records. July 13, 2026. Cited from Ferrier 2026b."
+  },
+  "epa-frs": {
+   "cite": "US EPA 2026a",
+   "sort": "us environmental protection agency 2026a",
+   "text": "US Environmental Protection Agency. 2026a. Facility Registry Service records for Sidecat LLC, Will-Power OH LLC (Plato South and Plato North) and Will-Power Pipeline OH. Accessed December 19, 2026. https://frs-public.epa.gov."
+  },
+  "epa-greenbook": {
+   "cite": "US EPA 2026b",
+   "sort": "us environmental protection agency 2026b",
+   "text": "US Environmental Protection Agency. 2026b. <i>Green Book</i>, Columbus ozone area status. March 31, 2026. Seen in search excerpts."
+  },
+  "epoch": {
+   "cite": "Epoch AI 2026",
+   "sort": "epoch ai 2026",
+   "text": "Epoch AI. 2026. “Frontier Data Centers: Meta Prometheus.” Data files dc.csv and data_center_timelines.csv. Accessed December 19, 2026. https://epoch.ai."
+  },
+  "ferrier-2026a": {
+   "cite": "Ferrier 2026a",
+   "sort": "ferrier spencer 2026a",
+   "text": "Ferrier, Spencer. 2026a. Compute Atlas, Plate 1.C-02, “Compute as Real Estate: Land, Capital, and Incentive in the Central Ohio Cluster.” December 2026."
+  },
+  "ferrier-2026b": {
+   "cite": "Ferrier 2026b",
+   "sort": "ferrier spencer 2026b",
+   "text": "Ferrier, Spencer. 2026b. Compute Atlas, Plate 2.C-02, “The Energy Geography of Compute: Power, Water, and Cost Allocation in Central Ohio.” December 2026."
+  },
+  "ferrier-2026c": {
+   "cite": "Ferrier 2026c",
+   "sort": "ferrier spencer 2026c",
+   "text": "Ferrier, Spencer. 2026c. C1 compute bank v3 (November 15, 2026) and P1 power bank v3.2 (November 14, 2026). Unpublished data."
+  },
+  "ferrier-2026d": {
+   "cite": "Ferrier 2026d",
+   "sort": "ferrier spencer 2026d",
+   "text": "Ferrier, Spencer. 2026d. “STF Case Profile: Meta Prometheus, New Albany, Ohio.” Draft v0.1, December 19, 2026. Unpublished manuscript."
+  },
+  "forbes": {
+   "cite": "<i>Forbes</i> 2026",
+   "sort": "forbes 2026",
+   "text": "<i>Forbes</i>. 2026. Reporting on the New Albany Company founder’s land sales. Seen in search excerpts."
+  },
+  "governing": {
+   "cite": "<i>Governing</i> 2024",
+   "sort": "governing 2024",
+   "text": "<i>Governing</i>. 2024. “Ohio Throws Hundreds of Millions to Tech Giants’ Data Centers.” Cited from Ferrier 2026a."
+  },
+  "governor": {
+   "cite": "Office of the Governor of Ohio 2026",
+   "sort": "office of the governor of ohio 2026",
+   "text": "Office of the Governor of Ohio. 2026. Press release on pausing new grants of the data center sales tax exemption. May 27, 2026."
+  },
+  "meta-blog": {
+   "cite": "Meta 2026",
+   "sort": "meta 2026",
+   "text": "Meta. 2026. “Inside Prometheus.” Engineering at Meta blog, October 19, 2026. Seen in search excerpts. https://engineering.fb.com."
+  },
+  "na-city": {
+   "cite": "City of New Albany n.d.",
+   "sort": "city of new albany nd",
+   "text": "City of New Albany. n.d. Data centers and city finances. Seen in search excerpts. https://datacenters.newalbanyohio.org."
+  },
+  "npm-neo": {
+   "cite": "New Project Media 2026",
+   "sort": "new project media 2026",
+   "text": "New Project Media. 2026. “Origination: Williams to Apply for 500 MW Gas, 260 MW BESS Project in Ohio.” Seen in search excerpts. https://newprojectmedia.com."
+  },
+  "ohio-epa": {
+   "cite": "Ohio EPA 2026",
+   "sort": "ohio environmental protection agency 2026",
+   "text": "Ohio Environmental Protection Agency. 2025–2026. Air permits P0140901, P0140568, P0137960 and draft P0139969. Seen in search excerpts."
+  },
+  "ohio-house": {
+   "cite": "Ohio House of Representatives 2026",
+   "sort": "ohio house of representatives 2026",
+   "text": "Ohio House of Representatives. 2026. Select Committee on Data Centers, public comment hearing, June 1, 2026. Seen in search excerpts."
+  },
+  "opsb": {
+   "cite": "OPSB 2025–2026",
+   "sort": "opsb 2025",
+   "text": "OPSB (Ohio Power Siting Board). 2025–2026. Cases 25-0185-EL-BLN, 25-0188-EL-BGN, 26-0169-EL-BLN and 26-627-EL-BGN. Seen in search excerpts and Ferrier 2026b."
+  },
+  "pjm-aep": {
+   "cite": "PJM Interconnection 2024–2026",
+   "sort": "pjm interconnection 2024",
+   "text": "PJM Interconnection. 2024–2026. AEP supplemental projects, including AEP-2024-OH030 and the April 2026 New Albany delivery points. Seen in search excerpts. https://www.pjm.com."
+  },
+  "prospect": {
+   "cite": "<i>American Prospect</i> 2026",
+   "sort": "american prospect 2026",
+   "text": "<i>American Prospect</i>. 2026. Reporting on Meta’s New Albany land and incentives. October 26, 2026. Seen in search excerpts and through DatacenterDynamics."
+  },
+  "puco": {
+   "cite": "PUCO 2025a",
+   "sort": "puco 2025a",
+   "text": "PUCO (Public Utilities Commission of Ohio). 2025a. Order in Case No. 24-508-EL-ATA, data center tariff of Ohio Power Company (AEP Ohio). July 2025."
+  },
+  "puco-gc": {
+   "cite": "PUCO 2025b",
+   "sort": "puco 2025b",
+   "text": "PUCO (Public Utilities Commission of Ohio). 2025b. Case No. 25-1096-EL-AEC, Ohio Power Company and Sidecat LLC. Approved December 17, 2025. Seen in search excerpts."
+  },
+  "spectrum-2026": {
+   "cite": "Spectrum News 1 2026",
+   "sort": "spectrum news 1 2026",
+   "text": "Spectrum News 1. 2026. “Ohio Board Hears Concerns over Proposed New Albany Data Center Power Plant.” October 7, 2026. Seen in search excerpts. https://spectrumnews1.com."
+  },
+  "vwi-1212": {
+   "cite": "<i>VW Independent</i> 2026",
+   "sort": "vw independent 2026",
+   "text": "<i>The VW Independent</i>. 2026. Report on HB 646. December 12, 2026. https://thevwindependent.com."
+  },
+  "williams-10q": {
+   "cite": "Williams Companies 2026",
+   "sort": "williams companies 2026",
+   "text": "Williams Companies. 2026. Form 10-Q for the quarter ended September 30, 2026. US Securities and Exchange Commission. https://www.sec.gov."
+  },
+  "wosu-2020": {
+   "cite": "WOSU 2020",
+   "sort": "wosu 2020",
+   "text": "WOSU Public Media. 2020. “Facebook Announces More Buildings for New Albany Campus.” February 7, 2020. Seen in search excerpts. https://www.wosu.org."
+  },
+  "census-tiger": {
+   "cite": "U.S. Census Bureau 2025",
+   "sort": "us census bureau 2025",
+   "text": "U.S. Census Bureau. 2025. <i>TIGER/Line Shapefiles, 2025</i>. Places, county subdivisions, school districts, primary roads for Ohio; roads and water for Licking, Franklin and Delaware counties. https://www2.census.gov/geo/tiger/TIGER2025/."
+  },
+  "census-cb": {
+   "cite": "U.S. Census Bureau 2017",
+   "sort": "us census bureau 2017",
+   "text": "U.S. Census Bureau. 2017. <i>Cartographic Boundary Files</i>, states and counties at 1:10,000,000. Distributed as TopoJSON in us-atlas 3.0.1. https://www.census.gov/geographies/mapping-files.html."
+  },
+  "natural-earth": {
+   "cite": "Natural Earth n.d.",
+   "sort": "natural earth nd",
+   "text": "Natural Earth. n.d. <i>Natural Earth</i> vector map data, distributed as TopoJSON in world-atlas 2.0.2. https://www.naturalearthdata.com."
+  },
+  "osm-lakes": {
+   "cite": "OpenStreetMap contributors 2018",
+   "sort": "openstreetmap contributors 2018",
+   "text": "OpenStreetMap contributors. 2018. Lake polygons at 10 km resolution, distributed in geo-maps (earth-lakes-10km) by Simone Primarosa. Open Database License (ODbL). https://github.com/simonepri/geo-maps."
+  },
+  "osm": {
+   "cite": "OpenStreetMap contributors 2026",
+   "sort": "openstreetmap contributors 2026",
+   "text": "OpenStreetMap contributors. 2026. Building footprints, site outlines, substations and power lines in New Albany International Business Park. Open Database License (ODbL). Accessed December 19, 2026. https://www.openstreetmap.org."
+  },
+  "usgs-3dep": {
+   "cite": "U.S. Geological Survey n.d.",
+   "sort": "us geological survey nd",
+   "text": "U.S. Geological Survey. n.d. <i>3D Elevation Program 1 Arc-Second Digital Elevation Models</i>. Tiles n40w083, n40w084, n41w083 and n41w084. Accessed December 19, 2026. https://www.usgs.gov/3d-elevation-program."
+  }
+ }
+}
