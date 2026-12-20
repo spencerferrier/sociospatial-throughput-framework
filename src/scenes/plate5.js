@@ -1,7 +1,8 @@
 // Plate 5, Planetary metabolic regime, 1:40,000,000. A diagram placed on a globe.
 // Land from world-atlas land-110m (Natural Earth), drawn into a canvas texture with d3 (vector source,
 // no photo texture). Flows of unknown origin or destination are short dashed stubs that end in the air:
-// drawing an endpoint would claim a place the case file does not name.
+// drawing an endpoint would claim a place the case file does not name. Where the case file names a maker's
+// plant, a dashed arc runs from that plant; the callout names it as the maker's plant, not these units' origin.
 import * as THREE from 'three';
 import { feature } from 'topojson-client';
 import { geoEquirectangular, geoPath, geoGraticule10 } from 'd3-geo';
@@ -85,9 +86,30 @@ export async function buildPlate5({ data, geoMeta, opts = {} }) {
   const eFrom = at(R * 0.35, -R * 0.55, -R * 0.2);
   stub(eFrom, COLORS.inputInk);
   anchors.energy = eFrom;
-  const mFrom = at(R * 0.3, -R * 0.35, -R * 0.55);
-  stub(mFrom, COLORS.unknown);
-  anchors.chips = mFrom;
+  if (opts.makers) {
+    // the makers' plants, where a case names them (story.js PLATES.p5.opts.makers): a solid dot at each
+    // plant, which is documented, and a dashed arc to the site, since which plant built these units is not
+    const unit = (p) => p.clone().sub(center).normalize();
+    const n0 = unit(P0);
+    opts.makers.forEach(({ key, at: ll, kind }) => {
+      const p1 = onGlobe(ll), n1 = unit(p1);
+      const om = n0.angleTo(n1), arc = [];
+      for (let k = 0; k <= 48; k++) {
+        const t = k / 48;
+        const d = new THREE.Vector3().addScaledVector(n1, Math.sin((1 - t) * om)).addScaledVector(n0, Math.sin(t * om)).divideScalar(Math.sin(om));
+        arc.push(center.clone().add(d.multiplyScalar(R * (1.004 + Math.max(0.03, om * 0.12) * Math.sin(Math.PI * t)))));
+      }
+      flowLine(g, arc, COLORS.inputInk, { width: 2.2, dashSize: R * 0.03, gapSize: R * 0.025 });
+      const dot = new THREE.Mesh(new THREE.SphereGeometry(R * 0.016, 12, 10), new THREE.MeshBasicMaterial({ color: COLORS.inputInk }));
+      dot.position.copy(center.clone().add(n1.clone().multiplyScalar(R * 1.004))); g.add(dot);
+      anchors['maker_' + key] = dot.position.clone();
+      if (kind === 'chips' && !anchors.chips) anchors.chips = arc[24];
+    });
+  } else {
+    const mFrom = at(R * 0.3, -R * 0.35, -R * 0.55);
+    stub(mFrom, COLORS.unknown);
+    anchors.chips = mFrom;
+  }
 
   // K: capital in, documented as a purchase; origin of the money is not mapped, so it enters from the air
   const kFrom = at(R * 0.5, R * 0.55, -R * 0.35);

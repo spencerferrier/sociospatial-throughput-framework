@@ -7,8 +7,8 @@
   "operator": "Meta, through Sidecat LLC",
   "design_type": "B. Patchwork cluster",
   "moment": "Run",
-  "as_of": "2026-12-19",
-  "profile": "Meta Prometheus case profile, draft v0.1 (private to the author)",
+  "as_of": "2026-12-20",
+  "profile": "Meta Prometheus case profile, draft v0.3 (private to the author)",
   "status_values": [
    "documented",
    "claimed",
@@ -359,16 +359,6 @@
    ],
    "approx": true
   },
-  "socrates_dates": {
-   "var": "E",
-   "label": "Which approval date belongs to which Socrates plant",
-   "value": null,
-   "unit": null,
-   "status": "unknown",
-   "source": "Sources disagree. One search excerpt has South approved June 9, 2025, while the author's Plate 2.C-02 has North approved in June 2025 and South on September 18, 2025",
-   "date": "2026-12-19",
-   "refs": []
-  },
   "ppa_term": {
    "var": "E",
    "label": "Power purchase agreement for Socrates",
@@ -400,7 +390,7 @@
    "value": "250 MW plus 116 MW of batteries",
    "unit": null,
    "status": "documented",
-   "source": "Ohio Power Siting Board Case 26-0169-EL-BLN. Seen in search excerpts; the record itself was not opened.",
+   "source": "Ohio Power Siting Board news release, June 26, 2026. Read December 20, 2026. The plant will not be physically connected to the grid.",
    "date": "2026-06-26",
    "refs": [
     "opsb"
@@ -420,15 +410,14 @@
   },
   "neo_opsb": {
    "var": "E",
-   "label": "Neo, OPSB Case 26-627-EL-BGN, filed",
+   "label": "Neo, OPSB Case 26-0627-EL-BGN, approved",
    "value": "500 MW simple-cycle plus 260 MW of batteries",
    "unit": null,
-   "status": "projected",
-   "source": "Ohio Power Siting Board Case 26-627-EL-BGN, as announced. Seen in search excerpts; the record itself was not opened.",
-   "date": "2026",
+   "status": "documented",
+   "source": "Ohio Power Siting Board, Case 26-0627-EL-BGN, case page. Read December 20, 2026.",
+   "date": "2026-12-17",
    "refs": [
-    "opsb",
-    "npm-neo"
+    "opsb"
    ]
   },
   "size_conflict": {
@@ -555,30 +544,18 @@
    "value": null,
    "unit": null,
    "status": "unknown",
-   "source": "One secondary outlet says there is no diesel. Not verified",
+   "source": "Meta is quoted saying the tents run without backup diesel, but the Socrates the Younger draft permit lists diesel emergency generators. Nothing in the case file covers the halls.",
    "date": "2026-12-19",
    "refs": []
   },
-  "celtic_mw": {
-   "var": "E",
-   "label": "PJM AEP supplemental project AEP-2024-OH030: Celtic 345 kV station, load",
-   "value": 461,
-   "unit": "MW",
-   "status": "projected",
-   "source": "PJM Interconnection, AEP supplemental projects. Seen in search excerpts; the record itself was not opened.",
-   "date": "2024",
-   "refs": [
-    "pjm-aep"
-   ]
-  },
   "delivery_429": {
    "var": "E",
-   "label": "New AEP delivery point in New Albany, load",
+   "label": "New AEP delivery point at Corridor, New Albany, load (AEP-2026-OH011)",
    "value": 429,
    "unit": "MW",
    "status": "projected",
-   "source": "PJM Interconnection, April 2026 AEP supplemental needs. Seen in search excerpts; the record itself was not opened.",
-   "date": "2026-04",
+   "source": "PJM Interconnection, TEAC, AEP supplemental projects, April 7, 2026. Read December 20, 2026. The customer is not named.",
+   "date": "2026-04-07",
    "refs": [
     "pjm-aep"
    ]
@@ -589,8 +566,8 @@
    "value": 244,
    "unit": "MW",
    "status": "projected",
-   "source": "PJM Interconnection, April 2026 AEP supplemental needs. Seen in search excerpts; the record itself was not opened.",
-   "date": "2026-04",
+   "source": "PJM Interconnection, SRRTEP-Western, April 15, 2026. Seen in search excerpts; the record itself was not opened. The customer is not named.",
+   "date": "2026-04-15",
    "refs": [
     "pjm-aep"
    ]
@@ -601,8 +578,8 @@
    "value": "June 1, 2030",
    "unit": null,
    "status": "projected",
-   "source": "PJM Interconnection, April 2026 AEP supplemental needs. Seen in search excerpts; the record itself was not opened.",
-   "date": "2026-04",
+   "source": "PJM Interconnection, TEAC, April 7, 2026. Read December 20, 2026.",
+   "date": "2026-04-07",
    "refs": [
     "pjm-aep"
    ]
@@ -843,10 +820,10 @@
   "racks_claim": {
    "var": "M",
    "label": "Racks, by Meta's account",
-   "value": "GB200 and GB300 racks at about 135 kW each",
+   "value": "GB200 \"Catalina\" racks at about 120 kW per two-rack pair, and GB300 \"Clemente\" racks at about 135 kW each",
    "unit": null,
    "status": "claimed",
-   "source": "Meta, Engineering at Meta blog. Seen in search excerpts; the record itself was not opened.",
+   "source": "Meta, Engineering at Meta blog, October 19, 2026. Read December 20, 2026.",
    "date": "2026-10-19",
    "refs": [
     "meta-blog"
@@ -883,7 +860,7 @@
    "value": null,
    "unit": null,
    "status": "unknown",
-   "source": "Not disclosed",
+   "source": "Which plants made Prometheus's chips and racks is not disclosed",
    "date": "2026-12-19",
    "refs": []
   },
@@ -893,18 +870,18 @@
    "value": null,
    "unit": null,
    "status": "unknown",
-   "source": "Not disclosed",
+   "source": "Which plants built these units is not disclosed",
    "date": "2026-12-19",
    "refs": []
   },
   "sty_equipment": {
    "var": "M",
    "label": "Socrates the Younger equipment in draft air permit P0139969",
-   "value": "three Solar Titan 250, nine Titan 130, three Siemens SGT-400, and fifteen Caterpillar 3520 engines",
+   "value": "four Caterpillar G3520 engines and twenty Solar Titan 130 turbines, with diesel emergency generators, a fire pump, and 21 small gas heaters",
    "unit": null,
    "status": "documented",
-   "source": "Ohio EPA draft permit P0139969, as cited by an advocacy site. Seen in search excerpts; the record itself was not opened.",
-   "date": "2026",
+   "source": "Ohio EPA draft permit-to-install P0139969, issued September 22, 2026, not final. Read December 20, 2026.",
+   "date": "2026-09-22",
    "refs": [
     "ohio-epa"
    ]
@@ -923,11 +900,11 @@
   },
   "gas_route": {
    "var": "E",
-   "label": "Gas supply route past the booster stations",
+   "label": "Gas supply past the Eastern Gas interconnect",
    "value": null,
    "unit": null,
    "status": "unknown",
-   "source": "Not mapped",
+   "source": "Not mapped. A second line from Rockies Express is reported but not confirmed.",
    "date": "2026-12-19",
    "refs": []
   },
@@ -1047,11 +1024,11 @@
   "air_permits": {
    "var": "C",
    "label": "Ohio EPA air permits",
-   "value": "P0140901 (\"Plato South\"); P0140568 and P0137960 (\"Plato North\"); draft P0139969 (Socrates the Younger)",
+   "value": "P0140901 (\"Plato South\"); P0137960, P0140568, and P0140900 (\"Plato North\"); draft P0139969 (Socrates the Younger); draft P0140740 (Neo)",
    "unit": null,
    "status": "documented",
-   "source": "Ohio EPA permits. Seen in search excerpts; the record itself was not opened.",
-   "date": "2026",
+   "source": "Ohio EPA permits. Read December 20, 2026.",
+   "date": "2026-11-12",
    "refs": [
     "ohio-epa"
    ]
@@ -1062,7 +1039,7 @@
    "value": "marginal maintenance",
    "unit": null,
    "status": "documented",
-   "source": "US EPA Green Book, March 31, 2026. Seen in search excerpts; the record itself was not opened.",
+   "source": "US EPA Green Book, data current as of May 31, 2026, and Federal Register 2019. Seen in search excerpts. Redesignated in August 2019, with a maintenance plan through 2030.",
    "date": "2026-03-31",
    "refs": [
     "epa-greenbook"
@@ -1083,11 +1060,11 @@
   },
   "emissions": {
    "var": "C",
-   "label": "Permitted and actual tons of NOx, CO, VOC, PM2.5 and CO2e for each permit",
+   "label": "Actual emissions",
    "value": null,
    "unit": null,
    "status": "unknown",
-   "source": "Permits not opened for this profile",
+   "source": "No emission reports yet. The permits set no ton limits for PM, SO2, or CO2e.",
    "date": "2026-12-19",
    "refs": []
   },
@@ -1384,14 +1361,15 @@
   },
   "hb646": {
    "var": "R",
-   "label": "HB 646 (pending): new exemptions cut from 100% to 50%",
+   "label": "HB 646, as passed: new sales tax exemptions cut from 100% to 50%",
    "value": "100% to 50%",
    "unit": null,
-   "status": "projected",
-   "source": "The VW Independent, Dec 12, 2026",
-   "date": "2026-12-12",
+   "status": "documented",
+   "source": "Ohio General Assembly, Sub. H.B. 646 as passed by the Senate, read December 20, 2026; States Newsroom, December 17, 2026.",
+   "date": "2026-12-17",
    "refs": [
-    "vwi-1212"
+    "oh-hb646",
+    "evans-2026"
    ]
   },
   "hb15": {
@@ -1400,8 +1378,8 @@
    "value": "eased behind-the-meter generation",
    "unit": null,
    "status": "documented",
-   "source": "Ohio House Bill 15 of the 136th General Assembly, as summarized in the author's power bank",
-   "date": "2025",
+   "source": "Ohio House Bill 15 of the 136th General Assembly, signed May 15, 2025, in force August 14, 2025. Seen through law firm summaries.",
+   "date": "2025-08-14",
    "refs": [
     "ferrier-2026c"
    ]
@@ -1409,7 +1387,7 @@
   "opsb_cases": {
    "var": "P",
    "label": "OPSB cases for the Meta site plants",
-   "value": "25-0185 and 25-0188 (Socrates), 26-0169 (Socrates the Younger), 26-627 (Neo)",
+   "value": "25-0185 and 25-0188 (Socrates), 26-0169 (Socrates the Younger), and 26-0627 (Neo)",
    "unit": null,
    "status": "documented",
    "source": "Ohio Power Siting Board dockets. Seen in search excerpts; the record itself was not opened.",
@@ -1420,11 +1398,11 @@
   },
   "federal_rules": {
    "var": "P",
-   "label": "Federal layer: FERC and PJM large-load and capacity rules, chip trade policy",
+   "label": "Chip trade and the rest of the federal layer",
    "value": null,
    "unit": null,
    "status": "unknown",
-   "source": "Not yet in the case file",
+   "source": "Not in the case file",
    "date": "2026-12-19",
    "refs": []
   },
@@ -1536,7 +1514,7 @@
   },
   "opsb_interventions": {
    "var": "P",
-   "label": "Interventions in the OPSB dockets for Socrates, Socrates the Younger and Neo",
+   "label": "Interventions in the OPSB dockets for Socrates, Socrates the Younger, and Neo",
    "value": null,
    "unit": null,
    "status": "unknown",
@@ -1588,6 +1566,247 @@
     "usgs-3dep"
    ],
    "decimals": 1
+  },
+  "delivery_curleys": {
+   "var": "E",
+   "label": "Added load at the Curleys station, New Albany (AEP-2026-OH019)",
+   "value": 638,
+   "unit": "MW",
+   "status": "projected",
+   "source": "PJM Interconnection, TEAC, AEP supplemental projects, April 7, 2026. Read December 20, 2026. The customer is not named.",
+   "date": "2026-04-07",
+   "refs": [
+    "pjm-aep"
+   ]
+  },
+  "socrates_south_approved": {
+   "var": "P",
+   "label": "OPSB approval of Socrates South (25-0185-EL-BLN)",
+   "value": "June 9, 2025",
+   "unit": null,
+   "status": "documented",
+   "source": "Ohio Power Siting Board, as reported by DatacenterDynamics and the Scioto Post. Seen in search excerpts; the record itself was not opened.",
+   "date": "2025-06-09",
+   "refs": [
+    "opsb"
+   ]
+  },
+  "socrates_north_approved": {
+   "var": "P",
+   "label": "OPSB approval of Socrates North (25-0188-EL-BGN), with 30 conditions",
+   "value": "September 18, 2025",
+   "unit": null,
+   "status": "documented",
+   "source": "Ohio Power Siting Board news release. Read December 20, 2026.",
+   "date": "2025-09-18",
+   "refs": [
+    "opsb"
+   ]
+  },
+  "plato_south_units": {
+   "var": "M",
+   "label": "Units in the Plato South permit",
+   "value": "seven Caterpillar G3520 engines, nine Solar Titan 130 turbines, three Titan 250 turbines, and three Siemens SGT-400 turbines",
+   "unit": null,
+   "status": "documented",
+   "source": "Ohio EPA final permit-to-install P0140901 (Plato South), effective August 4, 2026. Read December 20, 2026.",
+   "date": "2026-08-04",
+   "refs": [
+    "ohio-epa"
+   ]
+  },
+  "plato_south_nox": {
+   "var": "C",
+   "label": "Permitted NOx at Plato South, summed from the unit limits",
+   "value": 181.9,
+   "unit": "tons a year",
+   "status": "documented",
+   "source": "Sum of the per-unit NOx limits in Ohio EPA permit P0140901. Read December 20, 2026. The permit states no plant total.",
+   "date": "2026-08-04",
+   "refs": [
+    "ohio-epa"
+   ]
+  },
+  "neo_nox": {
+   "var": "C",
+   "label": "Neo facility potential NOx, draft permit",
+   "value": 243.26,
+   "unit": "tons a year",
+   "status": "documented",
+   "source": "Ohio EPA draft permit-to-install P0140740 (Neo), issued November 12, 2026. Read December 20, 2026. Neo asked for voluntary limits \"to avoid PSD.\"",
+   "date": "2026-11-12",
+   "refs": [
+    "ohio-epa"
+   ]
+  },
+  "neo_approved": {
+   "var": "P",
+   "label": "OPSB approval of Neo",
+   "value": "December 17, 2026",
+   "unit": null,
+   "status": "documented",
+   "source": "The Reporting Project, December 2026. Read December 20, 2026.",
+   "date": "2026-12-17",
+   "refs": [
+    "reporting-neo"
+   ]
+  },
+  "neo_vote": {
+   "var": "P",
+   "label": "OPSB vote on Neo",
+   "value": "6 to 1",
+   "unit": null,
+   "status": "documented",
+   "source": "The Reporting Project, December 2026. Read December 20, 2026. Staff attached 50 conditions.",
+   "date": "2026-12-17",
+   "refs": [
+    "reporting-neo"
+   ]
+  },
+  "neo_dissent": {
+   "var": "P",
+   "label": "The dissent on Neo",
+   "value": "the board's public member dissented, saying that reviewing each plant alone hides their combined impact",
+   "unit": null,
+   "status": "documented",
+   "source": "The Reporting Project, December 2026. Read December 20, 2026.",
+   "date": "2026-12-17",
+   "refs": [
+    "reporting-neo"
+   ]
+  },
+  "neo_ghg": {
+   "var": "C",
+   "label": "Neo's estimated greenhouse gases at full potential",
+   "value": "3,471,813 tons a year",
+   "unit": null,
+   "status": "projected",
+   "source": "The Reporting Project, December 2026. Read December 20, 2026. An estimate for a plant not yet built.",
+   "date": "2026-12-17",
+   "refs": [
+    "reporting-neo"
+   ]
+  },
+  "hb646_power": {
+   "var": "E",
+   "label": "HB 646, as passed: new large sites bring their own power (4941.02)",
+   "value": "new sites over 100 MW must take all their power from sources that offset grid use, their own plants included",
+   "unit": null,
+   "status": "documented",
+   "source": "Ohio General Assembly, Sub. H.B. 646 as passed by the Senate, section 4941.02. Read December 20, 2026.",
+   "date": "2026-12-17",
+   "refs": [
+    "oh-hb646"
+   ]
+  },
+  "hb646_existing": {
+   "var": "E",
+   "label": "HB 646, as passed: sites already running (4941.05)",
+   "value": "exempt unless PUCO finds a \"material capacity increase\"",
+   "unit": null,
+   "status": "documented",
+   "source": "Ohio General Assembly, Sub. H.B. 646 as passed by the Senate, section 4941.05. Read December 20, 2026.",
+   "date": "2026-12-17",
+   "refs": [
+    "oh-hb646"
+   ]
+  },
+  "hb646_status": {
+   "var": "P",
+   "label": "HB 646, governor's action and effective date",
+   "value": null,
+   "unit": null,
+   "status": "unknown",
+   "source": "Not on record as of December 20, 2026. Reports say the Senate may have moved the text to another bill before final passage.",
+   "date": "2026-12-20",
+   "refs": [
+    "evans-2026"
+   ]
+  },
+  "state_agreement": {
+   "var": "R",
+   "label": "Meta's statewide sales tax agreement",
+   "value": "a 100 percent sales tax exemption on data center equipment anywhere in Ohio, for 15 years, extendable to 40 with $8 billion invested",
+   "unit": null,
+   "status": "documented",
+   "source": "cleveland.com, as posted by the Ohio House. Seen in search excerpts.",
+   "date": "2026",
+   "refs": [
+    "cleveland"
+   ]
+  },
+  "ferc_order": {
+   "var": "Δ",
+   "label": "FERC order in EL25-49 directing PJM to write co-location rules",
+   "value": "December 18, 2025",
+   "unit": null,
+   "status": "documented",
+   "source": "FERC Docket EL25-49, order of December 18, 2025, seen through law firm summaries. A rehearing order of June 18, 2026, set aside two parts.",
+   "date": "2025-12-18",
+   "refs": [
+    "ferc"
+   ]
+  },
+  "sewer": {
+   "var": "W",
+   "label": "Where New Albany's sewage goes",
+   "value": "to Columbus, which is enlarging its Southerly plant for the New Albany sewershed",
+   "unit": null,
+   "status": "documented",
+   "source": "Columbus Department of Public Utilities and city legislation of 2019. Seen in search excerpts. No record ties Sidecat's parcels to a plant.",
+   "date": "2026",
+   "refs": [
+    "columbus-dpu"
+   ]
+  },
+  "aristotle_south": {
+   "var": "E",
+   "label": "Aristotle South pipeline, 24-inch, from Socrates South to Eastern Gas Transmission and Storage in Liberty Township, Fairfield County",
+   "value": 17.9,
+   "unit": "mi",
+   "status": "documented",
+   "source": "Notice of filing for OPSB Case 25-0561-GA-BLN, June 23, 2025, forwarded by Etna Township. Read December 20, 2026.",
+   "date": "2025-06-23",
+   "refs": [
+    "will-power"
+   ],
+   "approx": true
+  },
+  "turbine_makers": {
+   "var": "M",
+   "label": "Where the makers build these models",
+   "value": "Solar Turbines in San Diego, Caterpillar in Lafayette, Indiana, and Siemens Energy in Lincoln, UK",
+   "unit": null,
+   "status": "documented",
+   "source": "Solar Turbines, Caterpillar, and Siemens Energy. Seen in search excerpts. These are the makers' plants, not where these units were built.",
+   "date": "2026",
+   "refs": [
+    "makers"
+   ]
+  },
+  "chip_makers": {
+   "var": "M",
+   "label": "Where Blackwell chips and racks are made",
+   "value": "TSMC in Phoenix for Blackwell wafers, and Wistron in Fort Worth and Foxconn in Houston for GB300 assembly",
+   "unit": null,
+   "status": "documented",
+   "source": "NVIDIA. Seen in search excerpts. These are the makers' plants, not where Prometheus's chips were made.",
+   "date": "2026",
+   "refs": [
+    "makers"
+   ]
+  },
+  "noise_complaints": {
+   "var": "P",
+   "label": "Noise complaints to the city since 2015",
+   "value": 4,
+   "unit": "complaints",
+   "status": "documented",
+   "source": "News5 Cleveland, \"Ohio's Data Center Boom Really Started in New Albany,\" 2026. Read December 20, 2026.",
+   "date": "2026",
+   "refs": [
+    "news5"
+   ]
   }
  },
  "references": {
@@ -1629,12 +1848,12 @@
   "epa-frs": {
    "cite": "US EPA 2026a",
    "sort": "us environmental protection agency 2026a",
-   "text": "US Environmental Protection Agency. 2026a. Facility Registry Service records for Sidecat LLC, Will-Power OH LLC (Plato South and Plato North) and Will-Power Pipeline OH. Accessed December 19, 2026. https://frs-public.epa.gov."
+   "text": "US Environmental Protection Agency. 2026a. Facility Registry Service records for Sidecat LLC, Will-Power OH LLC (Plato South and Plato North), and Will-Power Pipeline OH. Accessed December 19, 2026. https://frs-public.epa.gov."
   },
   "epa-greenbook": {
    "cite": "US EPA 2026b",
    "sort": "us environmental protection agency 2026b",
-   "text": "US Environmental Protection Agency. 2026b. <i>Green Book</i>, Columbus ozone area status. March 31, 2026. Seen in search excerpts."
+   "text": "US Environmental Protection Agency. 2026b. <i>Green Book</i>, Columbus ozone area status. Data current as of May 31, 2026. Seen in search excerpts."
   },
   "epoch": {
    "cite": "Epoch AI 2026",
@@ -1659,7 +1878,7 @@
   "ferrier-2026d": {
    "cite": "Ferrier 2026d",
    "sort": "ferrier spencer 2026d",
-   "text": "Ferrier, Spencer. 2026d. “STF Case Profile: Meta Prometheus, New Albany, Ohio.” Draft v0.1, December 19, 2026. Unpublished manuscript."
+   "text": "Ferrier, Spencer. 2026d. “STF Case Profile: Meta Prometheus, New Albany, Ohio.” Draft v0.3, December 20, 2026. Unpublished manuscript."
   },
   "forbes": {
    "cite": "<i>Forbes</i> 2026",
@@ -1679,22 +1898,17 @@
   "meta-blog": {
    "cite": "Meta 2026",
    "sort": "meta 2026",
-   "text": "Meta. 2026. “Inside Prometheus.” Engineering at Meta blog, October 19, 2026. Seen in search excerpts. https://engineering.fb.com."
+   "text": "Meta. 2026. “Inside Prometheus.” Engineering at Meta blog, October 19, 2026. https://engineering.fb.com."
   },
   "na-city": {
    "cite": "City of New Albany n.d.",
    "sort": "city of new albany nd",
    "text": "City of New Albany. n.d. Data centers and city finances. Seen in search excerpts. https://datacenters.newalbanyohio.org."
   },
-  "npm-neo": {
-   "cite": "New Project Media 2026",
-   "sort": "new project media 2026",
-   "text": "New Project Media. 2026. “Origination: Williams to Apply for 500 MW Gas, 260 MW BESS Project in Ohio.” Seen in search excerpts. https://newprojectmedia.com."
-  },
   "ohio-epa": {
-   "cite": "Ohio EPA 2026",
+   "cite": "Ohio EPA 2025–2026",
    "sort": "ohio environmental protection agency 2026",
-   "text": "Ohio Environmental Protection Agency. 2025–2026. Air permits P0140901, P0140568, P0137960 and draft P0139969. Seen in search excerpts."
+   "text": "Ohio Environmental Protection Agency. 2025–2026. Permits-to-install P0137960 (November 13, 2025), P0140568 (July 14, 2026), P0140900 and P0140901 (August 4, 2026), and drafts P0139969 (September 22, 2026) and P0140740 (November 12, 2026). eDocument Search. Accessed December 20, 2026."
   },
   "ohio-house": {
    "cite": "Ohio House of Representatives 2026",
@@ -1704,12 +1918,12 @@
   "opsb": {
    "cite": "OPSB 2025–2026",
    "sort": "opsb 2025",
-   "text": "OPSB (Ohio Power Siting Board). 2025–2026. Cases 25-0185-EL-BLN, 25-0188-EL-BGN, 26-0169-EL-BLN and 26-627-EL-BGN. Seen in search excerpts and Ferrier 2026b."
+   "text": "OPSB (Ohio Power Siting Board). 2025–2026. Cases 25-0185-EL-BLN, 25-0188-EL-BGN, 26-0169-EL-BLN, and 26-0627-EL-BGN, with news releases of September 18, 2025, and June 26, 2026, and the Neo case page (read December 20, 2026). The docket filings themselves were not opened."
   },
   "pjm-aep": {
-   "cite": "PJM Interconnection 2024–2026",
-   "sort": "pjm interconnection 2024",
-   "text": "PJM Interconnection. 2024–2026. AEP supplemental projects, including AEP-2024-OH030 and the April 2026 New Albany delivery points. Seen in search excerpts. https://www.pjm.com."
+   "cite": "PJM Interconnection 2026",
+   "sort": "pjm interconnection 2026",
+   "text": "PJM Interconnection. 2026. “AEP Supplemental Projects.” Transmission Expansion Advisory Committee, April 7, 2026, and Subregional RTEP Committee, Western, April 15, 2026 (seen in search excerpts). https://www.pjm.com."
   },
   "prospect": {
    "cite": "<i>American Prospect</i> 2026",
@@ -1731,11 +1945,6 @@
    "sort": "spectrum news 1 2026",
    "text": "Spectrum News 1. 2026. “Ohio Board Hears Concerns over Proposed New Albany Data Center Power Plant.” October 7, 2026. Seen in search excerpts. https://spectrumnews1.com."
   },
-  "vwi-1212": {
-   "cite": "<i>VW Independent</i> 2026",
-   "sort": "vw independent 2026",
-   "text": "<i>The VW Independent</i>. 2026. Report on HB 646. December 12, 2026. https://thevwindependent.com."
-  },
   "williams-10q": {
    "cite": "Williams Companies 2026",
    "sort": "williams companies 2026",
@@ -1749,7 +1958,7 @@
   "census-tiger": {
    "cite": "U.S. Census Bureau 2025",
    "sort": "us census bureau 2025",
-   "text": "U.S. Census Bureau. 2025. <i>TIGER/Line Shapefiles, 2025</i>. Places, county subdivisions, school districts, primary roads for Ohio; roads and water for Licking, Franklin and Delaware counties. https://www2.census.gov/geo/tiger/TIGER2025/."
+   "text": "U.S. Census Bureau. 2025. <i>TIGER/Line Shapefiles, 2025</i>. Places, county subdivisions, school districts, primary roads for Ohio; roads and water for Licking, Franklin, and Delaware counties. https://www2.census.gov/geo/tiger/TIGER2025/."
   },
   "census-cb": {
    "cite": "U.S. Census Bureau 2017",
@@ -1769,12 +1978,57 @@
   "osm": {
    "cite": "OpenStreetMap contributors 2026",
    "sort": "openstreetmap contributors 2026",
-   "text": "OpenStreetMap contributors. 2026. Building footprints, site outlines, substations and power lines in New Albany International Business Park. Open Database License (ODbL). Accessed December 19, 2026. https://www.openstreetmap.org."
+   "text": "OpenStreetMap contributors. 2026. Building footprints, site outlines, substations, and power lines in New Albany International Business Park. Open Database License (ODbL). Accessed December 19, 2026. https://www.openstreetmap.org."
   },
   "usgs-3dep": {
    "cite": "U.S. Geological Survey n.d.",
    "sort": "us geological survey nd",
-   "text": "U.S. Geological Survey. n.d. <i>3D Elevation Program 1 Arc-Second Digital Elevation Models</i>. Tiles n40w083, n40w084, n41w083 and n41w084. Accessed December 19, 2026. https://www.usgs.gov/3d-elevation-program."
+   "text": "U.S. Geological Survey. n.d. <i>3D Elevation Program 1 Arc-Second Digital Elevation Models</i>. Tiles n40w083, n40w084, n41w083, and n41w084. Accessed December 19, 2026. https://www.usgs.gov/3d-elevation-program."
+  },
+  "oh-hb646": {
+   "cite": "Ohio General Assembly 2026",
+   "sort": "ohio general assembly 2026",
+   "text": "Ohio General Assembly. 2026. Sub. H.B. 646, As Passed by the Senate. 136th General Assembly. Accessed December 20, 2026. https://search-prod.lis.state.oh.us."
+  },
+  "evans-2026": {
+   "cite": "Evans 2026",
+   "sort": "evans 2026",
+   "text": "Evans, Nick. 2026. “Ohio Lawmakers Send Sweeping Data Center Bill to Governor.” States Newsroom, December 17, 2026."
+  },
+  "reporting-neo": {
+   "cite": "The Reporting Project 2026",
+   "sort": "reporting project 2026",
+   "text": "The Reporting Project. 2026. Report on the Ohio Power Siting Board’s approval of the Neo plant, December 2026. Accessed December 20, 2026."
+  },
+  "cleveland": {
+   "cite": "cleveland.com 2026",
+   "sort": "cleveland.com 2026",
+   "text": "cleveland.com. 2026. Report on Meta’s statewide data center sales tax agreement, as posted by the Ohio House. Seen in search excerpts."
+  },
+  "ferc": {
+   "cite": "FERC 2025",
+   "sort": "ferc 2025",
+   "text": "FERC (Federal Energy Regulatory Commission). 2025. Order in Docket EL25-49, December 18, 2025, and rehearing order of June 18, 2026. Seen through law firm summaries."
+  },
+  "columbus-dpu": {
+   "cite": "Columbus Department of Public Utilities 2026",
+   "sort": "columbus department of public utilities 2026",
+   "text": "Columbus Department of Public Utilities. 2026. Southerly Wastewater Treatment Plant expansion. Seen in search excerpts."
+  },
+  "will-power": {
+   "cite": "Will-Power Pipeline OH 2025",
+   "sort": "will-power pipeline oh 2025",
+   "text": "Will-Power Pipeline OH. 2025. Notice of filing, Aristotle South pipeline, OPSB Case 25-0561-GA-BLN, June 23, 2025. Forwarded by Etna Township."
+  },
+  "makers": {
+   "cite": "Solar Turbines, Caterpillar, Siemens Energy, and NVIDIA 2026",
+   "sort": "solar turbines 2026",
+   "text": "Solar Turbines, Caterpillar, Siemens Energy, and NVIDIA. 2026. Company pages on Titan turbines (San Diego), the Lafayette Large Engine Center, SGT-400 production (Lincoln, UK), and Blackwell production in Arizona and Texas. Seen in search excerpts."
+  },
+  "news5": {
+   "cite": "News5 Cleveland 2026",
+   "sort": "news5 cleveland 2026",
+   "text": "News5 Cleveland. 2026. “Ohio’s Data Center Boom Really Started in New Albany.” Accessed December 20, 2026."
   }
  }
 }

@@ -69,7 +69,7 @@
     },
     "plant": {
      "title": "Socrates South",
-     "body": "{socrates_south_mw} of gas behind the meter, {socrates_south_turbines} counted by their stacks. In service {socrates_south_service}. Layout schematic."
+     "body": "{socrates_south_mw} of gas behind the meter, in service {socrates_south_service}. Epoch AI counted {socrates_south_turbines} by March 2026. Ohio EPA's Plato South permit lists {plato_south_units}. Layout schematic."
     },
     "tents": {
      "title": "Tents",
@@ -144,7 +144,7 @@
     },
     "exhaust": {
      "title": "Exhaust",
-     "body": "Turbine exhaust is {exhaust_seen}. Permitted and actual emissions are {emissions}."
+     "body": "Turbine exhaust is {exhaust_seen}. The permitted NOx of the Plato South units sums to {plato_south_nox}. Actual emissions are {emissions}."
     }
    }
   },
@@ -175,7 +175,7 @@
   },
   "s7": {
    "title": "Hearings beyond the host",
-   "body": "No organized opposition inside New Albany is in the case file. The contest came where the burdens land. At the Power Siting Board's local hearing on a fourth gas plant for the site, in Jersey Township, {hearing_against} opposed it and {hearing_for} spoke in support. To the north, {tents_north} wait on Socrates North and the Green Chapel hookup, which ends {green_chapel_end}.",
+   "body": "No organized opposition inside New Albany is in the case file. The contest came where the burdens land. At the Power Siting Board's local hearing on a fourth gas plant for the site, in Jersey Township, {hearing_against} opposed it and {hearing_for} spoke in support. The board approved the plant, Neo, {neo_vote} on {neo_approved}, and {neo_dissent}. To the north, {tents_north} wait on Socrates North and the Green Chapel hookup, which ends {green_chapel_end}.",
    "chart": {
     "title": "OPSB local hearing, October 6, 2026",
     "bars": [
@@ -193,11 +193,11 @@
    "callouts": {
     "hearing": {
      "title": "Jersey Township",
-     "body": "{hearing_against} opposed and {hearing_for} in support. Neo is filed as {neo_opsb}."
+     "body": "{hearing_against} opposed and {hearing_for} in support. Neo, {neo_opsb}, was approved {neo_vote} on {neo_approved}."
     },
     "council": {
      "title": "The city",
-     "body": "Council votes on Meta's agreements are {council_votes}. Organized opposition in New Albany is {local_opposition}."
+     "body": "Council votes on Meta's agreements are {council_votes}. Organized opposition in New Albany is {local_opposition}. The city has logged {noise_complaints} since 2015."
     },
     "north": {
      "title": "The northern tents",
@@ -216,7 +216,7 @@
    "callouts": {
     "commons": {
      "title": "Water and air",
-     "body": "The basin is likely Blacklick and Big Walnut creeks to the Scioto and the Ohio, and is {basin}. Columbus is in {ozone} for ozone. Carbon is {carbon}. Route and ring are schematic."
+     "body": "The basin is likely Blacklick and Big Walnut creeks to the Scioto and the Ohio, and is {basin}. Sewage goes {sewer}. Columbus is in {ozone} for ozone, and Neo's draft permit puts its potential NOx at {neo_nox}. Route and ring are schematic."
     }
    }
   },
@@ -369,11 +369,11 @@
  "frame3": {
   "eyebrow": "Sociospatial Throughput Framework · Plate 3 · Megaregional commons ⊂3 · scale model 1:1,000,000",
   "title": "Burdens pool at the commons",
-  "deck": "PJM lists two new AEP delivery points in New Albany, {delivery_429} and {delivery_244}, due {delivery_date}, and the Celtic station for {celtic_mw}. Who pays for the lines is <b>not disclosed</b>, and the basin is not confirmed.",
+  "deck": "PJM lists new AEP load in New Albany for {delivery_date}, {delivery_429} at a new Corridor delivery point, {delivery_curleys} more at the Curleys station, and {delivery_244} at a third point, and none names its customer. Who pays for the lines is <b>not disclosed</b>, and the basin is not confirmed.",
   "labels": {
    "loads": {
     "title": "Load at the commons",
-    "body": "Delivery points of {delivery_429} and {delivery_244} by {delivery_date}, and Celtic for {celtic_mw}. Columns are drawn at 1 mm = 10 MW."
+    "body": "Corridor {delivery_429}, Curleys {delivery_curleys} more, and a third point {delivery_244}, by {delivery_date}. Columns are drawn at 1 mm = 10 MW."
    },
    "whopays": {
     "title": "Who pays",
@@ -381,11 +381,11 @@
    },
    "basin": {
     "title": "Basin",
-    "body": "Likely Blacklick and Big Walnut creeks to the Scioto and the Ohio. The receiving basin is {basin}."
+    "body": "Likely Blacklick and Big Walnut creeks to the Scioto and the Ohio. The receiving basin is {basin}. Sewage goes {sewer}."
    },
    "airshed": {
     "title": "Airshed, Columbus",
-    "body": "{ozone} for ozone. Carbon is {carbon}."
+    "body": "{ozone} for ozone. Neo's draft permit puts its potential NOx at {neo_nox}. Carbon is {carbon}."
    }
   },
   "places": {
@@ -421,7 +421,7 @@
  "frame4": {
   "eyebrow": "Sociospatial Throughput Framework · Plate 4 · National policy regime ⊂4 · scale model 1:5,000,000",
   "title": "The rules that set the speed",
-  "deck": "Over Ohio, a utility tariff, a law that eased on-site generation, the siting board's gas plant cases, a paused tax break, and a bill to cut it stack like sheets. The federal layer is <b>not yet in the case file</b>.",
+  "deck": "Over Ohio, a utility tariff, a law that eased on-site generation, the siting board's gas plant cases, a paused tax break, and a bill that cuts it and asks new sites to bring their own power stack like sheets. In the federal layer, FERC has told PJM to write co-location rules, and the rest is <b>not yet in the case file</b>.",
   "labels": {
    "puco": {
     "title": "PUCO data-center tariff",
@@ -433,19 +433,19 @@
    },
    "opsb": {
     "title": "Power Siting Board",
-    "body": "Gas plant cases for the site: {opsb_cases}."
+    "body": "Gas plant cases for the site: {opsb_cases}. Socrates South was approved {socrates_south_approved}, Socrates North {socrates_north_approved}, and Neo {neo_approved}."
    },
    "dcste": {
     "title": "Sales-tax exemption, paused",
-    "body": "New grants paused {dcste_pause}. Sidecat's exemption was {state_exemption}."
+    "body": "New grants paused {dcste_pause}. Sidecat's exemption was {state_exemption}, and Meta's statewide agreement gives {state_agreement}."
    },
    "hb646": {
-    "title": "HB 646, pending",
-    "body": "Would cut new exemptions from {hb646}."
+    "title": "HB 646, passed, not yet signed",
+    "body": "Cuts new sales tax exemptions from {hb646}, and {hb646_power}. Sites already running are {hb646_existing}. The governor's action is {hb646_status}."
    },
    "federal": {
     "title": "Federal layer",
-    "body": "FERC and PJM large-load rules and chip trade are {federal_rules}."
+    "body": "FERC's order of {ferc_order} told PJM to write co-location rules. Chip trade and the rest are {federal_rules}."
    }
   },
   "places": {
@@ -469,7 +469,7 @@
  "frame5": {
   "eyebrow": "Sociospatial Throughput Framework · Plate 5 · Planetary metabolic regime ⊂5 · scale model 1:40,000,000",
   "title": "Gas in, compute and carbon out",
-  "deck": "At the scale of the whole Earth, gas and chips arrive, compute leaves, and carbon rises. Epoch AI estimates the compute, and Williams discloses the capital in its plants. The origins of the chips, the turbines, and the gas, and the carbon, are <b>not disclosed</b>.",
+  "deck": "At the scale of the whole Earth, gas and chips arrive, compute leaves, and carbon rises. Epoch AI estimates the compute, Williams discloses the capital in its plants, and the makers name the plants that build these turbine and chip models. Which plants built these units, and the carbon of the gas, are <b>not disclosed</b>.",
   "labels": {
    "compute": {
     "title": "Compute out",
@@ -477,15 +477,15 @@
    },
    "carbon": {
     "title": "Carbon up",
-    "body": "Carbon of the plants and of the grid share is {carbon}."
+    "body": "Carbon of the plants and of the grid share is {carbon}. Neo's estimate at full potential is {neo_ghg}."
    },
    "energy": {
     "title": "Gas in",
-    "body": "By the {pipeline}. The supply route past the booster stations is {gas_route}."
+    "body": "By the {pipeline}, whose Aristotle South line runs {aristotle_south} to Eastern Gas Transmission and Storage. Supply past that point is {gas_route}."
    },
    "chips": {
-    "title": "Chips in",
-    "body": "{chips_epoch}. Origin {chip_origin}."
+    "title": "Makers' plants",
+    "body": "Makers' plants for these chips are {chip_makers}. For the turbines and engines, they are {turbine_makers}. Which plants built Prometheus's units is {turbine_origin}."
    },
    "capital": {
     "title": "Capital in",
@@ -500,7 +500,7 @@
    "props": [
     "EXT"
    ],
-   "body": "At New Albany the record is fuller at the planetary scale than at Van Wert, but it comes from an estimator and a power company, not from the operator. Epoch counts the chips from satellite images, and Williams reports the capital in the plants. Meta discloses neither its megawatts nor its water. The carbon of the gas, the widest effect, has no public figure."
+   "body": "At New Albany the record is fuller at the planetary scale than at Van Wert, but it comes from an estimator and a power company, not from the operator. Epoch counts the chips from satellite images, and Williams reports the capital in the plants. Meta discloses neither its megawatts nor its water. The carbon of the gas already burning, the widest effect, has no public figure."
   },
   "plinth": {
    "name": "Plate 5 · Planetary metabolic regime",
@@ -532,8 +532,8 @@
    "note0": "{node_mapped_area} mapped, tents and {socrates_mw} of gas",
    "note1": "{abatement} abatement, city charges {city_dc_revenue}",
    "note2": "{dist_columbus} to Columbus, bans nearby",
-   "note3": "delivery points of {delivery_429} and {delivery_244}",
-   "note4": "{puco_min_demand} tariff, HB 15, siting board cases",
+   "note3": "delivery points of {delivery_429}, {delivery_curleys}, and {delivery_244}",
+   "note4": "{puco_min_demand} tariff, HB 15, HB 646, siting board cases",
    "note5": "chips estimated, carbon not disclosed",
    "dOut": "to global circuits"
   },
@@ -542,7 +542,7 @@
    "props": [
     "Pr7"
    ],
-   "body": "Both loops are visible at New Albany, and the reinforcing loop leads. Standard abatements, a city budget that leans on data center charges, and a growing count of gas plants feed it. The pause on exemptions, HB 646, the bans, and the tariff's minimum push back. Neo's move into Jersey Township may be the balancing loop's relocation step, or the reinforcing loop spreading."
+   "body": "Both loops are visible at New Albany, and the reinforcing loop leads. Standard abatements, a city budget that leans on data center charges, and a growing count of gas plants feed it. The pause on exemptions, HB 646's cut to new ones, the bans, and the tariff's minimum push back. Neo's move into Jersey Township may be the balancing loop's relocation step, or the reinforcing loop spreading. The template becomes law. HB 646 asks new large data centers to bring their own power from plants built for them, which is the Socrates arrangement, and spares sites already running unless their capacity grows materially (Ohio General Assembly 2026). What New Albany did deal by deal, the state now sets as the path for everyone else."
   },
   "schematicNote": "A diagram. The rings stand for the six scale models (Plates 0 to 5) and are evenly spaced, not to scale. Flow colors follow the framework, with blue inputs, orange burdens, gold rents, black compute, and dashed sign value and politics. The loops are drawn as symbols, not measured flows.",
   "placesShort": {
@@ -556,6 +556,6 @@
  },
  "method": {
   "title": "Method",
-  "body": "Case facts come from public records, company filings, estimates, and local reporting compiled in the New Albany case profile, draft v0.1, as of {as_of} (Ferrier 2026d). Each fact on screen carries a status, a source, and a date, and opens them on tap. Public records came first: the EPA Facility Registry, Williams's quarterly filing at the SEC, and Epoch AI's data center files were read in full. Dockets at PUCO and the Power Siting Board, Ohio EPA permits, PJM documents, the city's data center site, and Meta's engineering blog could not be opened from the build environment; facts from them were seen in search excerpts, and each source line says so. Company statements by Meta, Williams, and AEP are marked claimed. Epoch AI's estimates are drawn as documented and marked approximate for past dates, and as projected for future ones. Where two sources disagree, both are given. Sources are cited in Chicago author-date style, and the reference list follows. Plate 0 is drawn from Census TIGER/Line 2025 and OpenStreetMap, and its heights are schematic. Plate 1 is a measured drawing from TIGER. Plates 2 and 3 are maps, and Plates 4 and 5 are diagrams placed on a map. Where a position or size is not published, it is schematic and says so. Facts and readings are kept apart. Sourced facts sit in white cards, and readings sit in cards marked Interpretation with their proposition. The interactive was built with Claude Code, an AI coding tool made by Anthropic. The framework, the case research, and the readings are the author's."
+  "body": "Case facts come from public records, company filings, estimates, and local reporting compiled in the New Albany case profile, draft v0.3, as of {as_of} (Ferrier 2026d). Each fact on screen carries a status, a source, and a date, and opens them on tap. Public records came first: the EPA Facility Registry, Williams's quarterly filing at the SEC, and Epoch AI's data center files were read in full. The author's later research read Ohio EPA's air permits, the HB 646 bill text, a PJM planning deck, Meta's engineering blog, and the city's data center site. The PUCO and Power Siting Board dockets themselves could not be opened, so facts from them were seen in news releases or search excerpts, and each source line says so. Company statements by Meta, Williams, and AEP are marked claimed. Epoch AI's estimates are drawn as documented and marked approximate for past dates, and as projected for future ones. Where two sources disagree, both are given. Sources are cited in Chicago author-date style, and the reference list follows. Plate 0 is drawn from Census TIGER/Line 2025 and OpenStreetMap, and its heights are schematic. Plate 1 is a measured drawing from TIGER. Plates 2 and 3 are maps, and Plates 4 and 5 are diagrams placed on a map. Where a position or size is not published, it is schematic and says so. Facts and readings are kept apart. Sourced facts sit in white cards, and readings sit in cards marked Interpretation with their proposition. The interactive was built with Claude Code, an AI coding tool made by Anthropic. The framework, the case research, and the readings are the author's."
  }
 }

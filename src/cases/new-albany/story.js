@@ -22,12 +22,12 @@ export const PLATES = {
   p2: { build: buildPlate2, x: 3.95, z: 0, textKey: 'frame2' },
   p3: {
     build: buildPlate3, x: 5.25, z: 0, textKey: 'frame3',
-    // the shared PJM plate, set up for New Albany: AEP's new delivery points and the Celtic station
+    // the shared PJM plate, set up for New Albany: AEP's new delivery points at Corridor and Curleys, and the 244 MW point
     opts: {
       drums: ['Toledo', 'Columbus', 'Dayton', 'Cincinnati', 'Cleveland', 'Fort Wayne', 'Indianapolis', 'Lima'],
       // load needs in MW as projected columns, stacked at the site: [bottom, top, opacity]
       columns: (f) => {
-        const a = f.delivery_429.value, b = f.delivery_244.value, c = f.celtic_mw.value;
+        const a = f.delivery_429.value, b = f.delivery_244.value, c = f.delivery_curleys.value;
         return [{ at: 'site', segs: [[0, a, 0.78], [a + 15, a + b, 0.6], [a + b + 30, a + b + c, 0.42]] }];
       },
       // the load's share of the zone's grid cost: a disc under the columns, schematic
@@ -47,7 +47,21 @@ export const PLATES = {
     build: buildPlate4, x: 6.6, z: 0, textKey: 'frame4',
     opts: { home: 'newalbany', layers: [{ fact: 'puco_min_demand', key: 'puco' }, { fact: 'hb15', key: 'hb15' }, { fact: 'opsb_cases', key: 'opsb' }, { fact: 'dcste_pause', key: 'dcste' }, { fact: 'hb646', key: 'hb646' }] },
   },
-  p5: { build: buildPlate5, x: 7.95, z: 0, textKey: 'frame5', opts: { home: 'newalbany' } },
+  p5: {
+    build: buildPlate5, x: 7.95, z: 0, textKey: 'frame5',
+    // the makers' plants for these turbine, engine, and chip models (city locations), not where these units were built
+    opts: {
+      home: 'newalbany',
+      makers: [
+        { key: 'solar', at: [-117.16, 32.72], kind: 'turbines' },
+        { key: 'cat', at: [-86.88, 40.42], kind: 'turbines' },
+        { key: 'siemens', at: [-0.54, 53.23], kind: 'turbines' },
+        { key: 'tsmc', at: [-112.07, 33.45], kind: 'chips' },
+        { key: 'wistron', at: [-97.33, 32.76], kind: 'chips' },
+        { key: 'foxconn', at: [-95.37, 29.76], kind: 'chips' },
+      ],
+    },
+  },
   p6: { build: buildPlate6, x: 9.35, z: 0, textKey: 'frame6' },
 };
 export const BUILD_ORDER = ['p0', 'inset', 'p1', 'p2', 'p3', 'p4', 'p5', 'p6'];
@@ -72,7 +86,7 @@ export const STEPS = [
     interp: { tokens: ['E', 'M'] },
     callouts: [
       { key: 'power', anchor: 'power', tokens: ['E'], color: 'in', facts: ['green_chapel', 'green_chapel_max'], pos: 'nw' },
-      { key: 'plant', anchor: 'plant', tokens: ['E', 'C'], color: 'in', facts: ['socrates_south_mw', 'socrates_south_turbines', 'socrates_south_service'], pos: 'se' },
+      { key: 'plant', anchor: 'plant', tokens: ['E', 'C'], color: 'in', facts: ['socrates_south_mw', 'socrates_south_service', 'socrates_south_turbines', 'plato_south_units'], pos: 'se' },
       { key: 'tents', anchor: 'tents', tokens: ['M'], color: 'ink', facts: ['tents_south', 'tents_claim'], pos: 'sw' },
     ],
   },
@@ -92,7 +106,7 @@ export const STEPS = [
     callouts: [
       { key: 'loop', anchor: 'loop', tokens: ['W'], color: 'in', facts: ['cooling_claim', 'zero_water'], pos: 'sw' },
       { key: 'fans', anchor: 'fans', tokens: ['H'], color: 'out', facts: ['heat_load', 'dry_coolers'], pos: 'nw' },
-      { key: 'exhaust', anchor: 'exhaust', tokens: ['C'], color: 'out', facts: ['exhaust_seen', 'emissions'], pos: 'ne' },
+      { key: 'exhaust', anchor: 'exhaust', tokens: ['C'], color: 'out', facts: ['exhaust_seen', 'plato_south_nox', 'emissions'], pos: 'ne' },
     ],
   },
   {
@@ -108,8 +122,8 @@ export const STEPS = [
     id: 's7', plate: 'p1', cam: { az: 20, el: 40, dist: 3.7, target: [0.02, 0, -0.04] }, state: { frame: 1, build: 1, compute: 1, fiscal: 1, contest: 1 }, tokens: ['S', 'P', 'E'], chart: true,
     interp: { tokens: ['S', 'P'] },
     callouts: [
-      { key: 'hearing', anchor: 'hearing', tokens: ['P'], color: 'ink', facts: ['hearing_for', 'hearing_against', 'neo_opsb'], pos: 'ne' },
-      { key: 'council', anchor: 'council', tokens: ['P'], color: 'ink', facts: ['council_votes', 'local_opposition'], pos: 'sw' },
+      { key: 'hearing', anchor: 'hearing', tokens: ['P'], color: 'ink', facts: ['hearing_for', 'hearing_against', 'neo_opsb', 'neo_vote', 'neo_approved'], pos: 'ne' },
+      { key: 'council', anchor: 'council', tokens: ['P'], color: 'ink', facts: ['council_votes', 'local_opposition', 'noise_complaints'], pos: 'sw' },
       { key: 'north', anchor: 'tentsNorth', tokens: ['E', 'M'], color: 'in', facts: ['tents_north', 'socrates_north_partial', 'green_chapel_end'], pos: 'nw' },
     ],
   },
@@ -126,8 +140,8 @@ export const STEPS = [
     id: 's9', plate: 'p3', from: 'frame3', cam: { az: 8, el: 48, dist: 3.4 }, state: { frame: 1, build: 1, compute: 1, fiscal: 1, contest: 1, commons: 1 }, tokens: ['E', 'W'],
     interp: { from: 'frame3', tokens: ['Δ', 'C'] },
     callouts: [
-      { key: 'loads', anchor: 'loads', tokens: ['E'], color: 'in', facts: ['delivery_429', 'delivery_244', 'celtic_mw', 'delivery_date'], pos: 'ne' },
-      { key: 'commons', anchor: 'airshed', tokens: ['W', 'C'], color: 'out', facts: ['basin', 'ozone', 'carbon'], pos: 'nw' },
+      { key: 'loads', anchor: 'loads', tokens: ['E'], color: 'in', facts: ['delivery_429', 'delivery_curleys', 'delivery_244', 'delivery_date'], pos: 'ne' },
+      { key: 'commons', anchor: 'airshed', tokens: ['W', 'C'], color: 'out', facts: ['basin', 'sewer', 'ozone', 'neo_nox'], pos: 'nw' },
       { key: 'whopays', anchor: 'whopays', tokens: ['Δ'], color: 'out', facts: ['cost_allocation', 'gc_cost_claim'], pos: 'se' },
     ],
   },
@@ -135,8 +149,9 @@ export const STEPS = [
     id: 's10', plate: 'p4', from: 'frame4', cam: { az: 4, el: 38, dist: 4.1, target: [0.09, 0.12, 0] }, state: { ...ALL, globe: 0 },
     interp: { from: 'frame4', tokens: ['E', 'P'] },
     callouts: [
-      { key: 'opsb', anchor: 'opsb', tokens: ['P'], color: 'ink', facts: ['opsb_cases'], pos: 'nw' },
+      { key: 'opsb', anchor: 'opsb', tokens: ['P'], color: 'ink', facts: ['opsb_cases', 'socrates_south_approved', 'socrates_north_approved', 'neo_approved'], pos: 'nw' },
       { key: 'hb15', anchor: 'hb15', tokens: ['E'], color: 'in', facts: ['hb15'], pos: 'w' },
+      { key: 'hb646', anchor: 'hb646', tokens: ['R', 'E'], color: 'money', facts: ['hb646', 'hb646_power', 'hb646_existing', 'hb646_status'], pos: 'ne' },
       { key: 'puco', anchor: 'puco', tokens: ['Δ'], color: 'out', facts: ['puco_min_demand', 'puco_terms', 'court_appeal'], pos: 'se' },
     ],
   },
@@ -145,9 +160,10 @@ export const STEPS = [
     interp: { from: 'frame5', tokens: ['D', 'C'] },
     callouts: [
       { key: 'compute', anchor: 'compute', tokens: ['D'], color: 'ink', facts: ['h100e', 'workloads'], pos: 'ne' },
-      { key: 'energy', anchor: 'energy', tokens: ['E'], color: 'in', facts: ['pipeline', 'gas_route'], pos: 'sw' },
+      { key: 'energy', anchor: 'energy', tokens: ['E'], color: 'in', facts: ['pipeline', 'aristotle_south', 'gas_route'], pos: 'sw' },
       { key: 'capital', anchor: 'capital', tokens: ['K'], color: 'money', facts: ['williams_stake'], pos: 'nw' },
-      { key: 'carbon', anchor: 'carbon', tokens: ['C'], color: 'out', facts: ['carbon'], pos: 'se' },
+      { key: 'carbon', anchor: 'carbon', tokens: ['C'], color: 'out', facts: ['carbon', 'neo_ghg'], pos: 'se' },
+      { key: 'chips', anchor: 'chips', tokens: ['M'], color: 'ink', facts: ['chip_makers', 'turbine_makers', 'turbine_origin'], pos: 'w' },
     ],
   },
   {

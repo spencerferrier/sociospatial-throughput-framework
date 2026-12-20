@@ -502,7 +502,7 @@
       "note2": "{dist_lima} to Lima, {dist_fort_wayne} to Fort Wayne",
       "note3": "{pjm_package_cost} package, shared four ways",
       "note4": "{puco_min_demand} tariff, exemptions paused {dcste_pause}",
-      "note5": "tenant, chips, fuel and carbon not disclosed",
+      "note5": "tenant, chips, fuel, and carbon not disclosed",
       "dOut": "to global circuits"
     },
     "interpretation": {

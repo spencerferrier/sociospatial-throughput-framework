@@ -23,7 +23,7 @@
       "value": 901.698,
       "unit": "ac",
       "status": "documented",
-      "source": "City of Van Wert Planning Commission notice on annexation and zoning, covering 773.565 + 128.133 ac and parcels 17-034718.0000, 17-034718.0100, 33-047500.0000 and 12-034459.0000",
+      "source": "City of Van Wert Planning Commission notice on annexation and zoning, covering 773.565 + 128.133 ac and parcels 17-034718.0000, 17-034718.0100, 33-047500.0000, and 12-034459.0000",
       "date": "2026-03-26",
       "refs": [
         "vw-pc-notice"
@@ -535,7 +535,7 @@
     },
     "pilot_terms": {
       "var": "R",
-      "label": "PILOT amount and city, county, Lincolnview and Vantage split",
+      "label": "PILOT amount and city, county, Lincolnview, and Vantage split",
       "value": null,
       "unit": null,
       "status": "unknown",
@@ -844,7 +844,7 @@
     },
     "scale_jump": {
       "var": "P",
-      "label": "Opposition filings at PUCO, OPSB or in court after the failed petition",
+      "label": "Opposition filings at PUCO, OPSB, or in court after the failed petition",
       "value": null,
       "unit": null,
       "status": "unknown",
@@ -905,7 +905,7 @@
     },
     "rack_count": {
       "var": "M",
-      "label": "Halls, racks and servers: layout, count and type",
+      "label": "Halls, racks, and servers: layout, count, and type",
       "value": null,
       "unit": null,
       "status": "unknown",
@@ -1109,7 +1109,7 @@
     "vw-pc-notice": {
       "cite": "City of Van Wert 2026a",
       "sort": "city of van wert 2026a",
-      "text": "City of Van Wert. 2026a. Planning Commission notice on annexation and zoning, area of 773.565 and 128.133 acres, parcels 17-034718.0000, 17-034718.0100, 33-047500.0000 and 12-034459.0000. March 26, 2026. https://vanwert.org."
+      "text": "City of Van Wert. 2026a. Planning Commission notice on annexation and zoning, area of 773.565 and 128.133 acres, parcels 17-034718.0000, 17-034718.0100, 33-047500.0000, and 12-034459.0000. March 26, 2026. https://vanwert.org."
     },
     "vw-water-notice": {
       "cite": "City of Van Wert 2026b",
@@ -1179,7 +1179,7 @@
     "census-tiger": {
       "cite": "U.S. Census Bureau 2025",
       "sort": "us census bureau 2025",
-      "text": "U.S. Census Bureau. 2025. <i>TIGER/Line Shapefiles, 2025</i>. Places, county subdivisions, school districts, roads and linear water for Ohio and Indiana. https://www2.census.gov/geo/tiger/TIGER2025/."
+      "text": "U.S. Census Bureau. 2025. <i>TIGER/Line Shapefiles, 2025</i>. Places, county subdivisions, school districts, roads, and linear water for Ohio and Indiana. https://www2.census.gov/geo/tiger/TIGER2025/."
     },
     "usgs-3dep": {
       "cite": "U.S. Geological Survey n.d.",
@@ -1229,7 +1229,7 @@
     "vwi-1123": {
       "cite": "<i>VW Independent</i>, November 23, 2026",
       "sort": "vw independent 2026-11-23",
-      "text": "<i>VW Independent</i> (Van Wert, OH). November 23, 2026. Report on the annexations, rezoning and term sheets. https://thevwindependent.com.",
+      "text": "<i>VW Independent</i> (Van Wert, OH). November 23, 2026. Report on the annexations, rezoning, and term sheets. https://thevwindependent.com.",
       "headline": "to add"
     },
     "vwi-1212": {
